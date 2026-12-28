@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import sys
 from pathlib import Path
@@ -36,8 +37,10 @@ def load_enabled_sources() -> List[dict]:
 
 def run_pipeline(
     seed_demo: bool = False,
+    clear_demo: bool = False,
     fetch_sources: bool = True,
     use_llm: bool = True,
+    max_llm_calls: int = 20,
     check_links: bool = False,
     sync_supabase: bool = False,
 ) -> dict:
@@ -45,6 +48,13 @@ def run_pipeline(
     restored = storage.bootstrap_from_json()
     if restored:
         print(f"[Pipeline] 从已有 site/data/jobs.json 恢复历史岗位: {restored} 条")
+
+    if clear_demo:
+        removed = storage.delete_by_source("示例数据源(可替换)")
+        if removed:
+            print(f"[Pipeline] 已清理演示数据: {removed} 条")
+
+    existing_keys = storage.existing_dedup_keys()
     enricher = AIEnricher()
     collected: List[JobRecord] = []
 
@@ -88,12 +98,29 @@ def run_pipeline(
                 storage.log_crawl(src_name, 0, 0, "error", str(exc))
                 print(f"[Pipeline] 抓取失败 [{src_name}]: {exc}")
 
-    # AI / 规则清洗 + 企业性质标准化
-    enriched: List[JobRecord] = []
-    llm_active = use_llm and enricher.is_llm_enabled
-    print(f"[Pipeline] 清洗模式: {'LLM + 字典库' if llm_active else '规则 + 字典库（未配置 LLM_API_KEY/LLM_MODEL）'}")
+    # 增量 AI / 规则清洗：只对数据库中尚不存在的新岗位并发调用 LLM，并限制单次调用上限控制耗时与成本
+    llm_active = use_llm and enricher.is_llm_enabled and max_llm_calls > 0
+    print(
+        f"[Pipeline] 清洗模式: {'增量并发 LLM + 字典库（单次上限 ' + str(max_llm_calls) + ' 条）' if llm_active else '规则 + 字典库'}",
+        flush=True,
+    )
+    llm_jobs: List[JobRecord] = []
+    rule_jobs: List[JobRecord] = []
     for job in collected:
-        enriched.append(enricher.enrich_job(job, use_llm=llm_active))
+        job.finalize()
+        is_new = job.dedup_key not in existing_keys
+        if llm_active and is_new and len(llm_jobs) < max_llm_calls:
+            llm_jobs.append(job)
+        else:
+            rule_jobs.append(job)
+
+    enriched: List[JobRecord] = [enricher.enrich_job(j, use_llm=False) for j in rule_jobs]
+    if llm_jobs:
+        print(f"[Pipeline] 正在并发调用大模型清洗新增岗位: {len(llm_jobs)} 条...", flush=True)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            llm_results = list(pool.map(lambda j: enricher.enrich_job(j, use_llm=True), llm_jobs))
+        enriched.extend(llm_results)
+        print(f"[Pipeline] 大模型清洗完成: {len(llm_results)} 条", flush=True)
 
     upserted = storage.upsert_jobs(enriched)
     print(f"[Pipeline] 入库/更新岗位: {upserted} 条")
@@ -136,8 +163,10 @@ def run_pipeline(
 def main() -> None:
     parser = argparse.ArgumentParser(description="计算机校招自动采集与更新管道")
     parser.add_argument("--seed-demo", action="store_true", help="写入内置演示数据（首次初始化推荐）")
+    parser.add_argument("--clear-demo", action="store_true", help="清理内置演示数据，只保留真实抓取/精选岗位")
     parser.add_argument("--no-fetch", action="store_true", help="跳过外部数据源抓取")
     parser.add_argument("--no-llm", action="store_true", help="强制禁用 LLM，仅使用字典+规则清洗")
+    parser.add_argument("--max-llm", type=int, default=20, help="单次运行最多调用 LLM 清洗的新增岗位数（默认 20）")
     parser.add_argument("--check-links", action="store_true", help="执行在招岗位链接活性巡检")
     parser.add_argument("--sync-supabase", action="store_true", help="同步数据到 Supabase（需配置环境变量）")
     parser.add_argument("--all", action="store_true", help="执行完整自动更新（抓取+清洗+导出）")
@@ -145,8 +174,10 @@ def main() -> None:
 
     run_pipeline(
         seed_demo=args.seed_demo,
+        clear_demo=args.clear_demo,
         fetch_sources=not args.no_fetch,
         use_llm=not args.no_llm,
+        max_llm_calls=args.max_llm,
         check_links=args.check_links,
         sync_supabase=args.sync_supabase,
     )

@@ -53,8 +53,11 @@ JSON Schema:
 
 _CS_KEYWORDS = (
     "计算机", "软件", "网络空间安全", "网络安全", "信息安全", "人工智能",
-    "数据科学", "大数据", "电子信息", "通信工程", "自动化", "后端", "前端",
-    "算法", "测开", "运维", "研发", "开发工程师", "金融科技", "IT", "AI", "不限专业",
+    "数据科学", "大数据", "电子信息", "通信工程", "通信", "自动化", "后端", "前端",
+    "算法", "测开", "测试", "运维", "研发", "开发", "架构", "工程", "金融科技",
+    "信息化", "智慧", "云计算", "半导体", "芯片", "机器人", "具身智能", "游戏",
+    "智能硬件", "互联网", "数据", "科技", "银行", "保险", "中核", "电网", "兵器",
+    "交建", "航天", "航空", "电科", "IT", "AI", "ML", "LLM", "SWE", "不限专业",
 )
 
 _DIRECTION_KEYWORDS = {
@@ -135,7 +138,7 @@ class AIEnricher:
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT_SECONDS * 2) as resp:
+            with urllib.request.urlopen(req, timeout=max(30, HTTP_TIMEOUT_SECONDS * 2)) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:300]

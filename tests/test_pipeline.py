@@ -227,17 +227,20 @@ class TestMarkdownTableAdapter(unittest.TestCase):
 
 | 公司名称 | 单位性质 | 招聘岗位 | 工作城市 | 截止时间 | 投递链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 中国电信研究院 | 央企 | 后端/大模型算法 | 北京/广州 | 2027-04-15 | [官网投递](https://career.chinatelecom.example/apply) |
-| 中科院软件所 | 事业单位 | 系统软件研发 | 北京 | 2027-03-31 18:00 | [查看公告](https://iscas.example.cn/2027) |
+| **中国电信研究院** | 央企 | 后端/大模型算法 | 北京/广州 | 2027-04-15 | [官网投递](https://career.chinatelecom.example/apply) |
+| **中科院软件所** | 事业单位 | 系统软件研发 | 北京 | 2027-03-31 18:00 | [查看公告](https://iscas.example.cn/2027) |
+| ↳ | 事业单位 | 安全研发工程师 | 北京 | — | [查看公告](https://iscas.example.cn/2027-sec) |
 """
         jobs = parse_markdown_tables(md, source_name="开源汇总测试", default_batch="2027春招")
-        self.assertEqual(len(jobs), 2)
+        self.assertEqual(len(jobs), 3)
         self.assertEqual(jobs[0].company_name, "中国电信研究院")
         self.assertEqual(jobs[0].apply_url, "https://career.chinatelecom.example/apply")
         self.assertEqual(jobs[0].locations, ["北京", "广州"])
-        self.assertEqual(jobs[0].deadline_at, "2027-04-15")
+        self.assertEqual(jobs[0].deadline_at, "2027-04-15T23:59:59+08:00")
         self.assertEqual(jobs[1].company_name, "中科院软件所")
-        self.assertEqual(jobs[1].deadline_at, "2027-03-31 18:00")
+        self.assertEqual(jobs[1].deadline_at, "2027-03-31T18:00:00+08:00")
+        self.assertEqual(jobs[2].company_name, "中科院软件所")
+        self.assertIsNone(jobs[2].deadline_at)
 
 
 if __name__ == "__main__":

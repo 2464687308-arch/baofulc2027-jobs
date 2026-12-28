@@ -1,17 +1,66 @@
 {
-  "description": "在此配置自动抓取的公开数据源（支持 rss / json / markdown_table / greenhouse / lever / html_list），将 enabled 改为 true 即可启用。",
+  "description": "2027 计算机校招真实自动更新数据源配置（每日定时同步）。可随时新增 rss / json / markdown_table / greenhouse / lever / html_list 源。",
   "sources": [
     {
-      "name": "开源 GitHub Markdown 校招汇总表（填入 raw URL 后启用）",
+      "name": "2027国内官网直投校招汇总(CS/科技/央国企)",
       "type": "markdown_table",
-      "enabled": false,
-      "url": "https://raw.githubusercontent.com/owner/repo/main/README.md",
-      "source_page_url": "https://github.com/owner/repo",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/main/docs/domestic.md",
+      "source_page_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
       "default_batch": "2027春招",
-      "limit": 100
+      "include_keywords": [
+        "软件", "云计算", "信息安全", "互联网", "人工智能", "游戏", "半导体", "芯片",
+        "机器人", "具身智能", "电子信息", "通信", "数据", "科技", "银行", "保险",
+        "金融", "能源", "电力", "航空航天", "军工", "中核", "中交", "中国", "国家",
+        "汽车", "智能硬件", "显示", "自动化", "计算机"
+      ],
+      "exclude_keywords": [
+        "快消", "食品饮料", "医药", "制药", "生物科技", "化妆品", "服装", "纺织", "餐饮"
+      ],
+      "limit": 80
     },
     {
-      "name": "高校就业网 / 事业单位招聘公告栏（填入实际列表页后启用）",
+      "name": "2027软件开发校招每日清单",
+      "type": "markdown_table",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-Software-Engineer-Campus/main/README.md",
+      "source_page_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "default_batch": "2027春招",
+      "default_directions": ["后端"],
+      "limit": 60
+    },
+    {
+      "name": "2027人工智能校招每日清单",
+      "type": "markdown_table",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-AI-Campus/main/README.md",
+      "source_page_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "default_batch": "2027春招",
+      "default_directions": ["算法"],
+      "limit": 50
+    },
+    {
+      "name": "2027数据校招每日清单",
+      "type": "markdown_table",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-Data-Campus/main/README.md",
+      "source_page_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "default_batch": "2027春招",
+      "default_directions": ["数据"],
+      "limit": 40
+    },
+    {
+      "name": "2027软件开发实习每日清单",
+      "type": "markdown_table",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-Software-Engineer-Internship/main/README.md",
+      "source_page_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "default_batch": "2027/28实习",
+      "default_directions": ["后端"],
+      "limit": 40
+    },
+    {
+      "name": "高校就业网 / 事业单位公告栏模板（填入实际地址后将 enabled 改为 true）",
       "type": "html_list",
       "enabled": false,
       "url": "https://example.edu.cn/career/list.html",
@@ -20,54 +69,6 @@
       "title_keywords": ["2027", "招聘", "校招", "计算机", "信息", "技术"],
       "fetch_detail": true,
       "limit": 20
-    },
-    {
-      "name": "外企 / AI 独角兽 Greenhouse 公开职位接口",
-      "type": "greenhouse",
-      "enabled": false,
-      "board_token": "example-company",
-      "company_name": "Example Corp",
-      "employer_type": "foreign",
-      "location_keywords": ["China", "Beijing", "Shanghai", "Shenzhen", "Hangzhou", "Remote"],
-      "default_batch": "2027春招",
-      "limit": 30
-    },
-    {
-      "name": "外企 / 科技公司 Lever 公开职位接口",
-      "type": "lever",
-      "enabled": false,
-      "site_slug": "example-company",
-      "company_name": "Example Corp",
-      "employer_type": "foreign",
-      "location_keywords": ["China", "Beijing", "Shanghai", "Remote"],
-      "default_batch": "2027春招",
-      "limit": 30
-    },
-    {
-      "name": "高校就业网 / RSSHub 订阅源",
-      "type": "rss",
-      "enabled": false,
-      "url": "https://example.edu.cn/career/rss.xml",
-      "default_batch": "2027春招",
-      "default_employer_type": "other",
-      "limit": 30
-    },
-    {
-      "name": "公开 JSON 校招接口",
-      "type": "json",
-      "enabled": false,
-      "url": "https://example.com/api/campus-jobs.json",
-      "items_path": "data.items",
-      "default_batch": "2027春招",
-      "limit": 50,
-      "field_map": {
-        "company_name": "company",
-        "title": "title",
-        "apply_url": "applyUrl",
-        "source_url": "noticeUrl",
-        "deadline_at": "deadline",
-        "locations": "cities"
-      }
     }
   ]
 }

@@ -97,6 +97,16 @@ class JobStorage:
             row = conn.execute("SELECT COUNT(*) AS cnt FROM jobs").fetchone()
             return int(row["cnt"]) if row else 0
 
+    def existing_dedup_keys(self) -> set[str]:
+        with self._connect() as conn:
+            rows = conn.execute("SELECT dedup_key FROM jobs").fetchall()
+            return {str(r["dedup_key"]) for r in rows}
+
+    def delete_by_source(self, source_name: str) -> int:
+        with self._connect() as conn:
+            cur = conn.execute("DELETE FROM jobs WHERE source_name = ?", (source_name,))
+            return int(cur.rowcount or 0)
+
     def bootstrap_from_json(self, json_path: Optional[Path] = None) -> int:
         """在无状态环境（如 GitHub Actions）首次运行时，从已有 jobs.json 恢复历史记录。"""
         target = json_path or (SITE_DATA_DIR / "jobs.json")

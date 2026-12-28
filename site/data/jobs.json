@@ -11,42 +11,32 @@
       "employer_type": "central_soe",
       "employer_type_label": "央企",
       "employer_tags": [
-        "央企",
-        "能源电力",
-        "二批统考"
+        "央企"
       ],
-      "title": "2027届高校毕业生第二批招聘（计算机类）",
-      "batch": "2027春招",
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
       "directions": [
-        "后端",
-        "运维/云",
-        "安全",
         "通用科技"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "明确招收计算机类（计科、软工、网工、信安、物联网、智能科学与技术）",
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
       "locations": [
-        "北京",
-        "南京",
-        "武汉",
-        "成都",
-        "济南",
-        "全国多省"
+        "中国大陆"
       ],
-      "apply_status": "upcoming",
+      "apply_status": "open",
       "apply_method": "online",
-      "apply_url": "https://zhaopin.sgcc.com.cn/",
+      "apply_url": "https://ccccltd.zhiye.com/campus",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://zhaopin.sgcc.com.cn/",
-      "apply_start_at": "2026-12-31T09:00:00+08:00",
-      "deadline_at": "2027-01-25T17:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "全国统一笔试（计算机专业大纲明确）；稳定性高，覆盖省公司信通分公司与直属科研单位。",
-      "source_name": "示例数据源(可替换)",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：建筑/工程/轨道交通；分类：🇨🇳 国内 27 届校招官网直投完整汇总；35+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
-      "published_at": "2026-12-28T09:00:00+08:00"
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
     },
     {
       "id": 2,
@@ -58,37 +48,28 @@
         "私企/民企",
         "互联网大厂"
       ],
-      "title": "2027届春季校园招聘（研发/算法/客户端/安全）",
+      "title": "3D数据工程师 - 抖音直播",
       "batch": "2027春招",
       "directions": [
-        "后端",
-        "前端",
-        "算法",
-        "客户端",
-        "测开",
-        "安全"
+        "数据"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "不限专业，计算机及相关背景优先；2026.9-2027.8 毕业海内外应届生",
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
       "locations": [
-        "北京",
-        "上海",
         "深圳",
-        "杭州",
-        "广州",
-        "成都"
+        "北京"
       ],
       "apply_status": "open",
       "apply_method": "online",
-      "apply_url": "https://jobs.bytedance.com/campus",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1225594.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://jobs.bytedance.com/campus",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
       "apply_start_at": null,
       "deadline_at": null,
       "deadline_type": "rolling",
-      "summary": "开放超千个技术研发 HC，涵盖抖音、火山引擎、Seed 与飞书；滚动面试，录满即止。",
-      "source_name": "示例数据源(可替换)",
+      "summary": "分类：数据开发",
+      "source_name": "2027数据校招每日清单",
       "closed_reason": "",
       "last_verified_at": "2026-12-28T17:40:22+08:00",
       "published_at": "2026-12-28T08:00:00+08:00"
@@ -100,33 +81,167 @@
       "employer_type": "public_institution",
       "employer_type_label": "事业单位",
       "employer_tags": [
-        "事业单位",
-        "部委直属",
-        "带编制"
+        "央企"
       ],
-      "title": "2027年度公开招聘应届毕业生（大数据与网络安全岗）",
+      "title": "开发工程师",
       "batch": "2027春招",
       "directions": [
-        "数据",
-        "安全",
         "后端"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "计算机类、电子信息类、数学与统计类应届硕士/博士，需查看原公告岗位表",
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1225401.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 99,
+      "dedup_key": "job_5529c2fa551dc96a",
+      "company_name": "中国对外贸易中心集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "智慧建设",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "广州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1226465.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 98,
+      "dedup_key": "job_d98ac69d1d490442",
+      "company_name": "中兴微电子",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "JW27050-IC软件开发工程师（AI编译器）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "成都",
+        "北京",
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1226292.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 97,
+      "dedup_key": "job_5a090cfc79969ae4",
+      "company_name": "北京建筑机械化研究院",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "软件开发工程师（后端）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "廊坊"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1225414.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 255,
+      "dedup_key": "job_82b72c89e69fb497",
+      "company_name": "百度",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "go/php校招实习（J108127）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
       "locations": [
         "北京"
       ],
       "apply_status": "open",
-      "apply_method": "notice_only",
-      "apply_url": "https://www.sic.gov.cn/",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1224396.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://www.sic.gov.cn/",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
       "apply_start_at": null,
-      "deadline_at": "2027-01-12T17:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "国家发改委直属事业单位，解决北京户口与事业编制；报名需下载原公告附件并按要求上传。",
-      "source_name": "示例数据源(可替换)",
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
       "last_verified_at": "2026-12-28T17:40:23+08:00",
       "published_at": "2026-12-27T16:00:00+08:00"
@@ -138,36 +253,27 @@
       "employer_type": "central_soe",
       "employer_type_label": "央企",
       "employer_tags": [
-        "央企",
-        "通信运营商",
-        "金种子计划"
+        "外企"
       ],
-      "title": "2027届「金种子」技术研发校招",
-      "batch": "2027春招",
+      "title": "Software Engineer Intern - Core OS",
+      "batch": "2027/28实习",
       "directions": [
-        "算法",
-        "后端",
-        "运维/云",
-        "安全"
+        "后端"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "计算机科学与技术、人工智能、通信与信息系统、软件工程等硕士优先",
-      "locations": [
-        "北京",
-        "杭州",
-        "苏州"
-      ],
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
       "apply_status": "open",
       "apply_method": "online",
-      "apply_url": "https://job.10086.cn/",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1224321.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://job.10086.cn/",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
       "apply_start_at": null,
-      "deadline_at": "2027-01-19T18:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "聚焦算力网络、九天大模型与6G底座研发；提供北京/杭州落户支持与科研经费。",
-      "source_name": "示例数据源(可替换)",
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
       "last_verified_at": "2026-12-28T17:40:27+08:00",
       "published_at": "2026-12-27T14:00:00+08:00"
@@ -180,33 +286,4880 @@
       "employer_type_label": "私企/民企",
       "employer_tags": [
         "私企/民企",
-        "AI大模型",
-        "高薪"
+        "互联网大厂"
       ],
-      "title": "2027届校招 & 实习（深度学习系统/核心研发）",
-      "batch": "2028暑期实习",
+      "title": "Agent安全开发日常实习生",
+      "batch": "2027/28实习",
       "directions": [
-        "算法",
-        "后端",
-        "嵌入式"
+        "后端"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "计算机、AI、数学、物理等专业；看重系统底层能力、ACM/开源贡献或顶会经历",
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "杭州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1224228.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 252,
+      "dedup_key": "job_63a2306cd7f88892",
+      "company_name": "红茶移动",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI全栈工程师（测试方向）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "西安"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1224331.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 226,
+      "dedup_key": "job_e86532819033ba76",
+      "company_name": "中国重汽集团福建海西汽车",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "信息管理技术岗（福建海西）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "三明"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1224807.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 204,
+      "dedup_key": "job_7bd1c7bf9958ab83",
+      "company_name": "海柔创新",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "运筹优化算法工程师/Applied Algorithm Engineer (OR/Robot Fleet Scheduling)(J12997)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1225018.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：算法工程师",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 157,
+      "dedup_key": "job_fe9fc4b715d4b3ec",
+      "company_name": "中远海运科技",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "算法工程师-智能体方向（27年软件中心）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1223652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 106,
+      "dedup_key": "job_5d84d080999d8c85",
+      "company_name": "中国矿产资源集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "技术架构组开发工程师岗（主管）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1224746.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 105,
+      "dedup_key": "job_2e1d191984f28f3e",
+      "company_name": "苏州现代货箱码头",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "软件研发员",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "苏州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1224818.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 104,
+      "dedup_key": "job_457ccec3261c5406",
+      "company_name": "DolphinDB",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "研发管培生",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "杭州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1223874.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 103,
+      "dedup_key": "job_784252c235fdfdde",
+      "company_name": "图达通",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "内部应用与 AI 开发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "苏州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1225128.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 101,
+      "dedup_key": "job_7e82227c854a85a3",
+      "company_name": "北京环境特性研究所",
+      "employer_type": "public_institution",
+      "employer_type_label": "事业单位",
+      "employer_tags": [
+        "事业单位"
+      ],
+      "title": "软件开发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1223676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
+    },
+    {
+      "id": 261,
+      "dedup_key": "job_a1e009be978db081",
+      "company_name": "Amazon Innovation Center Company Limited",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企",
+        "云计算"
+      ],
+      "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222214.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 260,
+      "dedup_key": "job_16e4e42f35d1d5f4",
+      "company_name": "美团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "互联网大厂"
+      ],
+      "title": "后端开发实习生（数据方向）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "深圳",
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222936.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 259,
+      "dedup_key": "job_bbcb273cf7f44a11",
+      "company_name": "Soul",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "推荐架构实习生",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222064.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 258,
+      "dedup_key": "job_da06199c297c2715",
+      "company_name": "小米",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "汽车电子智慧研发平台 & AI 应用方向",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221850.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 257,
+      "dedup_key": "job_1c310c60fb15ca28",
+      "company_name": "哔哩哔哩",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "微服务负载均衡实习生",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222401.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 256,
+      "dedup_key": "job_f8a16fbe52283ca6",
+      "company_name": "滴滴",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "日常实习-后端研发实习生-ABC【MJ021104】",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222753.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 227,
+      "dedup_key": "job_613ef0519451692e",
+      "company_name": "国家电投集团钍基能源科技",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "数据工程师",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221863.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 207,
+      "dedup_key": "job_e9b4960ede6d3a57",
+      "company_name": "北京北汽鹏龙汽车服务贸易",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "数据分析岗(J14576)",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 161,
+      "dedup_key": "job_825ea86d657767b0",
+      "company_name": "国家电投集团钍基能源科技",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "人工智能研发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221862.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 160,
+      "dedup_key": "job_aa5862a43217365e",
+      "company_name": "中国联通集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企",
+        "通信运营商"
+      ],
+      "title": "人工智能方向博士后",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221846.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 159,
+      "dedup_key": "job_c2f86d673486867b",
+      "company_name": "Apple",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 114,
+      "dedup_key": "job_e6d89399f4cc4a60",
+      "company_name": "中国联合重型燃气轮机技术",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "设计平台建设岗",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222008.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 113,
+      "dedup_key": "job_1165c910f983a993",
+      "company_name": "博世",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "Enterprise Service Management Developer (AI Applications)GS",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221630.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 112,
+      "dedup_key": "job_22d0fe3068c2994a",
+      "company_name": "东方财富",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "EASTstar-服务端开发工程师（AI应用开发方向）-27届秋招补录",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221710.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 110,
+      "dedup_key": "job_aac3e4cd012ff222",
+      "company_name": "东方财富信息",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "EASTstar-服务端开发工程师（AI应用开发方向）-27届秋招补录",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1222749.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 108,
+      "dedup_key": "job_270f1dd48f50e23d",
+      "company_name": "国家电投集团钍基能源科技",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "应用开发管理工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221861.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 107,
+      "dedup_key": "job_e6f855e77e9a69a0",
+      "company_name": "新易盛",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "信息化工程师（AI方向）(J10639)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "成都"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1223178.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-23T23:59:59+08:00"
+    },
+    {
+      "id": 272,
+      "dedup_key": "job_d80222526335838e",
+      "company_name": "Corning",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "M4.0 Digital Intern",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "重庆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1219840.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 271,
+      "dedup_key": "job_65ffdc7ba0086a2d",
+      "company_name": "百度",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "Java开发工程师（J108097）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "太原"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1220640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 270,
+      "dedup_key": "job_583510b6ff28a90c",
+      "company_name": "百度",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "Agent开发实习生（J108069）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1220645.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 269,
+      "dedup_key": "job_4dfce8e1f58c8ae9",
+      "company_name": "字节跳动",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "互联网大厂"
+      ],
+      "title": "后端开发实习生（商业化方向） - 剪映CapCut",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳",
+        "北京",
+        "广州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1219824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 266,
+      "dedup_key": "job_92d1671f9f001109",
+      "company_name": "Momenta",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "Python研发实习工程师",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1219936.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 265,
+      "dedup_key": "job_7a30799b2b6e21b5",
+      "company_name": "快手",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "Java 开发实习生（商家平台）-【电商】",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1219691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 264,
+      "dedup_key": "job_da14174881e3ae58",
+      "company_name": "卓驭科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI系统研发工程师（RSI Infra）-领航者实习",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳",
+        "上海",
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221488.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 263,
+      "dedup_key": "job_1761f15420e5c5d1",
+      "company_name": "滴滴",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "日常实习-后端研发实习生-国际化事业群【MJ021087】",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1220934.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 262,
+      "dedup_key": "job_6e8b42b2c9151307",
+      "company_name": "中兴通讯",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "XYDT07-开发五团队-软件开发工程师（实习生）-深圳",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1221248.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 115,
+      "dedup_key": "job_e43fcd988fa1fca4",
+      "company_name": "深圳市玖治科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI-Native Full-Stack Software Engineer",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1219531.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-22T23:59:59+08:00"
+    },
+    {
+      "id": 278,
+      "dedup_key": "job_638b2f447585d3fa",
+      "company_name": "百度",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "模型推理架构研发实习（J107646）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1218385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 277,
+      "dedup_key": "job_82d25155ae65e8de",
+      "company_name": "Momenta",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "后端开发实习生（自动驾驶训练平台中后台）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "苏州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 276,
+      "dedup_key": "job_51d02da30dd5488f",
+      "company_name": "字节跳动",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "互联网大厂"
+      ],
+      "title": "商品库后端开发实习生 - 国际化商业安全",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217452.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 275,
+      "dedup_key": "job_64e698064a419919",
+      "company_name": "快手",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI调度架构实习生-【算法引擎部】",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1218515.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 274,
+      "dedup_key": "job_d32f8c92b23afc0e",
+      "company_name": "快手",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "Agent Memory 研发实习生",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1218514.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 273,
+      "dedup_key": "job_3e3784c8e1d421f7",
+      "company_name": "vivo",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "后端开发工程师-日常实习",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "杭州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217407.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 244,
+      "dedup_key": "job_e6873298bab575ac",
+      "company_name": "中国五洲工程设计集团",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "数智工程技术岗(J14418)",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217875.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=other",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：其他",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 208,
+      "dedup_key": "job_a1e1c81aa062ec7b",
+      "company_name": "波克",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027届秋招-数据分析师（算法团队）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217264.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 206,
+      "dedup_key": "job_b255da2d63f05a7f",
+      "company_name": "中远海运",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "AI算法工程师（气象导航方向）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "广州",
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217285.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：算法工程师",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 205,
+      "dedup_key": "job_ece089dc1dbb7239",
+      "company_name": "澳柯玛",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "数字AI工程师(J10618)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "青岛"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1218023.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：算法工程师",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 121,
+      "dedup_key": "job_0db6a9006d618289",
+      "company_name": "中远海运",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "电子海图制图算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "广州",
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 120,
+      "dedup_key": "job_316046ce05c66d82",
+      "company_name": "中远海运",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "产品研发岗",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "广州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217288.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 118,
+      "dedup_key": "job_320d5310b887fcc3",
+      "company_name": "国药物流",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "系统研发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217719.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 117,
+      "dedup_key": "job_13f8d168a4c289ea",
+      "company_name": "中国五洲工程设计集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "工业软件数据分析与软件研发岗(J14325)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1217870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 116,
+      "dedup_key": "job_655b8dc0f3e3ef4c",
+      "company_name": "澳柯玛",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "开发工程师（OT方向）(J10627)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "青岛"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1218024.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-21T23:59:59+08:00"
+    },
+    {
+      "id": 280,
+      "dedup_key": "job_67d18c508960ee01",
+      "company_name": "百度",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "GPU算力平台研发实习生（J107551）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1216005.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 279,
+      "dedup_key": "job_c2a8aaefcb2707f8",
+      "company_name": "博世",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "AI安全软件开发实习生-XC",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "苏州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1216556.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 168,
+      "dedup_key": "job_ce66376264ac771c",
+      "company_name": "中化学数智科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "算法工程师(001022)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1215190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 166,
+      "dedup_key": "job_dd1d2e6d098b1e7b",
+      "company_name": "小鹏汽车",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【27届校招】大模型算法工程师（海外VLA / World Model 方向）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "香港"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1215617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 164,
+      "dedup_key": "job_6accaa87cd6bf059",
+      "company_name": "小鹏汽车",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【27届校招】强化学习算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "香港"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1215616.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 163,
+      "dedup_key": "job_c34411a990ddb5af",
+      "company_name": "软通动力",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【27届】智能体与对齐算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1216302.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 127,
+      "dedup_key": "job_9d90c2f2e2d8f6ba",
+      "company_name": "中化学数智科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "开发工程师(001023)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1215191.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 126,
+      "dedup_key": "job_194297865e8b0d93",
+      "company_name": "阿里巴巴集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "互联网大厂"
+      ],
+      "title": "天猫校园-Java开发工程师（初级）-电商",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "杭州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1216467.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 125,
+      "dedup_key": "job_0faa4ae9cf38c0ee",
+      "company_name": "盈峰环境",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "JAVA开发工程师（充电桩）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1215687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 124,
+      "dedup_key": "job_12f73cca1245bad3",
+      "company_name": "九号公司",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "助理全栈开发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1215934.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 123,
+      "dedup_key": "job_6e41e78e9db78e2f",
+      "company_name": "中国天辰工程",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "软件开发工程师(000736)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "天津"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1215182.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 122,
+      "dedup_key": "job_1d0b52fbfc6cba18",
+      "company_name": "柏楚电子",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "软件开发工程师(J10932)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1216244.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-18T23:59:59+08:00"
+    },
+    {
+      "id": 282,
+      "dedup_key": "job_a1bd3f6808173a2d",
+      "company_name": "快手",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "商业化广告开发实习生-【海外】",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1213966.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-17T23:59:59+08:00"
+    },
+    {
+      "id": 281,
+      "dedup_key": "job_8a7a23e13d33e2f6",
+      "company_name": "亚信科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "后端开发技术类实习生运营商服务事业群",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "成都"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1213894.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-17T23:59:59+08:00"
+    },
+    {
+      "id": 170,
+      "dedup_key": "job_f9514489cc283459",
+      "company_name": "深演智能",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027校招-AI算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1214482.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-17T23:59:59+08:00"
+    },
+    {
+      "id": 283,
+      "dedup_key": "job_7be9064ca5576b70",
+      "company_name": "中国平安",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "AI Agent后端开发实习生",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1212078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-16T23:59:59+08:00"
+    },
+    {
+      "id": 209,
+      "dedup_key": "job_8c514625aba02259",
+      "company_name": "康缘药业",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数据分析研究员",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "连云港"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1212880.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-16T23:59:59+08:00"
+    },
+    {
+      "id": 171,
+      "dedup_key": "job_88e3cf22da6a65d8",
+      "company_name": "软通动力",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【27届】模型算法工程师（底座方向）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1212519.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-16T23:59:59+08:00"
+    },
+    {
+      "id": 133,
+      "dedup_key": "job_bed5592a2fc14292",
+      "company_name": "字节跳动",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "互联网大厂"
+      ],
+      "title": "后端研发工程师 - 番茄小说/红果短剧/番茄畅听",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1211290.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-16T23:59:59+08:00"
+    },
+    {
+      "id": 132,
+      "dedup_key": "job_6d4a2c3b727e3886",
+      "company_name": "航空工业计量所",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "应用系统开发（JAVA）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1212072.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-16T23:59:59+08:00"
+    },
+    {
+      "id": 130,
+      "dedup_key": "job_1cfc88e9269be69c",
+      "company_name": "中电联合创新研究院",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "技术研发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1211173.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-16T23:59:59+08:00"
+    },
+    {
+      "id": 129,
+      "dedup_key": "job_677d23acec58e00d",
+      "company_name": "华润",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "技术开发岗-总部科技创新和数智化部",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1213242.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-16T23:59:59+08:00"
+    },
+    {
+      "id": 286,
+      "dedup_key": "job_7a6e46f88b0ce8b2",
+      "company_name": "网易",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "游戏服务器架构开发实习生",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1210049.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 285,
+      "dedup_key": "job_b79761ce304547cd",
+      "company_name": "蔚来",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "冬季实习-AI软件研发工程师（工业化&供应链领域）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海",
+        "合肥"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1209335.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 284,
+      "dedup_key": "job_9eb722558c634361",
+      "company_name": "Volvo Cars",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "Digital Software Developer Intern / 数字化开发实习生",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1210117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 229,
+      "dedup_key": "job_fc59f63304b8d2bb",
+      "company_name": "上海数图健康医药科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数据治理员",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1209086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 210,
+      "dedup_key": "job_5edf3419d52d38ca",
+      "company_name": "多比特信息",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数据分析师-校招",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "武汉"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1210308.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 173,
+      "dedup_key": "job_c415b93cee3b4b20",
+      "company_name": "北电数智",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "智能体评测算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1209383.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 172,
+      "dedup_key": "job_e549ef069205a8c6",
+      "company_name": "星纵数字",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI开发工程师(J12369)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "厦门"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1210955.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 141,
+      "dedup_key": "job_25b4b9f3d77b4b6e",
+      "company_name": "航天银山电气",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "软件工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "南京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1208640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 138,
+      "dedup_key": "job_f1eec5a7bec5b2bb",
+      "company_name": "中国东方电气集团",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "风功率预测工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "成都"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1208692.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 137,
+      "dedup_key": "job_082c91d0eef4e4c7",
+      "company_name": "星纵数字",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "开发工程师（全栈）(J12368)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "厦门"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1210956.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 136,
+      "dedup_key": "job_468e2c193efaa651",
+      "company_name": "上海海隆软件",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "软件开发工程师（2027届）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1210405.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 135,
+      "dedup_key": "job_34d622d58eb2da0a",
+      "company_name": "伊利",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "其他"
+      ],
+      "title": "伊利2027届校招-人力信息系统专训生（总部）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "呼和浩特"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1208553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 134,
+      "dedup_key": "job_dfbacd311e6bab90",
+      "company_name": "宜宾人才发展集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "校招-四川省宜宾普拉斯包装材料有限公司-软件开发（后端开发）A000IL",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "宜宾"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1209275.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-15T23:59:59+08:00"
+    },
+    {
+      "id": 245,
+      "dedup_key": "job_29d6830c2b15b032",
+      "company_name": "中国电子科技集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企",
+        "军工电子",
+        "科研院所"
+      ],
+      "title": "数据分析处理-博士后",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "海口"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1206617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=other",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：其他",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 237,
+      "dedup_key": "job_3a20930dfe8e2f6d",
+      "company_name": "小米",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数据研发工程师-2027届",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "南京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1206625.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据开发",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 176,
+      "dedup_key": "job_08d3043f4731f8d9",
+      "company_name": "广西数据集团",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "数字广西集团有限公司人工智能工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "南宁"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1207141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 175,
+      "dedup_key": "job_0484c1b9255be73d",
+      "company_name": "广西数据集团",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "广西遥感空间信息科技有限公司卫星遥感数据处理",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "南宁"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1207145.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 174,
+      "dedup_key": "job_4641dab7974816b5",
+      "company_name": "赛力斯",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "问界智造-数智技术助理工程师（Agent开发/仿真优化方向）【2027届校招】(J20844)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "重庆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1208308.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 145,
+      "dedup_key": "job_45d5ff31abe5073c",
+      "company_name": "长沙矿冶研究院",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "软件工程师(010352)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "长沙"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1206360.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 144,
+      "dedup_key": "job_b44b8fa8273304ad",
+      "company_name": "维塔士",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "C++游戏开发培训生",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1206559.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 143,
+      "dedup_key": "job_ea1de3c1d524a887",
+      "company_name": "广西数据集团",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "数字广西集团有限公司技术研发岗",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "南宁"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1207143.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 142,
+      "dedup_key": "job_dc57e7e765f6b02f",
+      "company_name": "精智达",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "27届-上位机软件工程师（深圳）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1207367.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-14T23:59:59+08:00"
+    },
+    {
+      "id": 180,
+      "dedup_key": "job_6fae61b596e51577",
+      "company_name": "中国平安",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "南京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1204204.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-11T23:59:59+08:00"
+    },
+    {
+      "id": 179,
+      "dedup_key": "job_a9ae24b209d560f9",
+      "company_name": "同方知网数字科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "同方数科--软件研发工程师（博士）(J31717)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "太原"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1203652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-11T23:59:59+08:00"
+    },
+    {
+      "id": 178,
+      "dedup_key": "job_1ae2c78cb868b240",
+      "company_name": "东软集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【2027届】技术管培生-医疗健康(J20113)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "广州",
+        "北京",
+        "福州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1205773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-11T23:59:59+08:00"
+    },
+    {
+      "id": 177,
+      "dedup_key": "job_abdcedb27c2a74b2",
+      "company_name": "新能德",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "27届秋招 AI算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "东莞"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1205848.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-11T23:59:59+08:00"
+    },
+    {
+      "id": 148,
+      "dedup_key": "job_6805eed1c3b8ee8e",
+      "company_name": "建科公共设施运营管理",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "空间数据 工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1206846.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-11T23:59:59+08:00"
+    },
+    {
+      "id": 147,
+      "dedup_key": "job_022ca29b7e1c4f77",
+      "company_name": "新能德",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "27届秋招 数字化软件开发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "东莞"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1205847.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-11T23:59:59+08:00"
+    },
+    {
+      "id": 213,
+      "dedup_key": "job_51e1c36fd7df25f6",
+      "company_name": "小红书",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "互联网"
+      ],
+      "title": "【2027校招】数据科学-目标策略",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1203061.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-10T23:59:59+08:00"
+    },
+    {
+      "id": 211,
+      "dedup_key": "job_dad158e33bd606dc",
+      "company_name": "小鹏汽车",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【27届校招】海外质量运营培训生（数据分析）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "广州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1202117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-10T23:59:59+08:00"
+    },
+    {
+      "id": 182,
+      "dedup_key": "job_3d26be4b6777774f",
+      "company_name": "成都航天通信设备",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI应用工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "成都"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1201591.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-10T23:59:59+08:00"
+    },
+    {
+      "id": 181,
+      "dedup_key": "job_30f895ae855435e1",
+      "company_name": "蚂蚁集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【蚂蚁星】AI算法工程师-大模型评测-27届",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "杭州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1202280.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-10T23:59:59+08:00"
+    },
+    {
+      "id": 151,
+      "dedup_key": "job_f2ab56f4a6626de6",
+      "company_name": "振华研究院",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "工业软件开发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "贵阳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1201586.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-10T23:59:59+08:00"
+    },
+    {
+      "id": 150,
+      "dedup_key": "job_3f364cdd058c7591",
+      "company_name": "中国国际海运集装箱",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "C#软件开发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1202157.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-10T23:59:59+08:00"
+    },
+    {
+      "id": 149,
+      "dedup_key": "job_f47dd34e33a1509f",
+      "company_name": "斯凯孚",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "软件开发工程师 - 智能方案",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1202168.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-10T23:59:59+08:00"
+    },
+    {
+      "id": 241,
+      "dedup_key": "job_120aec30224af57c",
+      "company_name": "招商局集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "招商金科-数据开发工程师(J34549)",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1200823.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据仓库",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 215,
+      "dedup_key": "job_d115dfd612fb593d",
+      "company_name": "首钢集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "财务数据分析师",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1200842.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 214,
+      "dedup_key": "job_baa7e90850e5a6c1",
+      "company_name": "首都医科大学附属北京安定医院",
+      "employer_type": "public_institution",
+      "employer_type_label": "事业单位",
+      "employer_tags": [
+        "事业单位"
+      ],
+      "title": "2027电生理和无创脑刺激实验数据管理工程师（编外）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1200652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 184,
+      "dedup_key": "job_3bbfd69049e867b5",
+      "company_name": "中国电子科技集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企",
+        "军工电子",
+        "科研院所"
+      ],
+      "title": "人工智能工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "桂林"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1198816.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 183,
+      "dedup_key": "job_8e36bbd220f95881",
+      "company_name": "北京神舟航天软件技术",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI研发工程师-2027校园招聘(J10253)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "济南"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1199287.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 156,
+      "dedup_key": "job_fc3e9c163be68495",
+      "company_name": "唐山开元自动焊接装备",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "应用软件研发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "唐山"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1200853.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 155,
+      "dedup_key": "job_5ce838719fdd12c6",
+      "company_name": "上海锋趣网络科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "全栈开发工程师-27届校招（上海锋趣）",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1200974.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 154,
+      "dedup_key": "job_40e0305f58f1711d",
+      "company_name": "上海振华重工",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027届校招科技研发岗（CAE计算求解器算法研发）(J49495)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1200676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 153,
+      "dedup_key": "job_a1ddc08fdae2eed0",
+      "company_name": "北京神舟航天软件技术",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "后端开发工程师-2027校园招聘(J10254)",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "济南",
+        "成都"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1199288.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 152,
+      "dedup_key": "job_5b1b5df17566ad33",
+      "company_name": "搜狐",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【2027】Golang后端研发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1200845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_campus&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-09T23:59:59+08:00"
+    },
+    {
+      "id": 239,
+      "dedup_key": "job_e7e332d80b55f1ca",
+      "company_name": "长春一汽国际招标",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "系统开发工程师",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "长春"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1197805.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据开发",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-08T23:59:59+08:00"
+    },
+    {
+      "id": 238,
+      "dedup_key": "job_2f6b2da2e29d0f9d",
+      "company_name": "道旅科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数据开发运营",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1196600.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据开发",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-08T23:59:59+08:00"
+    },
+    {
+      "id": 231,
+      "dedup_key": "job_b5658ef55cf9dc1b",
+      "company_name": "湖北省招标",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "技术专员",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "武汉"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1198134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-08T23:59:59+08:00"
+    },
+    {
+      "id": 216,
+      "dedup_key": "job_57936b46e91531ca",
+      "company_name": "小鹏汽车",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【27届校招】海外技术质量运营培训生",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "广州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1197402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-08T23:59:59+08:00"
+    },
+    {
+      "id": 187,
+      "dedup_key": "job_d0996979c9ed6b39",
+      "company_name": "小米",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "算法工程师-2027届",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1197017.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-07T23:59:59+08:00"
+    },
+    {
+      "id": 186,
+      "dedup_key": "job_39a88dbc1c5ee9dc",
+      "company_name": "广州虹科电子科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI应用开发工程师(J10105)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海",
+        "广州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1195854.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-07T23:59:59+08:00"
+    },
+    {
+      "id": 185,
+      "dedup_key": "job_49f73082e6ad8657",
+      "company_name": "工业富联",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI技术应用",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1196950.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-07T23:59:59+08:00"
+    },
+    {
+      "id": 188,
+      "dedup_key": "job_2981126da0b05f8f",
+      "company_name": "镁伽",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "算法工程师（2027校招）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京",
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1193994.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-05T23:59:59+08:00"
+    },
+    {
+      "id": 189,
+      "dedup_key": "job_342edd585f64e69f",
+      "company_name": "芯联先锋",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "多模态算法工程师（2027）(J11069)",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "绍兴"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1193523.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-04T23:59:59+08:00"
+    },
+    {
+      "id": 242,
+      "dedup_key": "job_ee0f119e2082da7e",
+      "company_name": "阶跃星辰",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "27届-数据采集工程师（爬虫方向）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1189991.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E7%88%AC%E8%99%AB%E5%B7%A5%E7%A8%8B%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：爬虫工程师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 233,
+      "dedup_key": "job_2a8fcde6706eb13e",
+      "company_name": "中国计量科学研究院",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "数据科学",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188096.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 232,
+      "dedup_key": "job_614cd4400fc48cc5",
+      "company_name": "中国电科发展战略研究中心",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企",
+        "军工电子",
+        "科研院所"
+      ],
+      "title": "数据岗",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1184267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 218,
+      "dedup_key": "job_59cfb8a0cc9df93d",
+      "company_name": "伊利",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "伊利2027届校招-人力培训生（总部-数据分析）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "呼和浩特"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1185149.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 217,
+      "dedup_key": "job_ee9770b4109bde8d",
+      "company_name": "伊利",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "伊利2027届校招-人力数据分析培训生（总部）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "呼和浩特"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1185148.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 192,
+      "dedup_key": "job_d2e763989578eaae",
+      "company_name": "上海人工智能实验室",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【校招】数学研究级推理青年研究员",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1190478.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 191,
+      "dedup_key": "job_3bba3f5ebebafe43",
+      "company_name": "浙江大学绍兴研究院",
+      "employer_type": "public_institution",
+      "employer_type_label": "事业单位",
+      "employer_tags": [
+        "事业单位"
+      ],
+      "title": "博士后（计算机科学与技术/人工智能方向）（智慧能源团队）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "绍兴"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188577.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 190,
+      "dedup_key": "job_1021ca56b70dc9d5",
+      "company_name": "金斯瑞生物科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "Bestzyme--AI Agent工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "南京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1184859.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-03T23:59:59+08:00"
+    },
+    {
+      "id": 219,
+      "dedup_key": "job_e64881af627fcaa7",
+      "company_name": "华润三九",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "SFE大数据建模分析师（专员Ⅲ）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "天津"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1183923.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-02T23:59:59+08:00"
+    },
+    {
+      "id": 198,
+      "dedup_key": "job_cff3c1567bb6f2bb",
+      "company_name": "岚图汽车科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "追光-世界模型",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "武汉"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188726.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-02T23:59:59+08:00"
+    },
+    {
+      "id": 197,
+      "dedup_key": "job_7f85cb83ab7dc0d4",
+      "company_name": "北电数智",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "智能体技术工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1186208.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-02T23:59:59+08:00"
+    },
+    {
+      "id": 196,
+      "dedup_key": "job_b7be72e09d4d05d5",
+      "company_name": "北电数智",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AIGC多模态模型算法工程师",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1186195.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-02T23:59:59+08:00"
+    },
+    {
+      "id": 195,
+      "dedup_key": "job_67c18358e61e4294",
+      "company_name": "中国市政工程华北设计研究总院",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "资深AI算法研究员——智慧水务分公司（2027届应届毕业生）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1186193.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-02T23:59:59+08:00"
+    },
+    {
+      "id": 194,
+      "dedup_key": "job_ab2690b76e19e3bf",
+      "company_name": "中国市政工程华北设计研究总院",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "智慧水务标准与智能体研发高级工程师——智慧水务分公司（2027届应届毕业生）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1213687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-02T23:59:59+08:00"
+    },
+    {
+      "id": 193,
+      "dedup_key": "job_bd55de837b13193f",
+      "company_name": "蚂蚁集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【蚂蚁星】大模型辅助漏洞挖掘-智能体方向-27届",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
       "locations": [
         "北京",
         "杭州"
       ],
       "apply_status": "open",
       "apply_method": "online",
-      "apply_url": "https://www.deepseek.com/",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1187305.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://www.deepseek.com/",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
       "apply_start_at": null,
       "deadline_at": null,
       "deadline_type": "rolling",
-      "summary": "聚焦基础大模型训练基础设施与推理内核优化；扁平研发团队，提供极具竞争力的校招薪酬。",
-      "source_name": "示例数据源(可替换)",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
       "last_verified_at": "2026-12-28T17:40:27+08:00",
       "published_at": "2026-12-27T12:00:00+08:00"
@@ -298,39 +5251,29 @@
       "employer_type": "central_soe",
       "employer_type_label": "央企",
       "employer_tags": [
-        "央企",
-        "国有六大行",
-        "金融科技"
+        "央企"
       ],
-      "title": "2027届校园招聘（软件开发/算法/安全方向）",
+      "title": "中核科技-数智化建设岗(J31663)",
       "batch": "2027春招",
       "directions": [
-        "后端",
-        "算法",
-        "安全",
         "数据"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "计算机、软件工程、网络空间安全、电子信息、数学统计等本科及以上可投",
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
       "locations": [
-        "北京",
-        "上海",
-        "广州",
-        "成都",
-        "西安",
         "天津"
       ],
-      "apply_status": "closing_soon",
+      "apply_status": "open",
       "apply_method": "online",
-      "apply_url": "https://career.abchina.com.cn/",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1186794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://career.abchina.com.cn/",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
       "apply_start_at": null,
-      "deadline_at": "2027-01-01T23:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "六大行总行直属研发中心；覆盖核心分布式系统、AI风控与云平台；统一笔试+技术面。",
-      "source_name": "示例数据源(可替换)",
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据采集",
+      "source_name": "2027数据校招每日清单",
       "closed_reason": "",
       "last_verified_at": "2026-12-28T17:40:32+08:00",
       "published_at": "2026-12-26T10:00:00+08:00"
@@ -342,33 +5285,199 @@
       "employer_type": "other",
       "employer_type_label": "其他",
       "employer_tags": [
-        "新型研发机构",
-        "国家实验室"
+        "国企"
       ],
-      "title": "2027届联合研发与工程技术岗（智算集群/网络通信）",
+      "title": "核理化院-数据治理工程师(J31653)",
       "batch": "2027春招",
       "directions": [
-        "算法",
-        "后端",
-        "运维/云",
-        "安全"
+        "数据"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "计算机、人工智能、网络安全、通信工程等硕士/博士应届生",
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "天津"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1186804.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 234,
+      "dedup_key": "job_d045fe4f03eb55f3",
+      "company_name": "华夏国际邮轮",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数智化管培生",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188547.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据治理",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 225,
+      "dedup_key": "job_077b44985bcea452",
+      "company_name": "新华人寿保险股份有限公司金华中心支公司",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数据分析岗（国有正式内勤编制）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "金华"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188612.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 224,
+      "dedup_key": "job_662af1d24982bae1",
+      "company_name": "河南省视博电子",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "数据分析师（官方ETC）",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "郑州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 222,
+      "dedup_key": "job_1c29067ee8eb543b",
+      "company_name": "核工业理化工程研究院",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "核理化院-数据分析与故障诊断岗(J31645)",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "天津"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1183379.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 221,
+      "dedup_key": "job_b62608e2f276b2e0",
+      "company_name": "中国平安",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "智能决策分析师岗",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
       "locations": [
         "深圳"
       ],
       "apply_status": "open",
       "apply_method": "online",
-      "apply_url": "https://www.pcl.ac.cn/",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1190384.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://www.pcl.ac.cn/",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
       "apply_start_at": null,
-      "deadline_at": "2027-01-27T18:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "国家级战略科技力量，拥有大规模算力集群与顶尖导师团队，深圳人才补贴友好。",
-      "source_name": "示例数据源(可替换)",
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
       "closed_reason": "",
       "last_verified_at": "2026-12-28T17:40:34+08:00",
       "published_at": "2026-12-25T15:00:00+08:00"
@@ -457,41 +5566,237 @@
       "employer_type": "private",
       "employer_type_label": "私企/民企",
       "employer_tags": [
-        "私企/民企",
-        "硬科技"
+        "私企/民企"
       ],
-      "title": "2027届秋招提前批（通用软开/AI算法/鸿蒙内核）",
-      "batch": "2027秋招",
+      "title": "数据分析师",
+      "batch": "2027春招",
       "directions": [
-        "后端",
-        "算法",
-        "客户端",
-        "嵌入式"
+        "数据"
       ],
       "is_cs_eligible": true,
-      "cs_eligible_note": "计算机、软件、电子、通信、自动化等理工科专业",
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
       "locations": [
-        "深圳",
-        "上海",
-        "北京",
-        "杭州",
-        "西安",
-        "东莞"
+        "广州"
       ],
-      "apply_status": "closed",
+      "apply_status": "open",
       "apply_method": "online",
-      "apply_url": "https://career.huawei.com/",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1186281.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%B8%88",
       "apply_email": "",
       "email_subject_tpl": "",
-      "source_url": "https://career.huawei.com/",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
       "apply_start_at": null,
-      "deadline_at": "2026-12-23T18:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "该批次示例用于演示「已截止」自动识别与归档效果，默认筛选开启「仅看可投递」时会自动隐藏。",
-      "source_name": "示例数据源(可替换)",
-      "closed_reason": "已过截止时间",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
-      "published_at": "2026-12-03T10:00:00+08:00"
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据分析师",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 203,
+      "dedup_key": "job_01ef722b0ba2a72b",
+      "company_name": "岚图汽车科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "追光-车载数字人大模型（武汉/北京）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "武汉",
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188731.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 202,
+      "dedup_key": "job_652d2d43d77e2b24",
+      "company_name": "岚图汽车科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "追光-VLM/VLA大模型",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "武汉"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1188732.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 201,
+      "dedup_key": "job_21688566641a3a25",
+      "company_name": "蚂蚁集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "【蚂蚁星】Personal Agent 与大模型强化学习-灵光-27届",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "杭州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1181488.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 200,
+      "dedup_key": "job_ba3debdeff041b80",
+      "company_name": "北电数智",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "研发工程师（智能工业）",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1186245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 199,
+      "dedup_key": "job_5d4fa8428eeff188",
+      "company_name": "小米",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "AI4S方向--大模型-2027届",
+      "batch": "2027春招",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1185679.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_campus&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：大模型算法",
+      "source_name": "2027人工智能校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
+    },
+    {
+      "id": 240,
+      "dedup_key": "job_65b7c8ba977a333d",
+      "company_name": "蜜雪集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027届校招-数据开发方向(J13402)",
+      "batch": "2027春招",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "郑州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1183718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_campus&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：数据开发",
+      "source_name": "2027数据校招每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "published_at": "2026-11-30T23:59:59+08:00"
     }
   ]
 }

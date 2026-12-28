@@ -2,18 +2,18 @@ name: Auto Update CS Campus Jobs
 
 on:
   schedule:
-    # 每 4 小时自动运行一次（UTC 0,4,8,12,16,20 -> 北京时间 8,12,16,20,0,4 点）
-    - cron: "0 */4 * * *"
+    # 每天自动收集并更新 2 次：北京时间 08:30 (UTC 00:30) 与 20:30 (UTC 12:30)
+    - cron: "30 0,12 * * *"
   workflow_dispatch:
     inputs:
       check_links:
         description: "是否同步执行在招岗位链接活性巡检"
         required: false
         default: "true"
-      seed_demo:
-        description: "是否重新导入内置演示数据"
+      max_llm:
+        description: "单次运行最多调用 AI 清洗的新增岗位数"
         required: false
-        default: "false"
+        default: "20"
 
 permissions:
   contents: write
@@ -30,20 +30,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run auto-update pipeline
+      - name: Run daily auto-update pipeline
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://zhaopin.baofulc2027.top' }}
-          SITE_TITLE: ${{ vars.SITE_TITLE || '2027届计算机校招聚合看板' }}
+          SITE_TITLE: ${{ vars.SITE_TITLE || '2027届计算机校招信息看板' }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://newapi.dragon3api.com/v1' }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: |
-          ARGS="--all"
-          if [ "${{ github.event.inputs.seed_demo }}" = "true" ]; then
-            ARGS="$ARGS --seed-demo"
-          fi
+          MAX_LLM="${{ github.event.inputs.max_llm || '20' }}"
+          ARGS="--all --max-llm $MAX_LLM"
           if [ "${{ github.event.inputs.check_links }}" != "false" ]; then
             ARGS="$ARGS --check-links"
           fi
@@ -60,6 +58,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to publish."
           else
-            git commit -m "chore: auto-update campus jobs data"
+            git commit -m "chore: daily auto-update CS campus jobs"
             git push
           fi
