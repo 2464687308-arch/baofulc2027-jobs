@@ -2,7 +2,7 @@ const EMPLOYER_TYPES = [
   { key: "all", label: "全部单位" },
   { key: "central_soe", label: "央企" },
   { key: "local_soe", label: "国企" },
-  { key: "public_institution", label: "事业单位" },
+  { key: "public_institution", label: "事业单位/事业编" },
   { key: "private", label: "私企/民企" },
   { key: "foreign", label: "外企" },
 ];

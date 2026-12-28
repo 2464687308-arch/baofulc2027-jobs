@@ -14,6 +14,25 @@ from typing import List, Tuple
 
 from crawler.config import HTTP_TIMEOUT_SECONDS
 from crawler.models import JobRecord
+from crawler.status_engine import infer_batch, infer_education
+
+_KNOWN_CITIES = (
+    "北京", "上海", "天津", "重庆", "深圳", "广州", "杭州", "南京", "成都", "武汉",
+    "西安", "合肥", "苏州", "宁波", "青岛", "厦门", "长沙", "郑州", "福州", "哈尔滨",
+    "沈阳", "大连", "济南", "昆明", "兰州", "太原", "海口", "贵阳", "南宁", "长春",
+    "南昌", "石家庄", "珠海", "无锡", "常州", "佛山", "东莞", "温州", "烟台", "徐州",
+    "呼和浩特", "乌鲁木齐", "银川", "西宁", "拉萨", "清远", "莆田", "岳麓山",
+)
+
+
+def _infer_city_from_title(title: str, default_locations: List[str]) -> List[str]:
+    found: List[str] = []
+    for city in _KNOWN_CITIES:
+        if city in title:
+            norm = "长沙" if city == "岳麓山" else city
+            if norm not in found:
+                found.append(norm)
+    return found or list(default_locations)
 
 
 class _LinkExtractor(HTMLParser):
@@ -80,7 +99,14 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
         k.lower()
         for k in (source_cfg.get("title_keywords") or ["招聘", "校招", "春招提前批", "提前批", "春招", "实习", "招录"])
     ]
+    exclude_keywords = [
+        k.lower()
+        for k in (source_cfg.get("exclude_keywords") or ["结果公示", "拟聘", "公示", "暂行规定", "幼儿园", "中小学"])
+    ]
     url_pattern = source_cfg.get("url_pattern", "")
+    default_directions = list(source_cfg.get("default_directions") or [])
+    default_tags = list(source_cfg.get("default_tags") or [])
+    assume_cs = bool(source_cfg.get("assume_cs_eligible", False))
     fetch_detail = bool(source_cfg.get("fetch_detail", False))
     limit = int(source_cfg.get("limit", 20))
 
@@ -91,14 +117,19 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
     seen_urls = set()
     jobs: List[JobRecord] = []
     for title, href in parser.links:
-        if len(title) < 6:
+        title = title.replace("\xa0", " ").strip()
+        title = re.sub(r"^\d+\.\s*", "", title).strip()
+        if len(title) < 8:
             continue
         if href.startswith(("javascript:", "mailto:", "#")):
             continue
         full_url = urllib.parse.urljoin(list_url, href)
         if full_url in seen_urls:
             continue
-        if title_keywords and not any(k in title.lower() for k in title_keywords):
+        t_low = title.lower()
+        if exclude_keywords and any(ex in t_low for ex in exclude_keywords):
+            continue
+        if title_keywords and not any(k in t_low for k in title_keywords):
             continue
         if url_pattern and not re.search(url_pattern, full_url):
             continue
@@ -111,21 +142,38 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
             except Exception:
                 pass
 
-        company = default_company or re.split(r"202\d|公开招聘|校园招聘|招聘公告|招聘启事|春招|秋招", title)[0].strip("【】[]()（）-—:： ")
+        company = default_company or re.split(
+            r"202\d|公开招聘|校园招聘|招聘公告|招聘启事|招聘简章|人才招聘|人才引进|诚聘|春招|秋招|（",
+            title,
+        )[0].strip("【】[]()（）-—:：丨| ")
+        locations = _infer_city_from_title(title, default_locations)
+        batch = infer_batch(title=title, raw_text=raw_text, fallback_batch=default_batch)
+        education = infer_education(title=title, raw_text=raw_text)
+
+        tags = list(default_tags)
+        if default_employer_type == "public_institution" and not any(k in title for k in ("编外", "非事业编", "派遣")):
+            if "事业编" not in tags:
+                tags.insert(0, "事业编")
+
         jobs.append(
             JobRecord(
                 company_name=company[:28] or source_name,
                 employer_type=default_employer_type,
+                employer_tags=tags,
                 title=title[:100],
-                batch=default_batch,
-                locations=list(default_locations),
+                batch=batch,
+                directions=list(default_directions),
+                is_cs_eligible=True if assume_cs else True,
+                cs_eligible_note="计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）",
+                education=education,
+                locations=locations,
                 apply_method="notice_only",
                 apply_url=full_url,
                 source_url=full_url,
                 deadline_type="rolling",
-                summary=raw_text[:120],
+                summary=f"{source_name}收录；{title[:80]}",
                 source_name=source_name,
-                raw_text=raw_text,
+                raw_text=raw_text + (" 计算机 软件 信息" if assume_cs else ""),
             )
         )
         if len(jobs) >= limit:
