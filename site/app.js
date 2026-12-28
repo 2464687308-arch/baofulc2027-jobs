@@ -9,6 +9,13 @@ const EMPLOYER_TYPES = [
 
 const EMPLOYER_LABEL_MAP = Object.fromEntries(EMPLOYER_TYPES.map((t) => [t.key, t.label]));
 
+const STATUS_OPTIONS = [
+  { value: "closing_soon", label: "7天内即将截止" },
+  { value: "open", label: "热招中 / 招满即止" },
+  { value: "upcoming", label: "即将开启（预告）" },
+  { value: "closed", label: "已截止（往期参考）" },
+];
+
 const THEME_KEY = "baofulc2027_theme_v1";
 const CLOSING_SOON_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -39,6 +46,12 @@ const CITY_ALIAS_MAP = {
   china: "",
 };
 
+const EDUCATION_LABELS = {
+  bachelor: "本科+",
+  master: "硕士+",
+  phd: "博士+",
+};
+
 function normalizeLocationLabel(raw) {
   const s = String(raw || "").trim().replace(/市$/, "");
   if (!s) return "";
@@ -48,12 +61,6 @@ function normalizeLocationLabel(raw) {
   }
   return s;
 }
-
-const EDUCATION_LABELS = {
-  bachelor: "本科+",
-  master: "硕士+",
-  phd: "博士+",
-};
 
 function inferClientEducation(job) {
   if (job.education && EDUCATION_LABELS[job.education]) {
@@ -70,15 +77,23 @@ const state = {
   jobs: [],
   generatedAt: "",
   siteUrl: "",
+  openDropdown: null,
+  filterOptions: {
+    batch: [],
+    direction: [],
+    location: [],
+    education: [],
+    status: [],
+  },
   filters: {
     query: "",
     onlyOpen: true,
-    employerType: "all",
-    batch: "all",
-    direction: "all",
-    location: "all",
-    education: "all",
-    status: "all",
+    employerTypes: new Set(),
+    batch: new Set(),
+    direction: new Set(),
+    location: new Set(),
+    education: new Set(),
+    status: new Set(),
     sort: "deadline_asc",
   },
 };
@@ -98,11 +113,13 @@ const el = {
   searchInput: document.getElementById("search-input"),
   onlyOpenToggle: document.getElementById("only-open-toggle"),
   employerTabs: document.getElementById("employer-tabs"),
-  batchFilter: document.getElementById("batch-filter"),
-  directionFilter: document.getElementById("direction-filter"),
-  locationFilter: document.getElementById("location-filter"),
-  educationFilter: document.getElementById("education-filter"),
-  statusFilter: document.getElementById("status-filter"),
+  msContainers: {
+    batch: document.getElementById("ms-batch"),
+    direction: document.getElementById("ms-direction"),
+    location: document.getElementById("ms-location"),
+    education: document.getElementById("ms-education"),
+    status: document.getElementById("ms-status"),
+  },
   sortSelect: document.getElementById("sort-select"),
   resetFilters: document.getElementById("reset-filters"),
   resultSummary: document.getElementById("result-summary"),
@@ -228,48 +245,135 @@ function hydrateJobs(rawJobs) {
       employer_type_label: EMPLOYER_LABEL_MAP[normalizedType] || "私企/民企",
       normalizedLocations,
       education,
-      educationLabel: EDUCATION_LABELS[education] || "",
+      educationLabel: EDUCATION_LABELS[education] || "本科+",
       live: evaluateLiveStatus(job),
     };
   });
 }
 
-function populateDynamicFilters() {
-  const batches = [...new Set(state.jobs.map((j) => j.batch).filter(Boolean))];
-  const directions = [...new Set(state.jobs.flatMap((j) => j.directions || []))];
-
-  const locCounts = new Map();
-  for (const j of state.jobs) {
-    for (const loc of j.normalizedLocations || []) {
-      locCounts.set(loc, (locCounts.get(loc) || 0) + 1);
-    }
+function countMap(items) {
+  const m = new Map();
+  for (const x of items) {
+    if (!x) continue;
+    m.set(x, (m.get(x) || 0) + 1);
   }
-  const locations = [...locCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"));
+  return [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"));
+}
 
-  el.batchFilter.innerHTML =
-    '<option value="all">全部批次</option>' +
-    batches.map((b) => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join("");
+function populateDynamicFilters() {
+  state.filterOptions.batch = countMap(state.jobs.map((j) => j.batch)).map(([v, c]) => ({
+    value: v,
+    label: v,
+    count: c,
+  }));
 
-  el.directionFilter.innerHTML =
-    '<option value="all">全部方向</option>' +
-    directions.map((d) => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
+  state.filterOptions.direction = countMap(state.jobs.flatMap((j) => j.directions || [])).map(([v, c]) => ({
+    value: v,
+    label: v,
+    count: c,
+  }));
 
-  el.locationFilter.innerHTML =
-    '<option value="all">全部地点</option>' +
-    locations
-      .map(([loc, cnt]) => `<option value="${escapeHtml(loc)}">${escapeHtml(loc)} (${cnt})</option>`)
-      .join("");
+  state.filterOptions.location = countMap(state.jobs.flatMap((j) => j.normalizedLocations || [])).map(([v, c]) => ({
+    value: v,
+    label: v,
+    count: c,
+  }));
 
   const eduCounts = { bachelor: 0, master: 0, phd: 0 };
   for (const j of state.jobs) {
     if (eduCounts[j.education] !== undefined) eduCounts[j.education] += 1;
   }
-  el.educationFilter.innerHTML = `
-    <option value="all">全部学历</option>
-    <option value="bachelor">本科+ (${eduCounts.bachelor})</option>
-    <option value="master">硕士+ (${eduCounts.master})</option>
-    <option value="phd">博士+ (${eduCounts.phd})</option>
+  state.filterOptions.education = [
+    { value: "bachelor", label: "本科+", count: eduCounts.bachelor },
+    { value: "master", label: "硕士+", count: eduCounts.master },
+    { value: "phd", label: "博士+", count: eduCounts.phd },
+  ];
+
+  const statusCounts = {};
+  for (const j of state.jobs) {
+    statusCounts[j.live.status] = (statusCounts[j.live.status] || 0) + 1;
+  }
+  state.filterOptions.status = STATUS_OPTIONS.map((opt) => ({
+    ...opt,
+    count: statusCounts[opt.value] || 0,
+  }));
+
+  renderAllMultiSelects();
+}
+
+function getMultiSelectSummary(filterKey, placeholder) {
+  const selected = [...state.filters[filterKey]];
+  if (selected.length === 0) return placeholder;
+  const optMap = new Map(state.filterOptions[filterKey].map((o) => [o.value, o.label]));
+  const labels = selected.map((v) => optMap.get(v) || v);
+  if (labels.length <= 2) return labels.join("、");
+  return `${labels.slice(0, 2).join("、")} +${labels.length - 2}`;
+}
+
+function renderMultiSelect(filterKey, searchTerm = "") {
+  const container = el.msContainers[filterKey];
+  if (!container) return;
+  const placeholder = container.dataset.placeholder || "全部";
+  const searchable = container.dataset.searchable === "true";
+  const selectedSet = state.filters[filterKey];
+  const isOpen = state.openDropdown === filterKey;
+  const summary = getMultiSelectSummary(filterKey, placeholder);
+  const q = searchTerm.trim().toLowerCase();
+
+  const opts = state.filterOptions[filterKey].filter(
+    (o) => !q || o.label.toLowerCase().includes(q)
+  );
+
+  container.innerHTML = `
+    <button
+      type="button"
+      class="ms-trigger ${selectedSet.size > 0 ? "has-value" : ""}"
+      data-ms-toggle="${filterKey}"
+      aria-expanded="${isOpen}"
+      title="${escapeHtml(summary)}"
+    >${escapeHtml(summary)}</button>
+    <div class="ms-menu ${isOpen ? "" : "hidden"}" data-ms-menu="${filterKey}">
+      ${
+        searchable
+          ? `<input type="search" class="ms-search" data-ms-search="${filterKey}" value="${escapeHtml(searchTerm)}" placeholder="搜索城市..." autocomplete="off" />`
+          : ""
+      }
+      <div class="ms-options">
+        ${
+          opts.length
+            ? opts
+                .map(
+                  (o) => `
+                <label class="ms-option">
+                  <input type="checkbox" data-ms-check="${filterKey}" value="${escapeHtml(o.value)}" ${selectedSet.has(o.value) ? "checked" : ""} />
+                  <span>${escapeHtml(o.label)}</span>
+                  <span class="ms-option-count">${o.count}</span>
+                </label>`
+                )
+                .join("")
+            : `<div class="muted" style="padding:8px;text-align:center;">无匹配项</div>`
+        }
+      </div>
+      <div class="ms-footer">
+        <button type="button" class="ms-clear" data-ms-clear="${filterKey}">清空</button>
+        <button type="button" class="ms-done" data-ms-done="${filterKey}">完成</button>
+      </div>
+    </div>
   `;
+
+  if (isOpen && searchable && searchTerm) {
+    const inp = container.querySelector(`[data-ms-search="${filterKey}"]`);
+    if (inp) {
+      inp.focus();
+      inp.setSelectionRange(inp.value.length, inp.value.length);
+    }
+  }
+}
+
+function renderAllMultiSelects() {
+  for (const key of Object.keys(el.msContainers)) {
+    renderMultiSelect(key);
+  }
 }
 
 function updateTopStats() {
@@ -288,12 +392,13 @@ function updateTopStats() {
 
 function renderEmployerTabs() {
   const basePool = state.filters.onlyOpen ? state.jobs.filter((j) => j.live.canApply) : state.jobs;
+  const selected = state.filters.employerTypes;
   el.employerTabs.innerHTML = EMPLOYER_TYPES.map((t) => {
     const count =
       t.key === "all" ? basePool.length : basePool.filter((j) => j.employer_type === t.key).length;
-    const active = state.filters.employerType === t.key ? "active" : "";
+    const isActive = t.key === "all" ? selected.size === 0 : selected.has(t.key);
     return `
-      <button type="button" class="emp-tab ${active}" data-emp-type="${t.key}">
+      <button type="button" class="emp-tab ${isActive ? "active" : ""}" data-emp-type="${t.key}" aria-pressed="${isActive}">
         <span>${t.label}</span>
         <span class="tab-num">${count}</span>
       </button>
@@ -307,12 +412,12 @@ function getFilteredJobs() {
 
   let list = state.jobs.filter((job) => {
     if (f.onlyOpen && !job.live.canApply) return false;
-    if (f.employerType !== "all" && job.employer_type !== f.employerType) return false;
-    if (f.batch !== "all" && job.batch !== f.batch) return false;
-    if (f.direction !== "all" && !(job.directions || []).includes(f.direction)) return false;
-    if (f.location !== "all" && !(job.normalizedLocations || []).includes(f.location)) return false;
-    if (f.education !== "all" && job.education !== f.education) return false;
-    if (f.status !== "all" && job.live.status !== f.status) return false;
+    if (f.employerTypes.size > 0 && !f.employerTypes.has(job.employer_type)) return false;
+    if (f.batch.size > 0 && !f.batch.has(job.batch)) return false;
+    if (f.direction.size > 0 && !(job.directions || []).some((d) => f.direction.has(d))) return false;
+    if (f.location.size > 0 && !(job.normalizedLocations || []).some((loc) => f.location.has(loc))) return false;
+    if (f.education.size > 0 && !f.education.has(job.education)) return false;
+    if (f.status.size > 0 && !f.status.has(job.live.status)) return false;
     if (q) {
       const haystack = [
         job.company_name,
@@ -320,7 +425,9 @@ function getFilteredJobs() {
         ...(job.employer_tags || []),
         job.title,
         job.batch,
+        job.educationLabel,
         ...(job.directions || []),
+        ...(job.normalizedLocations || []),
         ...(job.locations || []),
         job.cs_eligible_note,
         job.summary,
@@ -338,7 +445,6 @@ function getFilteredJobs() {
     public_institution: 3,
     private: 4,
     foreign: 5,
-    other: 6,
   };
 
   list.sort((a, b) => {
@@ -448,7 +554,7 @@ function renderBoard() {
     el.jobsContainer.innerHTML = `
       <div class="empty-state">
         <p>当前筛选条件下暂无匹配岗位。</p>
-        <p class="muted">可以尝试取消勾选「仅看当前可投递」或切换其他单位性质。</p>
+        <p class="muted">可以尝试取消勾选「仅看当前可投递」或放宽多选筛选条件。</p>
       </div>
     `;
     return;
@@ -482,6 +588,8 @@ function openDetailModal(dedupKey) {
       </div>`
     : "";
 
+  const displayLocs = job.normalizedLocations?.length ? job.normalizedLocations : job.locations || [];
+
   el.modalBody.innerHTML = `
     <div class="detail-grid">
       <div class="detail-block">
@@ -494,7 +602,7 @@ function openDetailModal(dedupKey) {
       </div>
       <div class="detail-block">
         <h4>工作城市</h4>
-        <p>${escapeHtml((job.locations || []).join(" / ") || "全国多地 / 详见官网")}</p>
+        <p>${escapeHtml(displayLocs.join(" / ") || "全国多地 / 详见官网")}</p>
       </div>
       <div class="detail-block">
         <h4>岗位方向与学历要求</h4>
@@ -579,45 +687,24 @@ function bindEvents() {
 
   el.onlyOpenToggle.addEventListener("change", (e) => {
     state.filters.onlyOpen = e.target.checked;
-    if (state.filters.onlyOpen && state.filters.status === "closed") {
-      state.filters.status = "all";
-      el.statusFilter.value = "all";
+    if (state.filters.onlyOpen && state.filters.status.has("closed")) {
+      state.filters.status.delete("closed");
+      renderMultiSelect("status");
     }
     renderBoard();
   });
 
+  // 单位性质多选胶囊
   el.employerTabs.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-emp-type]");
     if (!btn) return;
-    state.filters.employerType = btn.dataset.empType;
-    renderBoard();
-  });
-
-  el.batchFilter.addEventListener("change", (e) => {
-    state.filters.batch = e.target.value;
-    renderBoard();
-  });
-
-  el.directionFilter.addEventListener("change", (e) => {
-    state.filters.direction = e.target.value;
-    renderBoard();
-  });
-
-  el.locationFilter.addEventListener("change", (e) => {
-    state.filters.location = e.target.value;
-    renderBoard();
-  });
-
-  el.educationFilter.addEventListener("change", (e) => {
-    state.filters.education = e.target.value;
-    renderBoard();
-  });
-
-  el.statusFilter.addEventListener("change", (e) => {
-    state.filters.status = e.target.value;
-    if (["closed", "upcoming"].includes(state.filters.status) && state.filters.onlyOpen) {
-      state.filters.onlyOpen = false;
-      el.onlyOpenToggle.checked = false;
+    const key = btn.dataset.empType;
+    if (key === "all") {
+      state.filters.employerTypes.clear();
+    } else if (state.filters.employerTypes.has(key)) {
+      state.filters.employerTypes.delete(key);
+    } else {
+      state.filters.employerTypes.add(key);
     }
     renderBoard();
   });
@@ -628,29 +715,85 @@ function bindEvents() {
   });
 
   el.resetFilters.addEventListener("click", () => {
-    state.filters = {
-      query: "",
-      onlyOpen: true,
-      employerType: "all",
-      batch: "all",
-      direction: "all",
-      location: "all",
-      education: "all",
-      status: "all",
-      sort: "deadline_asc",
-    };
+    state.filters.query = "";
+    state.filters.onlyOpen = true;
+    state.filters.employerTypes.clear();
+    state.filters.batch.clear();
+    state.filters.direction.clear();
+    state.filters.location.clear();
+    state.filters.education.clear();
+    state.filters.status.clear();
+    state.filters.sort = "deadline_asc";
+    state.openDropdown = null;
     el.searchInput.value = "";
     el.onlyOpenToggle.checked = true;
-    el.batchFilter.value = "all";
-    el.directionFilter.value = "all";
-    el.locationFilter.value = "all";
-    el.educationFilter.value = "all";
-    el.statusFilter.value = "all";
     el.sortSelect.value = "deadline_asc";
+    renderAllMultiSelects();
+    renderBoard();
+  });
+
+  // 多选下拉交互
+  document.addEventListener("input", (e) => {
+    const searchInp = e.target.closest("[data-ms-search]");
+    if (searchInp) {
+      renderMultiSelect(searchInp.dataset.msSearch, searchInp.value);
+    }
+  });
+
+  document.addEventListener("change", (e) => {
+    const cb = e.target.closest("[data-ms-check]");
+    if (!cb) return;
+    const key = cb.dataset.msCheck;
+    const val = cb.value;
+    if (cb.checked) {
+      state.filters[key].add(val);
+      if (key === "status" && (val === "closed" || val === "upcoming") && state.filters.onlyOpen) {
+        state.filters.onlyOpen = false;
+        el.onlyOpenToggle.checked = false;
+      }
+    } else {
+      state.filters[key].delete(val);
+    }
+    const trigger = el.msContainers[key]?.querySelector(".ms-trigger");
+    if (trigger) {
+      const summary = getMultiSelectSummary(key, el.msContainers[key].dataset.placeholder || "全部");
+      trigger.textContent = summary;
+      trigger.title = summary;
+      trigger.classList.toggle("has-value", state.filters[key].size > 0);
+    }
     renderBoard();
   });
 
   document.addEventListener("click", (e) => {
+    const toggleBtn = e.target.closest("[data-ms-toggle]");
+    if (toggleBtn) {
+      const key = toggleBtn.dataset.msToggle;
+      state.openDropdown = state.openDropdown === key ? null : key;
+      renderAllMultiSelects();
+      return;
+    }
+
+    const clearBtn = e.target.closest("[data-ms-clear]");
+    if (clearBtn) {
+      const key = clearBtn.dataset.msClear;
+      state.filters[key].clear();
+      renderMultiSelect(key);
+      renderBoard();
+      return;
+    }
+
+    const doneBtn = e.target.closest("[data-ms-done]");
+    if (doneBtn) {
+      state.openDropdown = null;
+      renderAllMultiSelects();
+      return;
+    }
+
+    if (state.openDropdown && !e.target.closest(".multi-select")) {
+      state.openDropdown = null;
+      renderAllMultiSelects();
+    }
+
     if (e.target.closest("[data-close-modal='true']")) {
       closeDetailModal();
       return;
@@ -674,6 +817,10 @@ function bindEvents() {
     if (e.key === "Escape") {
       closeDetailModal();
       closeRssModal();
+      if (state.openDropdown) {
+        state.openDropdown = null;
+        renderAllMultiSelects();
+      }
     }
   });
 }

@@ -6,7 +6,7 @@
   <title>2027届计算机校招信息看板 | 央国企·事业单位·私企·外企自动更新</title>
   <meta name="description" content="专注计算机专业及可投递的2027届校园招聘自动更新信息看板，精准区分央企、国企、事业单位、私企民企与外企，实时显示当前是否可投递、官方投递链接与精确截止倒计时。" />
   <link rel="alternate" type="application/rss+xml" title="计算机校招更新 RSS" href="./rss.xml" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=20261228d" />
 </head>
 <body>
   <header class="topbar">
@@ -73,47 +73,30 @@
           </label>
         </div>
 
-        <!-- 第二行：企业/单位性质一级分类 -->
-        <div id="employer-tabs" class="employer-tabs" role="tablist" aria-label="单位性质筛选"></div>
+        <!-- 第二行：企业/单位性质一级分类（支持多选） -->
+        <div id="employer-tabs" class="employer-tabs" role="group" aria-label="单位性质多选筛选"></div>
 
-        <!-- 第三行：批次、方向、状态、排序 -->
+        <!-- 第三行：批次、方向、地点、学历、状态（均支持多选）+ 排序 -->
         <div class="filter-row-secondary">
           <div class="select-group">
-            <label for="batch-filter">招聘批次</label>
-            <select id="batch-filter">
-              <option value="all">全部批次</option>
-            </select>
+            <label>招聘批次（可多选）</label>
+            <div id="ms-batch" class="multi-select" data-filter="batch" data-placeholder="全部批次"></div>
           </div>
           <div class="select-group">
-            <label for="direction-filter">岗位方向</label>
-            <select id="direction-filter">
-              <option value="all">全部方向</option>
-            </select>
+            <label>岗位方向（可多选）</label>
+            <div id="ms-direction" class="multi-select" data-filter="direction" data-placeholder="全部方向"></div>
           </div>
           <div class="select-group">
-            <label for="location-filter">工作地点</label>
-            <select id="location-filter">
-              <option value="all">全部地点</option>
-            </select>
+            <label>工作地点（可多选）</label>
+            <div id="ms-location" class="multi-select" data-filter="location" data-placeholder="全部地点" data-searchable="true"></div>
           </div>
           <div class="select-group">
-            <label for="education-filter">学历要求</label>
-            <select id="education-filter">
-              <option value="all">全部学历</option>
-              <option value="bachelor">本科+</option>
-              <option value="master">硕士+</option>
-              <option value="phd">博士+</option>
-            </select>
+            <label>学历要求（可多选）</label>
+            <div id="ms-education" class="multi-select" data-filter="education" data-placeholder="全部学历"></div>
           </div>
           <div class="select-group">
-            <label for="status-filter">投递状态</label>
-            <select id="status-filter">
-              <option value="all">全部状态</option>
-              <option value="closing_soon">7天内即将截止</option>
-              <option value="open">热招中 / 招满即止</option>
-              <option value="upcoming">即将开启（预告）</option>
-              <option value="closed">已截止（往期参考）</option>
-            </select>
+            <label>投递状态（可多选）</label>
+            <div id="ms-status" class="multi-select" data-filter="status" data-placeholder="全部状态"></div>
           </div>
           <div class="select-group">
             <label for="sort-select">排序方式</label>
@@ -203,6 +186,6 @@
     </div>
   </footer>
 
-  <script type="module" src="./app.js?v=20261228c"></script>
+  <script type="module" src="./app.js?v=20261228d"></script>
 </body>
 </html>
