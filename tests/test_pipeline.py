@@ -20,7 +20,7 @@ from crawler.models import JobRecord, build_dedup_key
 from crawler.sources.beisen_zhiye import _normalize_city
 from crawler.sources.markdown_table import parse_markdown_tables
 from crawler.sources.seed_demo import fetch_demo_jobs
-from crawler.status_engine import BEIJING_TZ, compute_apply_status, infer_batch
+from crawler.status_engine import BEIJING_TZ, compute_apply_status, infer_batch, infer_education
 from crawler.storage import JobStorage
 
 
@@ -99,6 +99,12 @@ class TestStatusEngine(unittest.TestCase):
             ),
             "2027/28实习",
         )
+
+    def test_infer_education(self) -> None:
+        self.assertEqual(infer_education(raw_text="本科及以上学历，硕士优先"), "bachelor")
+        self.assertEqual(infer_education(raw_text="全日制硕士研究生及以上学历"), "master")
+        self.assertEqual(infer_education(title="软件研发工程师（博士）"), "phd")
+        self.assertEqual(infer_education(title="开发工程师"), "unknown")
 
 
 class TestEmployerClassifier(unittest.TestCase):

@@ -7,7 +7,7 @@ import re
 from dataclasses import dataclass, field, asdict
 from typing import Any, Dict, List, Optional
 
-from crawler.status_engine import compute_apply_status, now_beijing
+from crawler.status_engine import compute_apply_status, infer_education, now_beijing
 
 
 def build_dedup_key(company_name: str, batch: str, title: str, apply_url: str = "") -> str:
@@ -32,6 +32,7 @@ class JobRecord:
     directions: List[str] = field(default_factory=list)
     is_cs_eligible: bool = True
     cs_eligible_note: str = "计算机/软件/网安/电子信息等相关专业可投"
+    education: str = "unknown"  # bachelor | master | phd | unknown
     locations: List[str] = field(default_factory=list)
     apply_status: str = "open"  # open | closing_soon | upcoming | closed | unknown
     apply_method: str = "online"  # online | email | wechat | notice_only
@@ -60,6 +61,11 @@ class JobRecord:
             self.last_verified_at = now_iso
         if not self.apply_url and self.apply_method == "online":
             self.apply_url = self.source_url
+        if self.education not in ("bachelor", "master", "phd"):
+            self.education = infer_education(
+                title=self.title,
+                raw_text=f"{self.cs_eligible_note} {self.summary} {self.raw_text}",
+            )
 
         status, reason = compute_apply_status(
             apply_start_at=self.apply_start_at,

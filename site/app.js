@@ -49,6 +49,23 @@ function normalizeLocationLabel(raw) {
   return s;
 }
 
+const EDUCATION_LABELS = {
+  bachelor: "本科+",
+  master: "硕士+",
+  phd: "博士+",
+};
+
+function inferClientEducation(job) {
+  if (job.education && EDUCATION_LABELS[job.education]) {
+    return job.education;
+  }
+  const t = `${job.title || ""} ${job.cs_eligible_note || ""} ${job.summary || ""}`.toLowerCase();
+  if (["本科", "本硕", "学士", "bachelor", "undergraduate"].some((k) => t.includes(k))) return "bachelor";
+  if (["硕士", "硕博", "研究生", "master"].some((k) => t.includes(k))) return "master";
+  if (["博士", "博士后", "phd", "ph.d"].some((k) => t.includes(k))) return "phd";
+  return "unknown";
+}
+
 const state = {
   jobs: [],
   generatedAt: "",
@@ -60,6 +77,7 @@ const state = {
     batch: "all",
     direction: "all",
     location: "all",
+    education: "all",
     status: "all",
     sort: "deadline_asc",
   },
@@ -83,6 +101,7 @@ const el = {
   batchFilter: document.getElementById("batch-filter"),
   directionFilter: document.getElementById("direction-filter"),
   locationFilter: document.getElementById("location-filter"),
+  educationFilter: document.getElementById("education-filter"),
   statusFilter: document.getElementById("status-filter"),
   sortSelect: document.getElementById("sort-select"),
   resetFilters: document.getElementById("reset-filters"),
@@ -202,11 +221,14 @@ function hydrateJobs(rawJobs) {
     const normalizedLocations = [
       ...new Set((job.locations || []).map(normalizeLocationLabel).filter(Boolean)),
     ];
+    const education = inferClientEducation(job);
     return {
       ...job,
       employer_type: normalizedType,
       employer_type_label: EMPLOYER_LABEL_MAP[normalizedType] || "私企/民企",
       normalizedLocations,
+      education,
+      educationLabel: EDUCATION_LABELS[education] || "",
       live: evaluateLiveStatus(job),
     };
   });
@@ -237,6 +259,17 @@ function populateDynamicFilters() {
     locations
       .map(([loc, cnt]) => `<option value="${escapeHtml(loc)}">${escapeHtml(loc)} (${cnt})</option>`)
       .join("");
+
+  const eduCounts = { bachelor: 0, master: 0, phd: 0 };
+  for (const j of state.jobs) {
+    if (eduCounts[j.education] !== undefined) eduCounts[j.education] += 1;
+  }
+  el.educationFilter.innerHTML = `
+    <option value="all">全部学历</option>
+    <option value="bachelor">本科+ (${eduCounts.bachelor})</option>
+    <option value="master">硕士+ (${eduCounts.master})</option>
+    <option value="phd">博士+ (${eduCounts.phd})</option>
+  `;
 }
 
 function updateTopStats() {
@@ -278,6 +311,7 @@ function getFilteredJobs() {
     if (f.batch !== "all" && job.batch !== f.batch) return false;
     if (f.direction !== "all" && !(job.directions || []).includes(f.direction)) return false;
     if (f.location !== "all" && !(job.normalizedLocations || []).includes(f.location)) return false;
+    if (f.education !== "all" && job.education !== f.education) return false;
     if (f.status !== "all" && job.live.status !== f.status) return false;
     if (q) {
       const haystack = [
@@ -378,6 +412,7 @@ function renderJobCard(job) {
         </div>
         <h3 class="job-title" data-open-detail="${escapeHtml(job.dedup_key)}">${escapeHtml(job.title)}</h3>
         <div class="tags-row">
+          ${job.educationLabel ? `<span class="tag tag-edu">🎓 ${escapeHtml(job.educationLabel)}</span>` : ""}
           ${dirs.map((d) => `<span class="tag">${escapeHtml(d)}</span>`).join("")}
           ${cities.map((c) => `<span class="tag tag-city">📍 ${escapeHtml(c)}</span>`).join("")}
           ${displayLocs.length > 4 ? `<span class="tag">+${displayLocs.length - 4}城</span>` : ""}
@@ -462,8 +497,8 @@ function openDetailModal(dedupKey) {
         <p>${escapeHtml((job.locations || []).join(" / ") || "全国多地 / 详见官网")}</p>
       </div>
       <div class="detail-block">
-        <h4>岗位方向</h4>
-        <p>${escapeHtml((job.directions || []).join(" / ") || "通用科技")}</p>
+        <h4>岗位方向与学历要求</h4>
+        <p>${escapeHtml((job.directions || []).join(" / ") || "通用科技")}${job.educationLabel ? ` · ${escapeHtml(job.educationLabel)}` : ""}</p>
       </div>
     </div>
 
@@ -573,6 +608,11 @@ function bindEvents() {
     renderBoard();
   });
 
+  el.educationFilter.addEventListener("change", (e) => {
+    state.filters.education = e.target.value;
+    renderBoard();
+  });
+
   el.statusFilter.addEventListener("change", (e) => {
     state.filters.status = e.target.value;
     if (["closed", "upcoming"].includes(state.filters.status) && state.filters.onlyOpen) {
@@ -595,6 +635,7 @@ function bindEvents() {
       batch: "all",
       direction: "all",
       location: "all",
+      education: "all",
       status: "all",
       sort: "deadline_asc",
     };
@@ -603,6 +644,7 @@ function bindEvents() {
     el.batchFilter.value = "all";
     el.directionFilter.value = "all";
     el.locationFilter.value = "all";
+    el.educationFilter.value = "all";
     el.statusFilter.value = "all";
     el.sortSelect.value = "deadline_asc";
     renderBoard();

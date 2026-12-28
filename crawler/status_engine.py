@@ -158,3 +158,27 @@ def infer_batch(
             return "2028秋招"
 
     return fallback_batch or "2027校招"
+
+
+EDUCATION_LABELS = {
+    "bachelor": "本科+",
+    "master": "硕士+",
+    "phd": "博士+",
+    "unknown": "",
+}
+
+
+def infer_education(title: str = "", raw_text: str = "", degree_hint: str = "") -> str:
+    """根据岗位标题、要求原文和 ATS 学历字段推断最低学历要求：bachelor | master | phd | unknown。"""
+    for src in (degree_hint or "", title or "", (raw_text or "")[:600]):
+        low = src.lower()
+        if not low.strip():
+            continue
+        # 优先看最低门槛（如“本科及以上，硕士优先”最低门槛仍是本科+）
+        if any(k in low for k in ("本科", "本硕", "学士", "bachelor", "undergraduate")):
+            return "bachelor"
+        if any(k in low for k in ("硕士", "硕博", "研究生", "master")):
+            return "master"
+        if any(k in low for k in ("博士", "博士后", "phd", "ph.d", "postdoc")):
+            return "phd"
+    return "unknown"

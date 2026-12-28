@@ -13,7 +13,7 @@ from typing import List, Set
 
 from crawler.config import HTTP_TIMEOUT_SECONDS
 from crawler.models import JobRecord
-from crawler.status_engine import infer_batch, parse_beijing_dt
+from crawler.status_engine import infer_batch, infer_education, parse_beijing_dt
 
 _EXPERIENCED_HIRE_RE = re.compile(r"[3-9]\s*年及以上[^\n。；;]{0,12}(?:工作|开发|研发|从业|相关|项目)经验")
 
@@ -179,6 +179,8 @@ def fetch_beisen_jobs(source_cfg: dict) -> List[JobRecord]:
             summary = "；".join(summary_parts)[:140]
 
             cs_note = req_text[:100] if req_text else "计算机/软件/电子信息等相关专业可投（详见官网要求）"
+            degree_raw = str(item.get("Degree") or "").strip()
+            education = infer_education(title=title, raw_text=req_text, degree_hint=degree_raw)
 
             jobs.append(
                 JobRecord(
@@ -189,6 +191,7 @@ def fetch_beisen_jobs(source_cfg: dict) -> List[JobRecord]:
                     locations=cities[:6],
                     is_cs_eligible=True,
                     cs_eligible_note=cs_note,
+                    education=education,
                     apply_method="online",
                     apply_url=apply_url,
                     source_url=apply_url,

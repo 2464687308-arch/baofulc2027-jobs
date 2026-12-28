@@ -610,6 +610,19 @@ body {
   color: var(--text);
 }
 
+.tag-edu {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+  font-weight: 600;
+}
+
+:root[data-theme="dark"] .tag-edu {
+  background: #451a03;
+  color: #fcd34d;
+  border-color: #92400e;
+}
+
 .cs-note {
   margin: 0;
   font-size: 12px;

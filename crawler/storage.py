@@ -37,6 +37,7 @@ CREATE TABLE IF NOT EXISTS jobs (
   directions        TEXT NOT NULL DEFAULT '[]',
   is_cs_eligible    INTEGER NOT NULL DEFAULT 1,
   cs_eligible_note  TEXT NOT NULL DEFAULT '',
+  education         TEXT NOT NULL DEFAULT 'unknown',
   locations         TEXT NOT NULL DEFAULT '[]',
   apply_status      TEXT NOT NULL,
   apply_method      TEXT NOT NULL,
@@ -91,6 +92,9 @@ class JobStorage:
     def _init_db(self) -> None:
         with self._connect() as conn:
             conn.executescript(SQLITE_SCHEMA)
+            cols = {r["name"] for r in conn.execute("PRAGMA table_info(jobs)").fetchall()}
+            if "education" not in cols:
+                conn.execute("ALTER TABLE jobs ADD COLUMN education TEXT NOT NULL DEFAULT 'unknown'")
 
     def count_jobs(self) -> int:
         with self._connect() as conn:
@@ -131,6 +135,7 @@ class JobStorage:
                     directions=list(item.get("directions") or []),
                     is_cs_eligible=bool(item.get("is_cs_eligible", True)),
                     cs_eligible_note=item.get("cs_eligible_note", ""),
+                    education=item.get("education", "unknown"),
                     locations=list(item.get("locations") or []),
                     apply_status=item.get("apply_status", "open"),
                     apply_method=item.get("apply_method", "online"),
@@ -164,12 +169,12 @@ class JobStorage:
                     INSERT INTO jobs (
                       dedup_key, company_name, employer_type, employer_tags,
                       title, batch, directions, is_cs_eligible, cs_eligible_note,
-                      locations, apply_status, apply_method, apply_url, apply_email,
+                      education, locations, apply_status, apply_method, apply_url, apply_email,
                       email_subject_tpl, source_url, apply_start_at, deadline_at,
                       deadline_type, summary, source_name, closed_reason,
                       last_verified_at, published_at, created_at, updated_at
                     ) VALUES (
-                      ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
+                      ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
                     )
                     ON CONFLICT(dedup_key) DO UPDATE SET
                       company_name = excluded.company_name,
@@ -180,6 +185,7 @@ class JobStorage:
                       directions = excluded.directions,
                       is_cs_eligible = excluded.is_cs_eligible,
                       cs_eligible_note = excluded.cs_eligible_note,
+                      education = excluded.education,
                       locations = excluded.locations,
                       apply_status = excluded.apply_status,
                       apply_method = excluded.apply_method,
@@ -206,6 +212,7 @@ class JobStorage:
                         json.dumps(job.directions, ensure_ascii=False),
                         1 if job.is_cs_eligible else 0,
                         job.cs_eligible_note,
+                        job.education,
                         json.dumps(job.locations, ensure_ascii=False),
                         job.apply_status,
                         job.apply_method,
@@ -319,6 +326,7 @@ class JobStorage:
                     "directions": json.loads(r["directions"] or "[]"),
                     "is_cs_eligible": bool(r["is_cs_eligible"]),
                     "cs_eligible_note": r["cs_eligible_note"],
+                    "education": r["education"] or "unknown",
                     "locations": json.loads(r["locations"] or "[]"),
                     "apply_status": r["apply_status"],
                     "apply_method": r["apply_method"],
