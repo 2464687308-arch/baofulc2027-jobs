@@ -3,6 +3,9 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
 
+/app.js
+  Cache-Control: public, max-age=60, must-revalidate
+
 /data/jobs.json
   Cache-Control: public, max-age=120, must-revalidate
 

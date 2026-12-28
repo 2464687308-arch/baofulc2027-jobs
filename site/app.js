@@ -346,7 +346,7 @@ function renderPrimaryAction(job) {
 }
 
 function renderJobCard(job) {
-  const empLabel = EMPLOYER_LABEL_MAP[job.employer_type] || job.employer_type_label || "其他";
+  const empLabel = EMPLOYER_LABEL_MAP[job.employer_type] || job.employer_type_label || "私企/民企";
   const deadlineText = job.deadline_at
     ? formatDateTime(job.deadline_at)
     : job.deadline_type === "rolling"
@@ -424,7 +424,7 @@ function renderBoard() {
 function openDetailModal(dedupKey) {
   const job = state.jobs.find((j) => j.dedup_key === dedupKey);
   if (!job) return;
-  const empLabel = EMPLOYER_LABEL_MAP[job.employer_type] || job.employer_type_label || "其他";
+  const empLabel = EMPLOYER_LABEL_MAP[job.employer_type] || job.employer_type_label || "私企/民企";
 
   el.modalBadges.innerHTML = `
     <span class="status-badge status-${escapeHtml(job.live.status)}">${escapeHtml(job.live.badge)}</span>
