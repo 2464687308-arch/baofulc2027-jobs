@@ -1,13 +1,47 @@
 {
   "site_url": "https://zhaopin.baofulc2027.top",
   "site_title": "2027届计算机校招聚合看板",
-  "generated_at": "2026-12-28T17:40:35+08:00",
-  "total": 12,
+  "generated_at": "2026-12-28T17:52:32+08:00",
+  "total": 225,
   "jobs": [
     {
-      "id": 1,
-      "dedup_key": "job_7e0a14533d22be10",
-      "company_name": "国家电网有限公司",
+      "id": 294,
+      "dedup_key": "job_5c187a408ca11a07",
+      "company_name": "卓胜微",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://maxscend.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；35+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 293,
+      "dedup_key": "job_73ac8f885bff5963",
+      "company_name": "中国交建",
       "employer_type": "central_soe",
       "employer_type_label": "央企",
       "employer_tags": [
@@ -35,12 +69,2025 @@
       "summary": "行业：建筑/工程/轨道交通；分类：🇨🇳 国内 27 届校招官网直投完整汇总；35+",
       "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-28T17:48:29+08:00"
     },
     {
-      "id": 2,
-      "dedup_key": "job_d99bedf6fadcf793",
+      "id": 292,
+      "dedup_key": "job_7794bebf32a1e07c",
+      "company_name": "越疆科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://dobot.zhiye.com",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：具身智能/协作机器人；分类：🇨🇳 国内 27 届校招官网直投完整汇总；37+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 291,
+      "dedup_key": "job_43037477080b40d3",
+      "company_name": "中国太平",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://cntaiping.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：保险/综合金融；分类：🇨🇳 国内 27 届校招官网直投完整汇总；39+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 290,
+      "dedup_key": "job_c9a370a8496c1720",
+      "company_name": "中核集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://cnnc.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：能源/电力/公用事业；分类：🇨🇳 国内 27 届校招官网直投完整汇总；44+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 289,
+      "dedup_key": "job_d03667306c12204c",
+      "company_name": "库洛游戏",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://www.kurogames.com/join",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：游戏/互动娱乐；分类：🇨🇳 国内 27 届校招官网直投完整汇总；53+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 287,
+      "dedup_key": "job_61ffa7c4fcab0439",
+      "company_name": "金山云",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "安全",
+        "运维/云"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jssoft.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：企业软件/云计算/信息安全；分类：🇨🇳 国内 27 届校招官网直投完整汇总；71+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 95,
+      "dedup_key": "job_a571721b38740a0d",
+      "company_name": "国信证券",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "国信证券 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://guosen.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：证券/投资银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 94,
+      "dedup_key": "job_2ceca2be23d20bda",
+      "company_name": "唯品会",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app-tc.mokahr.com/campus-recruitment/vipshophr/10039",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：互联网/平台服务；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 93,
+      "dedup_key": "job_c6cb6f02db4a269c",
+      "company_name": "哈啰",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "哈啰 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://hellobike.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：互联网/平台服务；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 91,
+      "dedup_key": "job_b4abe37bc40b08c7",
+      "company_name": "北汽集团",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "北汽集团 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://baicgroup.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：汽车/汽车科技；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 89,
+      "dedup_key": "job_d4e5797bcd87c8c3",
+      "company_name": "兆易创新",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 86,
+      "dedup_key": "job_29e49544b9d5a9cb",
+      "company_name": "传音控股",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "传音控股 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://transsion.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：消费电子/智能硬件；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 85,
+      "dedup_key": "job_6f58731954b71692",
+      "company_name": "优必选",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "优必选 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://ubtrobot.zhiye.com/campus",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：人工智能/机器人；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 84,
+      "dedup_key": "job_1624e246b7466b9b",
+      "company_name": "中金公司",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "中金公司 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://ciccwm.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：证券/投资银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 83,
+      "dedup_key": "job_6af5dd9cbfc98311",
+      "company_name": "中芯国际",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "中芯国际 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://smics.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 78,
+      "dedup_key": "job_499bc1a968707a63",
+      "company_name": "360集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "360集团 2027 届校园招聘",
+      "batch": "2027春招",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://360campus.zhiye.com/campus/jobs?shareSource=2",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：互联网/平台服务；分类：🇨🇳 国内 27 届校招官网直投完整汇总；15+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 77,
+      "dedup_key": "job_57c14957d87bde18",
+      "company_name": "阶跃星辰",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "算法"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/step/94905",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：人工智能/大模型；分类：🇨🇳 国内 27 届校招官网直投完整汇总；16+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 75,
+      "dedup_key": "job_6d626ccbaea54322",
+      "company_name": "渣打银行",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆",
+        "中国香港",
+        "美国",
+        "香港"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jobs.standardchartered.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；16+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 73,
+      "dedup_key": "job_7ad54c4c5ee1cac3",
+      "company_name": "金山办公",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://join.wps.cn/campus-recruitment/wps/41436?sourceToken=8379ee777457c4d22fc65d4439f660b3#/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：办公软件；分类：🇨🇳 国内 27 届校招官网直投完整汇总；17+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 72,
+      "dedup_key": "job_ebc1cf74799fe553",
+      "company_name": "新华保险",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://nci.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：保险/综合金融；分类：🇨🇳 国内 27 届校招官网直投完整汇总；17+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 71,
+      "dedup_key": "job_e65b4ef0a7000105",
+      "company_name": "岚图汽车",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/voyah/146293",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：汽车/汽车科技；分类：🇨🇳 国内 27 届校招官网直投完整汇总；17+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 70,
+      "dedup_key": "job_e93b4a7181a38b98",
+      "company_name": "寒武纪",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；17+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 69,
+      "dedup_key": "job_a6da1296729b8b0d",
+      "company_name": "中微公司",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/amec/4362",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；17+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 68,
+      "dedup_key": "job_f2b76218504588be",
+      "company_name": "厦门银行",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://xmbank.mokahr.vip/campus-recruitment/xmbankonline/182209/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；18+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 66,
+      "dedup_key": "job_b6728cbfac3e0214",
+      "company_name": "东风汽车集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/dfmc/164438",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：汽车/汽车科技；分类：🇨🇳 国内 27 届校招官网直投完整汇总；18+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 65,
+      "dedup_key": "job_1d0ee601a9b09aec",
+      "company_name": "东方财富",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://zhaopin.eastmoney.com/campus-recruitment/eastmoney/92400",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：证券/投资银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；18+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 64,
+      "dedup_key": "job_c6f33e681bdf27b9",
+      "company_name": "三星电子",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://dearsamsung.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/消费电子；分类：🇨🇳 国内 27 届校招官网直投完整汇总；18+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 63,
+      "dedup_key": "job_e2a05cc0f4c80444",
+      "company_name": "Solidigm",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国内地",
+        "美国"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://careers.smartrecruiters.com/solidigm",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体与数据存储；分类：🇨🇳 国内 27 届校招官网直投完整汇总；18+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 62,
+      "dedup_key": "job_7d0605d8b4a0e16a",
+      "company_name": "富途控股",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆",
+        "中国香港"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/futu5/141186",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：证券/投资银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；19+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 61,
+      "dedup_key": "job_1b1095d99c9402ff",
+      "company_name": "去哪儿",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://hf7l9aiqzx.jobs.feishu.cn/704852",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：互联网/平台服务；分类：🇨🇳 国内 27 届校招官网直投完整汇总；19+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 59,
+      "dedup_key": "job_7fb7b6631a981d79",
+      "company_name": "长江证券",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://cjzq.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：证券/投资银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；21+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 58,
+      "dedup_key": "job_df7724fd5a410a0b",
+      "company_name": "新松机器人",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://siasun.zhiye.com/campus/?PageIndex=0",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：工业/机械/电气设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；22+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 57,
+      "dedup_key": "job_3445bb62b74225a1",
+      "company_name": "叠纸游戏",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://career.papegames.com/campus/position/list",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：游戏/互动娱乐；分类：🇨🇳 国内 27 届校招官网直投完整汇总；23+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 55,
+      "dedup_key": "job_5520594271995684",
+      "company_name": "联发科",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆",
+        "美国",
+        "英国"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://mediatek.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；25+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 54,
+      "dedup_key": "job_e3e8c1e9eca1d729",
+      "company_name": "北京发那科",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://iwhih7is28.jobs.feishu.cn/campus",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：工业自动化；分类：🇨🇳 国内 27 届校招官网直投完整汇总；25+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 53,
+      "dedup_key": "job_a0e6988f408e028e",
+      "company_name": "芯动科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://innosilicon.zhiye.com/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；26+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 51,
+      "dedup_key": "job_0896c41a3218f503",
+      "company_name": "东软集团",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "安全",
+        "运维/云"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://neusoft-campus.zhiye.com/jobs?1=%5B%7B%22id%22%3A%226%22%2C%22label%22%3A%22%E5%BC%80%E5%8F%91%22%7D%5D",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：企业软件/云计算/信息安全；分类：🇨🇳 国内 27 届校招官网直投完整汇总；26+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 50,
+      "dedup_key": "job_b60409e2d6651612",
+      "company_name": "宇树科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://unitree.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：人工智能/机器人；分类：🇨🇳 国内 27 届校招官网直投完整汇总；28+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 49,
+      "dedup_key": "job_afe8ca8d018e422e",
+      "company_name": "中国人寿",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://chinalife.zhiye.com/custom/campus?ClassificationTwo=257&hideMenu=1",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：保险/综合金融；分类：🇨🇳 国内 27 届校招官网直投完整汇总；28+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 48,
+      "dedup_key": "job_961c04d2b6a584f9",
+      "company_name": "西门子",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://campus.51job.com/siemens/index06.html",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：工业自动化；分类：🇨🇳 国内 27 届校招官网直投完整汇总；29+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 47,
+      "dedup_key": "job_797b82027770d090",
+      "company_name": "莉莉丝游戏",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://lilithgames.jobs.feishu.cn/campus",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：游戏/互动娱乐；分类：🇨🇳 国内 27 届校招官网直投完整汇总；29+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 46,
+      "dedup_key": "job_f463912456c6b4f4",
+      "company_name": "金风科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://goldwind.zhiye.com/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：新能源/电池/光伏；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 45,
+      "dedup_key": "job_57cdc909debad570",
+      "company_name": "追觅科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://dreame.zhiye.com/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：消费电子/智能硬件；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 44,
+      "dedup_key": "job_140a91071992d6cd",
+      "company_name": "蓝思科技",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://hnlens.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：消费电子/智能硬件；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 42,
+      "dedup_key": "job_17d36434f8cfe164",
+      "company_name": "泰康保险",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jobtaikang.zhiye.com/campuslist",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：保险/综合金融；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 41,
+      "dedup_key": "job_0e8a1acb72552421",
+      "company_name": "普渡科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://pudutech.zhiye.com",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：具身智能/服务机器人；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 40,
+      "dedup_key": "job_03c95d3cb3fdc1e7",
+      "company_name": "奇瑞汽车",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://chery.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：汽车/汽车科技；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 37,
+      "dedup_key": "job_49255ad14acf2a7a",
+      "company_name": "中国长城资产",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://gwamcc.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：保险/综合金融；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 36,
+      "dedup_key": "job_67d7369d50065a3a",
+      "company_name": "中国银河证券",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://chinastock.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：证券/投资银行；分类：🇨🇳 国内 27 届校招官网直投完整汇总；30+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 33,
+      "dedup_key": "job_b6f349d9c3888380",
+      "company_name": "石头科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://roborock.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：消费电子/智能硬件；分类：🇨🇳 国内 27 届校招官网直投完整汇总；31+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 29,
+      "dedup_key": "job_c48467486fb17ad0",
+      "company_name": "长江存储",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://ymtc.zhiye.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：半导体/芯片/设备；分类：🇨🇳 国内 27 届校招官网直投完整汇总；33+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 28,
+      "dedup_key": "job_d6ca5e1d8d436854",
+      "company_name": "长安汽车",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "国企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://changan.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：汽车/汽车科技；分类：🇨🇳 国内 27 届校招官网直投完整汇总；33+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 27,
+      "dedup_key": "job_19c6fe8025b2b5eb",
+      "company_name": "康冠科技",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://careerktc.zhiye.com/campus/jobs",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：智能硬件/显示制造；分类：🇨🇳 国内 27 届校招官网直投完整汇总；33+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 26,
+      "dedup_key": "job_832ed900f3e177f2",
+      "company_name": "中国人保",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://picc.zhiye.com/xiaoyuan",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：保险/综合金融；分类：🇨🇳 国内 27 届校招官网直投完整汇总；33+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 25,
+      "dedup_key": "job_06c3d5fa3780d73d",
+      "company_name": "中国兵器工业集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企"
+      ],
+      "title": "2027 届校招/实习官网直投",
+      "batch": "2027/28实习",
+      "directions": [
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "中国大陆"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://norincogroupzhaopin.zhiye.com/campus/jobs?queryId=6d642f30-e999-40e2-9040-41b30fa73e6c",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "行业：航空航天/军工/电子信息；分类：🇨🇳 国内 27 届校招官网直投完整汇总；34+",
+      "source_name": "2027国内官网直投校招汇总(CS/科技/央国企)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-28T17:48:29+08:00"
+    },
+    {
+      "id": 251,
+      "dedup_key": "job_8824e0684ddb9caa",
+      "company_name": "科大讯飞",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "助理软件开发工程师-流程IT部IT运营与服务管理部-合肥",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "合肥"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1226604.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 250,
+      "dedup_key": "job_6fa3b71bbda050cf",
+      "company_name": "滴滴",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "日常实习-后端研发实习生-网约车平台公司【MJ021114】",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1226191.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 249,
+      "dedup_key": "job_9cbe060a890b6094",
+      "company_name": "乾象投资",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "软件开发实习生（MetaSummer 2027）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1226056.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 248,
+      "dedup_key": "job_f11a99aec61efee4",
+      "company_name": "360",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "实习转正-全栈开发实习生（服务端）（苏州）-5463(J12526)",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "苏州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1225631.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 247,
+      "dedup_key": "job_8071bd1fa73fa37c",
+      "company_name": "哔哩哔哩",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企"
+      ],
+      "title": "全栈开发实习生（AI工程方向）",
+      "batch": "2027/28实习",
+      "directions": [
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机/软件/网安/电子信息等相关专业可投",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jinliqiuzhi.com/jobs/1226090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_software-engineer_internship&utm_content=%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "分类：后端开发",
+      "source_name": "2027软件开发实习每日清单",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
+    },
+    {
+      "id": 236,
+      "dedup_key": "job_f5b75f8abe90f297",
       "company_name": "字节跳动",
       "employer_type": "private",
       "employer_type_label": "私企/民企",
@@ -71,15 +2118,15 @@
       "summary": "分类：数据开发",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:22+08:00",
-      "published_at": "2026-12-28T08:00:00+08:00"
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-25T23:59:59+08:00"
     },
     {
-      "id": 3,
-      "dedup_key": "job_386f9d5476359c3c",
-      "company_name": "国家信息中心",
-      "employer_type": "public_institution",
-      "employer_type_label": "事业单位",
+      "id": 100,
+      "dedup_key": "job_dcd9a0c2bf62797a",
+      "company_name": "上海中远海运资讯科技",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
       "employer_tags": [
         "央企"
       ],
@@ -105,7 +2152,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-25T23:59:59+08:00"
     },
     {
@@ -139,7 +2186,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-25T23:59:59+08:00"
     },
     {
@@ -175,7 +2222,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-25T23:59:59+08:00"
     },
     {
@@ -209,7 +2256,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-25T23:59:59+08:00"
     },
     {
@@ -243,15 +2290,15 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:23+08:00",
-      "published_at": "2026-12-27T16:00:00+08:00"
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
-      "id": 4,
-      "dedup_key": "job_69fcf904edc495f0",
-      "company_name": "中国移动通信集团",
-      "employer_type": "central_soe",
-      "employer_type_label": "央企",
+      "id": 254,
+      "dedup_key": "job_8f8dc456fefa21e0",
+      "company_name": "Apple",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
       "employer_tags": [
         "外企"
       ],
@@ -275,13 +2322,13 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:27+08:00",
-      "published_at": "2026-12-27T14:00:00+08:00"
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
-      "id": 5,
-      "dedup_key": "job_17c7b1bbf06bac10",
-      "company_name": "深度求索",
+      "id": 253,
+      "dedup_key": "job_e5995434c5b693e1",
+      "company_name": "阿里巴巴集团",
       "employer_type": "private",
       "employer_type_label": "私企/民企",
       "employer_tags": [
@@ -310,7 +2357,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -344,7 +2391,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -378,7 +2425,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -412,7 +2459,7 @@
       "summary": "分类：算法工程师",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -447,7 +2494,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -479,7 +2526,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -513,7 +2560,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -547,7 +2594,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -581,7 +2628,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -615,7 +2662,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-24T23:59:59+08:00"
     },
     {
@@ -650,7 +2697,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -687,7 +2734,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -721,7 +2768,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -755,7 +2802,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -789,7 +2836,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -823,7 +2870,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -857,7 +2904,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -891,7 +2938,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -925,7 +2972,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -960,7 +3007,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -992,7 +3039,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -1026,7 +3073,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -1058,7 +3105,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -1092,7 +3139,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -1126,7 +3173,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -1160,7 +3207,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -1194,7 +3241,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-23T23:59:59+08:00"
     },
     {
@@ -1228,7 +3275,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1262,7 +3309,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1296,7 +3343,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1333,7 +3380,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1367,7 +3414,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1401,7 +3448,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1437,7 +3484,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1471,7 +3518,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1505,7 +3552,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1539,7 +3586,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-22T23:59:59+08:00"
     },
     {
@@ -1573,7 +3620,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1608,7 +3655,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1644,7 +3691,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1678,7 +3725,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1712,7 +3759,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1746,7 +3793,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1780,7 +3827,7 @@
       "summary": "分类：其他",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1814,7 +3861,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1849,7 +3896,7 @@
       "summary": "分类：算法工程师",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1883,7 +3930,7 @@
       "summary": "分类：算法工程师",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1918,7 +3965,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1952,7 +3999,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -1986,7 +4033,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -2020,7 +4067,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -2054,7 +4101,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-21T23:59:59+08:00"
     },
     {
@@ -2088,7 +4135,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2122,7 +4169,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2156,7 +4203,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2190,7 +4237,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2224,7 +4271,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2258,7 +4305,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2290,7 +4337,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2325,7 +4372,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2357,7 +4404,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2391,7 +4438,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2425,7 +4472,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2459,7 +4506,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-18T23:59:59+08:00"
     },
     {
@@ -2493,7 +4540,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-17T23:59:59+08:00"
     },
     {
@@ -2527,7 +4574,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-17T23:59:59+08:00"
     },
     {
@@ -2561,7 +4608,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-17T23:59:59+08:00"
     },
     {
@@ -2595,7 +4642,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-16T23:59:59+08:00"
     },
     {
@@ -2629,7 +4676,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-16T23:59:59+08:00"
     },
     {
@@ -2663,7 +4710,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-16T23:59:59+08:00"
     },
     {
@@ -2698,7 +4745,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-16T23:59:59+08:00"
     },
     {
@@ -2732,7 +4779,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-16T23:59:59+08:00"
     },
     {
@@ -2766,7 +4813,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-16T23:59:59+08:00"
     },
     {
@@ -2800,7 +4847,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-16T23:59:59+08:00"
     },
     {
@@ -2834,7 +4881,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -2869,7 +4916,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -2903,7 +4950,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发实习每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -2937,7 +4984,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -2971,7 +5018,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3005,7 +5052,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3039,7 +5086,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3073,7 +5120,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3107,7 +5154,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3141,7 +5188,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3175,7 +5222,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3209,7 +5256,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3243,7 +5290,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-15T23:59:59+08:00"
     },
     {
@@ -3279,7 +5326,7 @@
       "summary": "分类：其他",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3313,7 +5360,7 @@
       "summary": "分类：数据开发",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3347,7 +5394,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3381,7 +5428,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3415,7 +5462,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3449,7 +5496,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3481,7 +5528,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3515,7 +5562,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3549,7 +5596,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-14T23:59:59+08:00"
     },
     {
@@ -3583,7 +5630,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-11T23:59:59+08:00"
     },
     {
@@ -3617,7 +5664,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-11T23:59:59+08:00"
     },
     {
@@ -3653,7 +5700,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-11T23:59:59+08:00"
     },
     {
@@ -3687,7 +5734,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-11T23:59:59+08:00"
     },
     {
@@ -3721,7 +5768,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-11T23:59:59+08:00"
     },
     {
@@ -3755,7 +5802,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-11T23:59:59+08:00"
     },
     {
@@ -3791,7 +5838,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-10T23:59:59+08:00"
     },
     {
@@ -3825,7 +5872,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-10T23:59:59+08:00"
     },
     {
@@ -3859,7 +5906,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-10T23:59:59+08:00"
     },
     {
@@ -3893,7 +5940,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-10T23:59:59+08:00"
     },
     {
@@ -3927,7 +5974,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-10T23:59:59+08:00"
     },
     {
@@ -3961,7 +6008,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-10T23:59:59+08:00"
     },
     {
@@ -3995,7 +6042,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-10T23:59:59+08:00"
     },
     {
@@ -4029,7 +6076,7 @@
       "summary": "分类：数据仓库",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4063,7 +6110,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4097,7 +6144,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4133,7 +6180,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4168,7 +6215,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4202,7 +6249,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4236,7 +6283,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4270,7 +6317,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4306,7 +6353,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4340,7 +6387,7 @@
       "summary": "分类：后端开发",
       "source_name": "2027软件开发校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-09T23:59:59+08:00"
     },
     {
@@ -4374,7 +6421,7 @@
       "summary": "分类：数据开发",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-08T23:59:59+08:00"
     },
     {
@@ -4408,7 +6455,7 @@
       "summary": "分类：数据开发",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-08T23:59:59+08:00"
     },
     {
@@ -4442,7 +6489,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-08T23:59:59+08:00"
     },
     {
@@ -4476,7 +6523,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-08T23:59:59+08:00"
     },
     {
@@ -4510,7 +6557,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-07T23:59:59+08:00"
     },
     {
@@ -4545,7 +6592,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-07T23:59:59+08:00"
     },
     {
@@ -4579,7 +6626,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-07T23:59:59+08:00"
     },
     {
@@ -4614,7 +6661,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-05T23:59:59+08:00"
     },
     {
@@ -4648,7 +6695,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-04T23:59:59+08:00"
     },
     {
@@ -4682,7 +6729,7 @@
       "summary": "分类：爬虫工程师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4716,7 +6763,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4752,7 +6799,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4786,7 +6833,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4820,7 +6867,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4854,7 +6901,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4888,7 +6935,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4922,7 +6969,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-03T23:59:59+08:00"
     },
     {
@@ -4956,7 +7003,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-02T23:59:59+08:00"
     },
     {
@@ -4990,7 +7037,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-02T23:59:59+08:00"
     },
     {
@@ -5024,7 +7071,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-02T23:59:59+08:00"
     },
     {
@@ -5058,7 +7105,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-02T23:59:59+08:00"
     },
     {
@@ -5092,7 +7139,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-02T23:59:59+08:00"
     },
     {
@@ -5126,7 +7173,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-02T23:59:59+08:00"
     },
     {
@@ -5161,93 +7208,13 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:27+08:00",
-      "published_at": "2026-12-27T12:00:00+08:00"
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-02T23:59:59+08:00"
     },
     {
-      "id": 6,
-      "dedup_key": "job_950aaf82858b446d",
-      "company_name": "微软中国",
-      "employer_type": "foreign",
-      "employer_type_label": "外企",
-      "employer_tags": [
-        "外企",
-        "WLB",
-        "全球研发中心"
-      ],
-      "title": "2027 Campus Recruiting - Software Engineer (SWE)",
-      "batch": "2027春招",
-      "directions": [
-        "后端",
-        "前端",
-        "算法",
-        "运维/云"
-      ],
-      "is_cs_eligible": true,
-      "cs_eligible_note": "Computer Science / Software Engineering / EE 等相关专业，需具备英文读写沟通能力",
-      "locations": [
-        "苏州",
-        "北京",
-        "上海"
-      ],
-      "apply_status": "open",
-      "apply_method": "online",
-      "apply_url": "https://careers.microsoft.com/",
-      "apply_email": "",
-      "email_subject_tpl": "",
-      "source_url": "https://careers.microsoft.com/",
-      "apply_start_at": null,
-      "deadline_at": "2027-01-11T23:00:00+08:00",
-      "deadline_type": "batch",
-      "summary": "Azure / Copilot / M365 核心研发团队直招；英文简历友好，注重算法基础与系统设计。",
-      "source_name": "示例数据源(可替换)",
-      "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:27+08:00",
-      "published_at": "2026-12-26T18:00:00+08:00"
-    },
-    {
-      "id": 7,
-      "dedup_key": "job_adb9d4b403dbf0c8",
-      "company_name": "上海数据集团有限公司",
-      "employer_type": "local_soe",
-      "employer_type_label": "国企",
-      "employer_tags": [
-        "地方国企",
-        "市属国企",
-        "数据要素"
-      ],
-      "title": "2027届「数聚未来」校招（平台开发/数据工程）",
-      "batch": "2027春招",
-      "directions": [
-        "后端",
-        "数据",
-        "安全",
-        "前端"
-      ],
-      "is_cs_eligible": true,
-      "cs_eligible_note": "计算机、软件工程、数据科学、信息安全等本科及以上应届生",
-      "locations": [
-        "上海"
-      ],
-      "apply_status": "open",
-      "apply_method": "online",
-      "apply_url": "https://www.shdata.com/",
-      "apply_email": "",
-      "email_subject_tpl": "",
-      "source_url": "https://www.shdata.com/",
-      "apply_start_at": null,
-      "deadline_at": "2027-01-16T18:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "上海市属一级功能型国企，主攻城市数据空间与隐私计算平台；研发氛围较新，落户加分。",
-      "source_name": "示例数据源(可替换)",
-      "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:30+08:00",
-      "published_at": "2026-12-26T15:00:00+08:00"
-    },
-    {
-      "id": 8,
-      "dedup_key": "job_a147483ccbf48795",
-      "company_name": "中国农业银行",
+      "id": 243,
+      "dedup_key": "job_c48c3b21f5871d8d",
+      "company_name": "中核科技发展",
       "employer_type": "central_soe",
       "employer_type_label": "央企",
       "employer_tags": [
@@ -5275,15 +7242,15 @@
       "summary": "分类：数据采集",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:32+08:00",
-      "published_at": "2026-12-26T10:00:00+08:00"
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
-      "id": 9,
-      "dedup_key": "job_071130d9215f55f4",
-      "company_name": "鹏城实验室",
-      "employer_type": "other",
-      "employer_type_label": "其他",
+      "id": 235,
+      "dedup_key": "job_75457bd932ed1336",
+      "company_name": "核工业理化工程研究院",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
       "employer_tags": [
         "国企"
       ],
@@ -5309,7 +7276,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5343,7 +7310,7 @@
       "summary": "分类：数据治理",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5377,7 +7344,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5411,7 +7378,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5445,7 +7412,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5479,90 +7446,13 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:34+08:00",
-      "published_at": "2026-12-25T15:00:00+08:00"
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
+      "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
-      "id": 10,
-      "dedup_key": "job_26ae41ec453ec1c1",
-      "company_name": "中国科学院计算技术研究所",
-      "employer_type": "public_institution",
-      "employer_type_label": "事业单位",
-      "employer_tags": [
-        "事业单位",
-        "科研院所",
-        "中科院"
-      ],
-      "title": "2027届科研工程与系统软件研发岗",
-      "batch": "2027春招",
-      "directions": [
-        "后端",
-        "算法",
-        "嵌入式"
-      ],
-      "is_cs_eligible": true,
-      "cs_eligible_note": "计算机系统结构、计算机软件与理论、人工智能、微电子等专业硕博可投",
-      "locations": [
-        "北京"
-      ],
-      "apply_status": "closing_soon",
-      "apply_method": "email",
-      "apply_url": "",
-      "apply_email": "hr-campus@ict.example.cn",
-      "email_subject_tpl": "2027校招-姓名-学校-计算机-系统软件研发",
-      "source_url": "https://www.ict.ac.cn/",
-      "apply_start_at": null,
-      "deadline_at": "2027-01-03T17:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "参与开源芯片、AI编译框架及高性能计算系统研发；支持京户指标及事业编制评估通道。",
-      "source_name": "示例数据源(可替换)",
-      "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
-      "published_at": "2026-12-25T11:00:00+08:00"
-    },
-    {
-      "id": 11,
-      "dedup_key": "job_72236eb2ae6774e9",
-      "company_name": "数字广东网络建设有限公司",
-      "employer_type": "local_soe",
-      "employer_type_label": "国企",
-      "employer_tags": [
-        "地方国企",
-        "政务大数据"
-      ],
-      "title": "2027届校园招聘（Java/Go/前端/测试开发）",
-      "batch": "2027春招",
-      "directions": [
-        "后端",
-        "前端",
-        "测开",
-        "运维/云"
-      ],
-      "is_cs_eligible": true,
-      "cs_eligible_note": "计算机、软件、网络、电子信息等理工科本科及以上可投",
-      "locations": [
-        "广州",
-        "深圳"
-      ],
-      "apply_status": "closing_soon",
-      "apply_method": "online",
-      "apply_url": "https://www.digitalgd.com.cn/",
-      "apply_email": "",
-      "email_subject_tpl": "",
-      "source_url": "https://www.digitalgd.com.cn/",
-      "apply_start_at": null,
-      "deadline_at": "2027-01-02T18:00:00+08:00",
-      "deadline_type": "exact",
-      "summary": "负责「粤省事」「粤商通」等省级数字政府核心底座；技术栈贴近互联网，作息相对规律。",
-      "source_name": "示例数据源(可替换)",
-      "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:40:35+08:00",
-      "published_at": "2026-12-24T09:00:00+08:00"
-    },
-    {
-      "id": 12,
-      "dedup_key": "job_4b9707c4778acc37",
-      "company_name": "华为技术有限公司",
+      "id": 220,
+      "dedup_key": "job_ec972425c995ac28",
+      "company_name": "粤芯半导体",
       "employer_type": "private",
       "employer_type_label": "私企/民企",
       "employer_tags": [
@@ -5590,7 +7480,7 @@
       "summary": "分类：数据分析师",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5625,7 +7515,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5659,7 +7549,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5693,7 +7583,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5727,7 +7617,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5761,7 +7651,7 @@
       "summary": "分类：大模型算法",
       "source_name": "2027人工智能校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-12-01T23:59:59+08:00"
     },
     {
@@ -5795,7 +7685,7 @@
       "summary": "分类：数据开发",
       "source_name": "2027数据校招每日清单",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T17:49:56+08:00",
+      "last_verified_at": "2026-12-28T17:52:31+08:00",
       "published_at": "2026-11-30T23:59:59+08:00"
     }
   ]
