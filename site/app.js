@@ -5,7 +5,6 @@ const EMPLOYER_TYPES = [
   { key: "public_institution", label: "事业单位" },
   { key: "private", label: "私企/民企" },
   { key: "foreign", label: "外企" },
-  { key: "other", label: "其他" },
 ];
 
 const EMPLOYER_LABEL_MAP = Object.fromEntries(EMPLOYER_TYPES.map((t) => [t.key, t.label]));
@@ -199,11 +198,14 @@ function evaluateLiveStatus(job) {
 
 function hydrateJobs(rawJobs) {
   return rawJobs.map((job) => {
+    const normalizedType = job.employer_type === "other" ? "private" : job.employer_type;
     const normalizedLocations = [
       ...new Set((job.locations || []).map(normalizeLocationLabel).filter(Boolean)),
     ];
     return {
       ...job,
+      employer_type: normalizedType,
+      employer_type_label: EMPLOYER_LABEL_MAP[normalizedType] || "私企/民企",
       normalizedLocations,
       live: evaluateLiveStatus(job),
     };

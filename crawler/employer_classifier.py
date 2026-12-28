@@ -298,8 +298,8 @@ class EmployerClassifier:
             if len(alias_key) >= 2 and alias_key in lower_name:
                 return clean_name or entry["canonical"], entry["employer_type"], list(entry.get("tags", []))
 
-        # 3. 外部（如 AI）传入有效类型则优先采用
-        if hint_type in VALID_EMPLOYER_TYPES:
+        # 3. 外部（如 AI）传入有效明确类型则优先采用（other 不直接采纳，继续按规则归类）
+        if hint_type in VALID_EMPLOYER_TYPES and hint_type != "other":
             return clean_name, hint_type, [EMPLOYER_TYPE_LABELS[hint_type]]
 
         # 4. 关键词启发式兜底
@@ -310,4 +310,5 @@ class EmployerClassifier:
                 if kw.lower() in combined_lower:
                     return clean_name, emp_type, [EMPLOYER_TYPE_LABELS[emp_type]]
 
-        return clean_name, "other", ["其他"]
+        # 5. 默认兜底：非央企/国企/事业单位/外企的商业企业一律归为私企/民企
+        return clean_name, "private", [EMPLOYER_TYPE_LABELS["private"]]
