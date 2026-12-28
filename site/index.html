@@ -91,8 +91,13 @@
             <div id="ms-location" class="multi-select" data-filter="location" data-placeholder="全部地点" data-searchable="true"></div>
           </div>
           <div class="select-group">
-            <label>学历要求（可多选）</label>
-            <div id="ms-education" class="multi-select" data-filter="education" data-placeholder="全部学历"></div>
+            <label for="education-filter">学历要求</label>
+            <select id="education-filter">
+              <option value="all">全部学历</option>
+              <option value="bachelor">本科+</option>
+              <option value="master">硕士+</option>
+              <option value="phd">博士+</option>
+            </select>
           </div>
           <div class="select-group">
             <label>投递状态（可多选）</label>
@@ -186,6 +191,6 @@
     </div>
   </footer>
 
-  <script type="module" src="./app.js?v=20261228d"></script>
+  <script type="module" src="./app.js?v=20261228e"></script>
 </body>
 </html>

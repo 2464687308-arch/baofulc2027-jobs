@@ -82,7 +82,6 @@ const state = {
     batch: [],
     direction: [],
     location: [],
-    education: [],
     status: [],
   },
   filters: {
@@ -92,7 +91,7 @@ const state = {
     batch: new Set(),
     direction: new Set(),
     location: new Set(),
-    education: new Set(),
+    education: "all",
     status: new Set(),
     sort: "deadline_asc",
   },
@@ -117,9 +116,9 @@ const el = {
     batch: document.getElementById("ms-batch"),
     direction: document.getElementById("ms-direction"),
     location: document.getElementById("ms-location"),
-    education: document.getElementById("ms-education"),
     status: document.getElementById("ms-status"),
   },
+  educationFilter: document.getElementById("education-filter"),
   sortSelect: document.getElementById("sort-select"),
   resetFilters: document.getElementById("reset-filters"),
   resultSummary: document.getElementById("result-summary"),
@@ -283,11 +282,15 @@ function populateDynamicFilters() {
   for (const j of state.jobs) {
     if (eduCounts[j.education] !== undefined) eduCounts[j.education] += 1;
   }
-  state.filterOptions.education = [
-    { value: "bachelor", label: "本科+", count: eduCounts.bachelor },
-    { value: "master", label: "硕士+", count: eduCounts.master },
-    { value: "phd", label: "博士+", count: eduCounts.phd },
-  ];
+  const cumPhd = eduCounts.phd;
+  const cumMaster = eduCounts.master + cumPhd;
+  const cumBachelor = eduCounts.bachelor + cumMaster;
+  el.educationFilter.innerHTML = `
+    <option value="all">全部学历</option>
+    <option value="bachelor">本科+ (${cumBachelor})</option>
+    <option value="master">硕士+ (${cumMaster})</option>
+    <option value="phd">博士+ (${cumPhd})</option>
+  `;
 
   const statusCounts = {};
   for (const j of state.jobs) {
@@ -416,7 +419,11 @@ function getFilteredJobs() {
     if (f.batch.size > 0 && !f.batch.has(job.batch)) return false;
     if (f.direction.size > 0 && !(job.directions || []).some((d) => f.direction.has(d))) return false;
     if (f.location.size > 0 && !(job.normalizedLocations || []).some((loc) => f.location.has(loc))) return false;
-    if (f.education.size > 0 && !f.education.has(job.education)) return false;
+    if (f.education !== "all") {
+      const rank = { bachelor: 1, master: 2, phd: 3 };
+      const minRank = rank[f.education] || 1;
+      if ((rank[job.education] || 1) < minRank) return false;
+    }
     if (f.status.size > 0 && !f.status.has(job.live.status)) return false;
     if (q) {
       const haystack = [
@@ -709,6 +716,11 @@ function bindEvents() {
     renderBoard();
   });
 
+  el.educationFilter.addEventListener("change", (e) => {
+    state.filters.education = e.target.value;
+    renderBoard();
+  });
+
   el.sortSelect.addEventListener("change", (e) => {
     state.filters.sort = e.target.value;
     renderBoard();
@@ -721,12 +733,13 @@ function bindEvents() {
     state.filters.batch.clear();
     state.filters.direction.clear();
     state.filters.location.clear();
-    state.filters.education.clear();
+    state.filters.education = "all";
     state.filters.status.clear();
     state.filters.sort = "deadline_asc";
     state.openDropdown = null;
     el.searchInput.value = "";
     el.onlyOpenToggle.checked = true;
+    el.educationFilter.value = "all";
     el.sortSelect.value = "deadline_asc";
     renderAllMultiSelects();
     renderBoard();
