@@ -13,6 +13,43 @@ const EMPLOYER_LABEL_MAP = Object.fromEntries(EMPLOYER_TYPES.map((t) => [t.key, 
 const THEME_KEY = "baofulc2027_theme_v1";
 const CLOSING_SOON_MS = 7 * 24 * 60 * 60 * 1000;
 
+const CITY_ALIAS_MAP = {
+  beijing: "北京",
+  shanghai: "上海",
+  shenzhen: "深圳",
+  guangzhou: "广州",
+  hangzhou: "杭州",
+  chengdu: "成都",
+  wuhan: "武汉",
+  nanjing: "南京",
+  suzhou: "苏州",
+  xian: "西安",
+  "xi'an": "西安",
+  chongqing: "重庆",
+  hefei: "合肥",
+  tianjin: "天津",
+  changsha: "长沙",
+  wuxi: "无锡",
+  xiamen: "厦门",
+  qingdao: "青岛",
+  zhuhai: "珠海",
+  "hong kong": "香港",
+  hong: "",
+  kong: "香港",
+  singapore: "新加坡",
+  china: "",
+};
+
+function normalizeLocationLabel(raw) {
+  const s = String(raw || "").trim().replace(/市$/, "");
+  if (!s) return "";
+  const low = s.toLowerCase();
+  if (Object.prototype.hasOwnProperty.call(CITY_ALIAS_MAP, low)) {
+    return CITY_ALIAS_MAP[low];
+  }
+  return s;
+}
+
 const state = {
   jobs: [],
   generatedAt: "",
@@ -23,6 +60,7 @@ const state = {
     employerType: "all",
     batch: "all",
     direction: "all",
+    location: "all",
     status: "all",
     sort: "deadline_asc",
   },
@@ -45,6 +83,7 @@ const el = {
   employerTabs: document.getElementById("employer-tabs"),
   batchFilter: document.getElementById("batch-filter"),
   directionFilter: document.getElementById("direction-filter"),
+  locationFilter: document.getElementById("location-filter"),
   statusFilter: document.getElementById("status-filter"),
   sortSelect: document.getElementById("sort-select"),
   resetFilters: document.getElementById("reset-filters"),
@@ -159,15 +198,29 @@ function evaluateLiveStatus(job) {
 }
 
 function hydrateJobs(rawJobs) {
-  return rawJobs.map((job) => ({
-    ...job,
-    live: evaluateLiveStatus(job),
-  }));
+  return rawJobs.map((job) => {
+    const normalizedLocations = [
+      ...new Set((job.locations || []).map(normalizeLocationLabel).filter(Boolean)),
+    ];
+    return {
+      ...job,
+      normalizedLocations,
+      live: evaluateLiveStatus(job),
+    };
+  });
 }
 
 function populateDynamicFilters() {
   const batches = [...new Set(state.jobs.map((j) => j.batch).filter(Boolean))];
   const directions = [...new Set(state.jobs.flatMap((j) => j.directions || []))];
+
+  const locCounts = new Map();
+  for (const j of state.jobs) {
+    for (const loc of j.normalizedLocations || []) {
+      locCounts.set(loc, (locCounts.get(loc) || 0) + 1);
+    }
+  }
+  const locations = [...locCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"));
 
   el.batchFilter.innerHTML =
     '<option value="all">全部批次</option>' +
@@ -176,6 +229,12 @@ function populateDynamicFilters() {
   el.directionFilter.innerHTML =
     '<option value="all">全部方向</option>' +
     directions.map((d) => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
+
+  el.locationFilter.innerHTML =
+    '<option value="all">全部地点</option>' +
+    locations
+      .map(([loc, cnt]) => `<option value="${escapeHtml(loc)}">${escapeHtml(loc)} (${cnt})</option>`)
+      .join("");
 }
 
 function updateTopStats() {
@@ -216,6 +275,7 @@ function getFilteredJobs() {
     if (f.employerType !== "all" && job.employer_type !== f.employerType) return false;
     if (f.batch !== "all" && job.batch !== f.batch) return false;
     if (f.direction !== "all" && !(job.directions || []).includes(f.direction)) return false;
+    if (f.location !== "all" && !(job.normalizedLocations || []).includes(f.location)) return false;
     if (f.status !== "all" && job.live.status !== f.status) return false;
     if (q) {
       const haystack = [
@@ -293,7 +353,8 @@ function renderJobCard(job) {
 
   const urgentCls = job.live.status === "closing_soon" ? "deadline-urgent" : "";
   const closedCls = job.live.status === "closed" ? "is-closed" : "";
-  const cities = (job.locations || []).slice(0, 4);
+  const displayLocs = job.normalizedLocations?.length ? job.normalizedLocations : job.locations || [];
+  const cities = displayLocs.slice(0, 4);
   const dirs = (job.directions || []).slice(0, 4);
 
   return `
@@ -317,7 +378,7 @@ function renderJobCard(job) {
         <div class="tags-row">
           ${dirs.map((d) => `<span class="tag">${escapeHtml(d)}</span>`).join("")}
           ${cities.map((c) => `<span class="tag tag-city">📍 ${escapeHtml(c)}</span>`).join("")}
-          ${(job.locations || []).length > 4 ? `<span class="tag">+${job.locations.length - 4}城</span>` : ""}
+          ${displayLocs.length > 4 ? `<span class="tag">+${displayLocs.length - 4}城</span>` : ""}
         </div>
         <p class="cs-note" title="${escapeHtml(job.cs_eligible_note)}">
           CS专业要求：${escapeHtml(job.cs_eligible_note || "计算机及相关专业可投")}
@@ -505,6 +566,11 @@ function bindEvents() {
     renderBoard();
   });
 
+  el.locationFilter.addEventListener("change", (e) => {
+    state.filters.location = e.target.value;
+    renderBoard();
+  });
+
   el.statusFilter.addEventListener("change", (e) => {
     state.filters.status = e.target.value;
     if (["closed", "upcoming"].includes(state.filters.status) && state.filters.onlyOpen) {
@@ -526,6 +592,7 @@ function bindEvents() {
       employerType: "all",
       batch: "all",
       direction: "all",
+      location: "all",
       status: "all",
       sort: "deadline_asc",
     };
@@ -533,6 +600,7 @@ function bindEvents() {
     el.onlyOpenToggle.checked = true;
     el.batchFilter.value = "all";
     el.directionFilter.value = "all";
+    el.locationFilter.value = "all";
     el.statusFilter.value = "all";
     el.sortSelect.value = "deadline_asc";
     renderBoard();
