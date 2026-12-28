@@ -169,7 +169,10 @@ EDUCATION_LABELS = {
 
 
 def infer_education(title: str = "", raw_text: str = "", degree_hint: str = "") -> str:
-    """根据岗位标题、要求原文和 ATS 学历字段推断最低学历要求：bachelor | master | phd | unknown。"""
+    """根据岗位标题、要求原文和 ATS 学历字段推断最低学历要求：bachelor | master | phd。
+
+    常规校园招聘未特别限定硕博的默认归为 bachelor（本科+）。
+    """
     for src in (degree_hint or "", title or "", (raw_text or "")[:600]):
         low = src.lower()
         if not low.strip():
@@ -181,4 +184,4 @@ def infer_education(title: str = "", raw_text: str = "", degree_hint: str = "") 
             return "master"
         if any(k in low for k in ("博士", "博士后", "phd", "ph.d", "postdoc")):
             return "phd"
-    return "unknown"
+    return "bachelor"

@@ -63,7 +63,7 @@ function inferClientEducation(job) {
   if (["本科", "本硕", "学士", "bachelor", "undergraduate"].some((k) => t.includes(k))) return "bachelor";
   if (["硕士", "硕博", "研究生", "master"].some((k) => t.includes(k))) return "master";
   if (["博士", "博士后", "phd", "ph.d"].some((k) => t.includes(k))) return "phd";
-  return "unknown";
+  return "bachelor";
 }
 
 const state = {

@@ -104,7 +104,7 @@ class TestStatusEngine(unittest.TestCase):
         self.assertEqual(infer_education(raw_text="本科及以上学历，硕士优先"), "bachelor")
         self.assertEqual(infer_education(raw_text="全日制硕士研究生及以上学历"), "master")
         self.assertEqual(infer_education(title="软件研发工程师（博士）"), "phd")
-        self.assertEqual(infer_education(title="开发工程师"), "unknown")
+        self.assertEqual(infer_education(title="开发工程师"), "bachelor")
 
 
 class TestEmployerClassifier(unittest.TestCase):
