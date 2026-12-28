@@ -17,6 +17,7 @@ if str(ROOT_DIR) not in sys.path:
 from crawler.ai_enricher import AIEnricher
 from crawler.employer_classifier import EmployerClassifier
 from crawler.models import JobRecord, build_dedup_key
+from crawler.sources.beisen_zhiye import _normalize_city
 from crawler.sources.markdown_table import parse_markdown_tables
 from crawler.sources.seed_demo import fetch_demo_jobs
 from crawler.status_engine import BEIJING_TZ, compute_apply_status
@@ -241,6 +242,12 @@ class TestMarkdownTableAdapter(unittest.TestCase):
         self.assertEqual(jobs[1].deadline_at, "2027-03-31T18:00:00+08:00")
         self.assertEqual(jobs[2].company_name, "中科院软件所")
         self.assertIsNone(jobs[2].deadline_at)
+
+    def test_beisen_city_normalization(self) -> None:
+        self.assertEqual(_normalize_city("湖北省·武汉市"), "武汉")
+        self.assertEqual(_normalize_city("四川省·成都市·高新区"), "成都")
+        self.assertEqual(_normalize_city("上海市·浦东新区"), "上海")
+        self.assertEqual(_normalize_city("北京市"), "北京")
 
 
 if __name__ == "__main__":

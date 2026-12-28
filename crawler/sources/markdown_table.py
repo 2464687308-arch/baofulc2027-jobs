@@ -189,7 +189,7 @@ def _row_to_job(
     note_text, _ = _extract_text_and_url(get_cell("summary"))
 
     batch = batch_text or default_batch
-    if "实习" in title and "实习" not in batch:
+    if "实习" in title and "校招" not in title and "实习" not in batch:
         batch = "2027/28实习"
 
     summary_parts = []

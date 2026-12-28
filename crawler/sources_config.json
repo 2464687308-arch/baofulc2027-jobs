@@ -1,23 +1,82 @@
 {
-  "description": "2027 计算机校招真实自动更新数据源配置（每日定时同步）。可随时新增 rss / json / markdown_table / greenhouse / lever / html_list 源。",
+  "description": "2027 计算机校招真实自动更新数据源配置（全部为岗位级精确城市数据源：北森央企/科技官网直采 + 每日技术校招清单）。",
   "sources": [
     {
-      "name": "2027国内官网直投校招汇总(CS/科技/央国企)",
-      "type": "markdown_table",
+      "name": "中核集团校招官网(北森直采)",
+      "type": "beisen",
       "enabled": true,
-      "url": "https://raw.githubusercontent.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/main/docs/domestic.md",
-      "source_page_url": "https://github.com/476708310zhao-svg/2027-NewGrad-Jobs-China-Global/blob/main/docs/domestic.md",
+      "host": "https://cnnc.zhiye.com",
+      "company_name": "中核集团",
+      "employer_type": "central_soe",
       "default_batch": "2027春招",
-      "include_keywords": [
-        "软件", "云计算", "信息安全", "互联网", "人工智能", "游戏", "半导体", "芯片",
-        "机器人", "具身智能", "电子信息", "通信", "数据", "科技", "银行", "保险",
-        "金融", "能源", "电力", "航空航天", "军工", "中核", "中交", "中国", "国家",
-        "汽车", "智能硬件", "显示", "自动化", "计算机"
-      ],
-      "exclude_keywords": [
-        "快消", "食品饮料", "医药", "制药", "生物科技", "化妆品", "服装", "纺织", "餐饮"
-      ],
-      "limit": 80
+      "keywords": ["软件", "计算机", "算法", "安全"],
+      "limit": 15
+    },
+    {
+      "name": "中国交建校招官网(北森直采)",
+      "type": "beisen",
+      "enabled": true,
+      "host": "https://ccccltd.zhiye.com",
+      "company_name": "中国交建",
+      "employer_type": "central_soe",
+      "default_batch": "2027春招",
+      "keywords": ["软件开发", "人工智能", "计算机", "算法"],
+      "limit": 15
+    },
+    {
+      "name": "中国人保校招官网(北森直采)",
+      "type": "beisen",
+      "enabled": true,
+      "host": "https://picc.zhiye.com",
+      "company_name": "中国人保",
+      "employer_type": "central_soe",
+      "default_batch": "2027春招",
+      "keywords": ["软件开发", "数据", "安全", "人工智能"],
+      "limit": 15
+    },
+    {
+      "name": "中国兵器工业集团校招官网(北森直采)",
+      "type": "beisen",
+      "enabled": true,
+      "host": "https://norincogroupzhaopin.zhiye.com",
+      "company_name": "中国兵器工业集团",
+      "employer_type": "central_soe",
+      "default_batch": "2027春招",
+      "keywords": ["软件", "算法", "嵌入式", "计算机"],
+      "limit": 15
+    },
+    {
+      "name": "金山云校招官网(北森直采)",
+      "type": "beisen",
+      "enabled": true,
+      "host": "https://jssoft.zhiye.com",
+      "company_name": "金山云",
+      "employer_type": "private",
+      "default_batch": "2027春招",
+      "keywords": ["研发", "软件", "算法", "数据"],
+      "limit": 12
+    },
+    {
+      "name": "越疆科技校招官网(北森直采)",
+      "type": "beisen",
+      "enabled": true,
+      "host": "https://dobot.zhiye.com",
+      "company_name": "越疆科技",
+      "employer_type": "private",
+      "default_batch": "2027春招",
+      "keywords": ["软件", "嵌入式", "算法"],
+      "limit": 10
+    },
+    {
+      "name": "卓胜微校招官网(北森直采)",
+      "type": "beisen",
+      "enabled": true,
+      "host": "https://maxscend.zhiye.com",
+      "company_name": "卓胜微",
+      "employer_type": "private",
+      "default_batch": "2027春招",
+      "keywords": ["软件", "数据", "算法"],
+      "limit": 10
     },
     {
       "name": "2027软件开发校招每日清单",
@@ -58,17 +117,6 @@
       "default_batch": "2027/28实习",
       "default_directions": ["后端"],
       "limit": 40
-    },
-    {
-      "name": "高校就业网 / 事业单位公告栏模板（填入实际地址后将 enabled 改为 true）",
-      "type": "html_list",
-      "enabled": false,
-      "url": "https://example.edu.cn/career/list.html",
-      "default_batch": "2027春招",
-      "default_employer_type": "public_institution",
-      "title_keywords": ["2027", "招聘", "校招", "计算机", "信息", "技术"],
-      "fetch_detail": true,
-      "limit": 20
     }
   ]
 }
