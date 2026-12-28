@@ -15,7 +15,9 @@ from crawler.models import JobRecord
 from crawler.status_engine import parse_beijing_dt
 
 _MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
-_BARE_URL_RE = re.compile(r"https?://[^\s|<>()]+")
+_HTML_LINK_RE = re.compile(r'<a\s+[^>]*href=["\'](https?://[^"\']+)["\'][^>]*>([\s\S]*?)</a>', re.I)
+_HTML_TAG_RE = re.compile(r"<[^>]+>")
+_BARE_URL_RE = re.compile(r"https?://[^\s|<>()\"']+")
 _PLACEHOLDERS = {"", "-", "—", "–", "--", "n/a", "none", "待定", "无", "不限"}
 _CONT_MARKERS = {"↳", "〃", "同上", "↑"}
 
@@ -28,14 +30,15 @@ _HEADER_ALIASES: Dict[str, Tuple[str, ...]] = {
     "published_at": ("发布", "更新日期", "更新时间", "posted", "date"),
     "deadline": ("截止", "deadline", "结束时间", "截至"),
     "status": ("状态", "status", "开放"),
-    "apply_url": ("官方直投", "投递", "网申", "链接", "入口", "link", "apply", "url", "官网"),
+    "apply_url": ("官方直投", "投递", "网申", "链接", "入口", "link", "apply", "application", "url", "官网"),
     "batch": ("批次", "届别", "batch"),
     "summary": ("备注", "说明", "要求", "note", "notes", "专业", "在招数"),
 }
 
 
 def _strip_md_formatting(text: str) -> str:
-    cleaned = re.sub(r"[*_`~]+", "", text or "")
+    cleaned = _HTML_TAG_RE.sub(" ", text or "")
+    cleaned = re.sub(r"[*_`~]+", "", cleaned)
     return re.sub(r"\s+", " ", cleaned).strip()
 
 
@@ -47,6 +50,12 @@ def _extract_text_and_url(cell: str) -> Tuple[str, str]:
         url = m.group(2).strip()
         clean = _strip_md_formatting(_MD_LINK_RE.sub(label, cell))
         return clean, url
+    hm = _HTML_LINK_RE.search(cell)
+    if hm:
+        url = hm.group(1).strip()
+        label = _strip_md_formatting(hm.group(2))
+        clean = _strip_md_formatting(_HTML_LINK_RE.sub(label, cell))
+        return clean or label, url
     u = _BARE_URL_RE.search(cell)
     if u:
         return _strip_md_formatting(cell), u.group(0).strip()

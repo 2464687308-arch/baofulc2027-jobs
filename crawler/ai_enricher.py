@@ -51,6 +51,23 @@ JSON Schema:
   "summary": "不超过90字的3要点摘要（面向CS校招生）"
 }"""
 
+MULTI_JOB_SYSTEM_PROMPT = """你是一位中国高校计算机专业校园招聘信息提取专家。
+用户会粘贴一整篇招聘公众号汇总文章或小红书招聘合集帖（里面可能包含 1 家到 20 家不同的企业/单位）。
+请你把其中**计算机专业及相关理工科可以投递**的每一个校园招聘/实习机会，拆解为 JSON 对象数组返回：
+
+规则：
+1. 仅输出合法 JSON：{"jobs": [ ... ]}，不要输出任何额外解释。
+2. 过滤掉明显与计算机/软件/数据/AI/硬件/通用科技无关的纯文职岗位（如纯财务、纯销售、厨师）。
+3. 每个元素必须遵循字段规范：
+   - company_name, employer_type (central_soe|local_soe|public_institution|private|foreign|other),
+   - employer_tags (字符串数组), title, batch (如 2027春招 / 2027/28实习),
+   - directions (字符串数组), is_cs_eligible (boolean), cs_eligible_note,
+   - locations (简洁城市名数组，如 ["北京","上海"]，未写明则 []),
+   - apply_method (online|email|wechat|notice_only), apply_url, apply_email, email_subject_tpl,
+   - apply_start_at (ISO8601 或 null), deadline_at (ISO8601 或 null), deadline_type (exact|rolling|batch),
+   - summary (不超过80字摘要)。
+4. 严禁编造原文中没有出现的网址、邮箱或截止日期。"""
+
 _CS_KEYWORDS = (
     "计算机", "软件", "网络空间安全", "网络安全", "信息安全", "人工智能",
     "数据科学", "大数据", "电子信息", "通信工程", "通信", "自动化", "后端", "前端",
@@ -152,6 +169,73 @@ class AIEnricher:
         if not parsed:
             raise RuntimeError(f"无法从模型输出解析 JSON: {content[:300]}")
         return parsed
+
+    def extract_multiple_jobs(
+        self,
+        raw_text: str,
+        source_url: str = "",
+        source_name: str = "公众号/小红书收录",
+    ) -> List[JobRecord]:
+        """将包含多个招聘项目的公众号汇总长文或小红书合集帖拆解为多条结构化 JobRecord。"""
+        if not self.is_llm_enabled:
+            single = JobRecord(
+                company_name="",
+                title="",
+                source_url=source_url or "https://zhaopin.baofulc2027.top",
+                source_name=source_name,
+                raw_text=raw_text,
+            )
+            return [self.heuristic_extract(single)]
+
+        endpoint = f"{self.base_url}/chat/completions"
+        payload = {
+            "model": self.model,
+            "temperature": 0.1,
+            "messages": [
+                {"role": "system", "content": MULTI_JOB_SYSTEM_PROMPT},
+                {
+                    "role": "user",
+                    "content": f"原帖/文章链接：{source_url or '无'}\n\n正文内容：\n{raw_text[:10000]}",
+                },
+            ],
+        }
+        req = urllib.request.Request(
+            endpoint,
+            data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {self.api_key}",
+                "User-Agent": "Baofulc2027-JobCrawler/1.0",
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=max(45, HTTP_TIMEOUT_SECONDS * 3)) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+        choices = body.get("choices") or []
+        if not choices:
+            raise RuntimeError(f"LLM 响应缺少 choices 字段: {body}")
+        content = choices[0].get("message", {}).get("content", "")
+        parsed = _extract_json_object(content)
+        if not parsed or not isinstance(parsed.get("jobs"), list):
+            raise RuntimeError(f"模型未返回合法的 jobs 数组: {content[:300]}")
+
+        results: List[JobRecord] = []
+        for item in parsed["jobs"]:
+            if not isinstance(item, dict):
+                continue
+            draft = JobRecord(
+                company_name=str(item.get("company_name") or "").strip(),
+                title=str(item.get("title") or "").strip(),
+                source_url=str(item.get("source_url") or source_url or item.get("apply_url") or "").strip(),
+                source_name=source_name,
+                raw_text=json.dumps(item, ensure_ascii=False),
+            )
+            self._apply_llm_result(draft, item)
+            if draft.company_name and draft.title and draft.is_cs_eligible:
+                if not draft.source_url:
+                    draft.source_url = draft.apply_url or source_url or "https://zhaopin.baofulc2027.top"
+                results.append(draft.finalize())
+        return results
 
     def heuristic_extract(self, job: JobRecord) -> JobRecord:
         """无 LLM 密钥时的零依赖规则兜底：字典分类 + 关键词打标签 + 正则提取标题/地点/邮箱/日期。"""

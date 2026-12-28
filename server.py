@@ -67,10 +67,106 @@ class JobBoardHandler(SimpleHTTPRequestHandler):
         if self.path == "/api/ai/parse":
             self._handle_ai_parse()
             return
+        if self.path == "/api/ai/parse-batch":
+            self._handle_ai_parse_batch()
+            return
         if self.path == "/api/jobs/save":
             self._handle_job_save()
             return
+        if self.path == "/api/jobs/save-batch":
+            self._handle_jobs_save_batch()
+            return
         self._send_json({"error": "Not found"}, status=404)
+
+    def _handle_ai_parse_batch(self) -> None:
+        try:
+            body = self._read_json_body()
+            raw_text = str(body.get("raw_text") or "").strip()
+            source_url = str(body.get("source_url") or "").strip()
+            source_name = str(body.get("source_name") or "公众号/小红书批量收录").strip()
+            if not raw_text:
+                self._send_json({"error": "请先粘贴公众号或小红书招聘合集原文"}, status=400)
+                return
+
+            base_url = str(body.get("base_url") or LLM_BASE_URL).strip()
+            api_key = str(body.get("api_key") or LLM_API_KEY).strip()
+            model = str(body.get("model") or LLM_MODEL).strip()
+            enricher = AIEnricher(base_url=base_url, api_key=api_key, model=model)
+            jobs = enricher.extract_multiple_jobs(raw_text, source_url=source_url, source_name=source_name)
+            self._send_json(
+                {
+                    "ok": True,
+                    "mode": "llm" if enricher.is_llm_enabled else "heuristic",
+                    "count": len(jobs),
+                    "jobs": [j.to_public_dict() for j in jobs],
+                }
+            )
+        except Exception as exc:
+            self._send_json({"error": str(exc)}, status=500)
+
+    def _handle_jobs_save_batch(self) -> None:
+        try:
+            body = self._read_json_body()
+            items = body.get("jobs") or []
+            if not isinstance(items, list) or not items:
+                self._send_json({"error": "没有可保存的岗位"}, status=400)
+                return
+
+            saved_records = []
+            for it in items:
+                if not isinstance(it, dict):
+                    continue
+                company = str(it.get("company_name") or "").strip()
+                title = str(it.get("title") or "").strip()
+                source_url = str(it.get("source_url") or it.get("apply_url") or SITE_URL).strip()
+                if not company or not title:
+                    continue
+                saved_records.append(
+                    JobRecord(
+                        company_name=company,
+                        employer_type=str(it.get("employer_type") or "other"),
+                        employer_tags=list(it.get("employer_tags") or []),
+                        title=title,
+                        batch=str(it.get("batch") or "2027春招"),
+                        directions=list(it.get("directions") or []),
+                        is_cs_eligible=True,
+                        cs_eligible_note=str(it.get("cs_eligible_note") or "计算机及相关专业可投"),
+                        locations=list(it.get("locations") or []),
+                        apply_method=str(it.get("apply_method") or "online"),
+                        apply_url=str(it.get("apply_url") or ""),
+                        apply_email=str(it.get("apply_email") or ""),
+                        email_subject_tpl=str(it.get("email_subject_tpl") or ""),
+                        source_url=source_url,
+                        apply_start_at=it.get("apply_start_at") or None,
+                        deadline_at=it.get("deadline_at") or None,
+                        deadline_type=str(it.get("deadline_type") or ("exact" if it.get("deadline_at") else "rolling")),
+                        summary=str(it.get("summary") or ""),
+                        source_name=str(it.get("source_name") or "公众号/小红书批量收录"),
+                    ).finalize()
+                )
+
+            MANUAL_JOBS_PATH.parent.mkdir(parents=True, exist_ok=True)
+            if MANUAL_JOBS_PATH.exists():
+                manual_doc = json.loads(MANUAL_JOBS_PATH.read_text(encoding="utf-8"))
+                jobs_list = manual_doc.get("jobs", []) if isinstance(manual_doc, dict) else manual_doc
+            else:
+                jobs_list = []
+
+            new_keys = {r.dedup_key for r in saved_records}
+            jobs_list = [j for j in jobs_list if j.get("dedup_key") not in new_keys]
+            for r in reversed(saved_records):
+                jobs_list.insert(0, r.to_public_dict())
+            MANUAL_JOBS_PATH.write_text(
+                json.dumps({"description": "站长精选/公众号与小红书AI收录岗位列表", "jobs": jobs_list}, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+
+            storage = JobStorage()
+            storage.upsert_jobs(saved_records)
+            payload = storage.export_static_site_data()
+            self._send_json({"ok": True, "saved": len(saved_records), "total": payload["total"]})
+        except Exception as exc:
+            self._send_json({"error": str(exc)}, status=500)
 
     def _handle_ai_parse(self) -> None:
         try:

@@ -72,6 +72,8 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
     if not list_url:
         return []
     source_name = source_cfg.get("name", "高校/单位公告栏")
+    default_company = source_cfg.get("default_company_name", "").strip()
+    default_locations = list(source_cfg.get("default_locations") or [])
     default_batch = source_cfg.get("default_batch", "2027春招")
     default_employer_type = source_cfg.get("default_employer_type", "other")
     title_keywords = [k.lower() for k in (source_cfg.get("title_keywords") or ["招聘", "校招", "实习", "招录"])]
@@ -106,13 +108,14 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
             except Exception:
                 pass
 
-        company = re.split(r"202\d|公开招聘|校园招聘|招聘公告|招聘启事|春招|秋招", title)[0].strip("【】[]()（）-—:： ")
+        company = default_company or re.split(r"202\d|公开招聘|校园招聘|招聘公告|招聘启事|春招|秋招", title)[0].strip("【】[]()（）-—:： ")
         jobs.append(
             JobRecord(
                 company_name=company[:28] or source_name,
                 employer_type=default_employer_type,
                 title=title[:100],
                 batch=default_batch,
+                locations=list(default_locations),
                 apply_method="notice_only",
                 apply_url=full_url,
                 source_url=full_url,

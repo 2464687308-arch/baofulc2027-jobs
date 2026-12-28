@@ -79,8 +79,16 @@
         </details>
 
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <button id="btn-parse" class="btn-primary" type="button">AI 自动解析公告</button>
-          <button id="btn-fill-sample" class="btn-secondary" type="button">填入示例公告</button>
+          <button id="btn-parse" class="btn-primary" type="button">单条公告精修解析</button>
+          <button id="btn-parse-batch" class="btn-secondary" type="button">公众号/小红书合集·批量拆解多条</button>
+          <button id="btn-fill-sample" class="btn-ghost" type="button">填入示例公告</button>
+        </div>
+        <div id="batch-panel" class="hidden" style="margin-top:14px; border-top:1px solid var(--border); padding-top:12px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong id="batch-summary" style="font-size:13px;">已拆解 0 条岗位</strong>
+            <button id="btn-save-batch" class="btn-primary" type="button">保存勾选岗位并刷新网站</button>
+          </div>
+          <div id="batch-list" style="display:flex; flex-direction:column; gap:8px; max-height:360px; overflow:auto;"></div>
         </div>
       </section>
 
@@ -308,6 +316,65 @@
         toast(`已入库并刷新网站！当前总岗位数：${data.total}`);
       } catch (err) {
         toast(`入库失败：${err.message}`);
+      }
+    });
+
+    let parsedBatchJobs = [];
+
+    $("btn-parse-batch").addEventListener("click", async () => {
+      const raw_text = $("raw-text").value.trim();
+      if (!raw_text) return toast("请先粘贴公众号汇总文章或小红书合集原文");
+      $("btn-parse-batch").disabled = true;
+      $("btn-parse-batch").textContent = "AI 拆解中...";
+      try {
+        const res = await fetch("/api/ai/parse-batch", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            raw_text,
+            source_url: $("raw-source-url").value.trim(),
+            source_name: "公众号/小红书收录",
+            base_url: $("cfg-base-url").value.trim(),
+            model: $("cfg-model").value.trim(),
+            api_key: $("cfg-api-key").value.trim(),
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "拆解失败");
+        parsedBatchJobs = data.jobs || [];
+        $("batch-panel").classList.remove("hidden");
+        $("batch-summary").textContent = `AI 共拆解出 ${parsedBatchJobs.length} 条 CS 可投岗位（模式：${data.mode}）`;
+        $("batch-list").innerHTML = parsedBatchJobs.map((j, idx) => `
+          <label style="display:flex; gap:8px; align-items:flex-start; padding:8px; border:1px solid var(--border); border-radius:8px; font-size:12px;">
+            <input type="checkbox" data-batch-idx="${idx}" checked style="width:auto; margin-top:3px;" />
+            <div>
+              <strong>${j.company_name}</strong> [${j.employer_type}] · ${j.title}<br/>
+              <span class="muted">城市：${(j.locations || []).join("/") || "待补充"} | 截止：${j.deadline_at || "招满即止"} | 方式：${j.apply_method}</span>
+            </div>
+          </label>
+        `).join("") || '<p class="muted">未识别出计算机相关校招岗位。</p>';
+      } catch (err) {
+        toast(`批量拆解失败：${err.message}`);
+      } finally {
+        $("btn-parse-batch").disabled = false;
+        $("btn-parse-batch").textContent = "公众号/小红书合集·批量拆解多条";
+      }
+    });
+
+    $("btn-save-batch").addEventListener("click", async () => {
+      const checked = [...document.querySelectorAll("[data-batch-idx]:checked")].map((cb) => parsedBatchJobs[Number(cb.dataset.batchIdx)]).filter(Boolean);
+      if (!checked.length) return toast("请至少勾选 1 条岗位");
+      try {
+        const res = await fetch("/api/jobs/save-batch", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ jobs: checked }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "保存失败");
+        toast(`已批量入库 ${data.saved} 条岗位！当前总库 ${data.total} 条`);
+      } catch (err) {
+        toast(`批量入库失败：${err.message}`);
       }
     });
 

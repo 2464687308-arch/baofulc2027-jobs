@@ -79,6 +79,18 @@ def run_pipeline(
             try:
                 if src_type == "rss":
                     batch = fetch_rss_feed(src)
+                    if src.get("multi_job_ai") and enricher.is_llm_enabled:
+                        expanded: List[JobRecord] = []
+                        for art in batch[: int(src.get("max_articles", 5))]:
+                            try:
+                                expanded.extend(
+                                    enricher.extract_multiple_jobs(
+                                        art.raw_text, source_url=art.source_url, source_name=src_name
+                                    )
+                                )
+                            except Exception as exc:
+                                print(f"[Pipeline] 公众号文章拆解失败 ({art.title[:24]}): {exc}")
+                        batch = expanded
                 elif src_type == "json":
                     batch = fetch_json_feed(src)
                 elif src_type == "markdown_table":

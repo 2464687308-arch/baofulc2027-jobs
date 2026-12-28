@@ -249,6 +249,23 @@ class TestMarkdownTableAdapter(unittest.TestCase):
         self.assertEqual(_normalize_city("上海市·浦东新区"), "上海")
         self.assertEqual(_normalize_city("北京市"), "北京")
 
+    def test_html_anchor_in_markdown_table(self) -> None:
+        md = """
+| Company | Role | Location | Application |
+| --- | --- | --- | --- |
+| <a href="https://www.apple.com"><strong>Apple</strong></a> | Software Engineer Intern - Core OS | Shanghai, China | <a href="https://jobs.apple.com/123">Apply</a> |
+"""
+        jobs = parse_markdown_tables(
+            md,
+            source_name="外企SWE",
+            default_employer_type="foreign",
+            include_keywords=["shanghai", "china"],
+        )
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0].company_name, "Apple")
+        self.assertEqual(jobs[0].apply_url, "https://jobs.apple.com/123")
+        self.assertIn("Shanghai", jobs[0].locations)
+
 
 if __name__ == "__main__":
     unittest.main()
