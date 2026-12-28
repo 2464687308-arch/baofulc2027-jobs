@@ -1,0 +1,4 @@
+{
+  "description": "站长精选/手工补充岗位列表：随时往 jobs 数组里添加记录，运行 run_pipeline.py 后自动合并入库并更新网页。",
+  "jobs": []
+}

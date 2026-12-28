@@ -1,0 +1,156 @@
+"""自动更新主管道：采集 -> 字典/AI清洗 -> 去重入库 -> 链接保活巡检 -> 静态站点与 RSS 导出。"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import List
+
+# 允许直接 `python crawler/run_pipeline.py` 运行
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+from crawler.ai_enricher import AIEnricher
+from crawler.config import SOURCES_CONFIG_PATH
+from crawler.link_checker import check_url_availability
+from crawler.models import JobRecord
+from crawler.sources.ats_public import fetch_greenhouse_jobs, fetch_lever_jobs
+from crawler.sources.html_list import fetch_html_list
+from crawler.sources.json_feed import fetch_json_feed
+from crawler.sources.manual_import import fetch_manual_jobs
+from crawler.sources.markdown_table import fetch_markdown_table
+from crawler.sources.rss_atom import fetch_rss_feed
+from crawler.sources.seed_demo import fetch_demo_jobs
+from crawler.storage import JobStorage
+
+
+def load_enabled_sources() -> List[dict]:
+    if not SOURCES_CONFIG_PATH.exists():
+        return []
+    cfg = json.loads(SOURCES_CONFIG_PATH.read_text(encoding="utf-8"))
+    return [s for s in cfg.get("sources", []) if s.get("enabled")]
+
+
+def run_pipeline(
+    seed_demo: bool = False,
+    fetch_sources: bool = True,
+    use_llm: bool = True,
+    check_links: bool = False,
+    sync_supabase: bool = False,
+) -> dict:
+    storage = JobStorage()
+    restored = storage.bootstrap_from_json()
+    if restored:
+        print(f"[Pipeline] 从已有 site/data/jobs.json 恢复历史岗位: {restored} 条")
+    enricher = AIEnricher()
+    collected: List[JobRecord] = []
+
+    if seed_demo:
+        demo_jobs = fetch_demo_jobs()
+        collected.extend(demo_jobs)
+        storage.log_crawl("demo_seed", len(demo_jobs), len(demo_jobs), "ok")
+        print(f"[Pipeline] 已加载内置演示岗位: {len(demo_jobs)} 条")
+
+    # 始终读取人工精选/补充文件
+    manual_jobs = fetch_manual_jobs()
+    if manual_jobs:
+        collected.extend(manual_jobs)
+        storage.log_crawl("manual_jobs", len(manual_jobs), len(manual_jobs), "ok")
+        print(f"[Pipeline] 已加载手工精选岗位: {len(manual_jobs)} 条")
+
+    if fetch_sources:
+        for src in load_enabled_sources():
+            src_name = src.get("name", "未命名源")
+            src_type = src.get("type", "").lower()
+            try:
+                if src_type == "rss":
+                    batch = fetch_rss_feed(src)
+                elif src_type == "json":
+                    batch = fetch_json_feed(src)
+                elif src_type == "markdown_table":
+                    batch = fetch_markdown_table(src)
+                elif src_type == "greenhouse":
+                    batch = fetch_greenhouse_jobs(src)
+                elif src_type == "lever":
+                    batch = fetch_lever_jobs(src)
+                elif src_type == "html_list":
+                    batch = fetch_html_list(src)
+                else:
+                    print(f"[Pipeline] 跳过未知数据源类型: {src_type} ({src_name})")
+                    continue
+                collected.extend(batch)
+                storage.log_crawl(src_name, len(batch), len(batch), "ok")
+                print(f"[Pipeline] 抓取成功 [{src_name}]: {len(batch)} 条")
+            except Exception as exc:
+                storage.log_crawl(src_name, 0, 0, "error", str(exc))
+                print(f"[Pipeline] 抓取失败 [{src_name}]: {exc}")
+
+    # AI / 规则清洗 + 企业性质标准化
+    enriched: List[JobRecord] = []
+    llm_active = use_llm and enricher.is_llm_enabled
+    print(f"[Pipeline] 清洗模式: {'LLM + 字典库' if llm_active else '规则 + 字典库（未配置 LLM_API_KEY/LLM_MODEL）'}")
+    for job in collected:
+        enriched.append(enricher.enrich_job(job, use_llm=llm_active))
+
+    upserted = storage.upsert_jobs(enriched)
+    print(f"[Pipeline] 入库/更新岗位: {upserted} 条")
+
+    checked_count = 0
+    closed_by_probe = 0
+    if check_links:
+        active_jobs = [
+            j
+            for j in storage.list_jobs(only_cs_eligible=False)
+            if j["apply_status"] in ("open", "closing_soon", "unknown") and j["apply_url"]
+        ]
+        for j in active_jobs:
+            is_alive, reason = check_url_availability(j["apply_url"])
+            storage.mark_link_result(j["dedup_key"], is_alive=is_alive, closed_reason=reason)
+            checked_count += 1
+            if not is_alive:
+                closed_by_probe += 1
+                print(f"[LinkChecker] 发现失效链接并已标记关闭: {j['company_name']} - {j['title']} ({reason})")
+        print(f"[Pipeline] 链接巡检完成: 检查 {checked_count} 条，新标记关闭 {closed_by_probe} 条")
+
+    payload = storage.export_static_site_data()
+    print(f"[Pipeline] 已生成静态数据 site/data/jobs.json（共 {payload['total']} 条 CS 可投岗位）及 rss.xml / sitemap.xml")
+
+    synced = 0
+    if sync_supabase:
+        synced = storage.sync_to_supabase()
+        print(f"[Pipeline] 已同步至 Supabase: {synced} 条")
+
+    return {
+        "collected": len(collected),
+        "upserted": upserted,
+        "exported": payload["total"],
+        "checked_links": checked_count,
+        "closed_by_probe": closed_by_probe,
+        "synced_supabase": synced,
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="计算机校招自动采集与更新管道")
+    parser.add_argument("--seed-demo", action="store_true", help="写入内置演示数据（首次初始化推荐）")
+    parser.add_argument("--no-fetch", action="store_true", help="跳过外部数据源抓取")
+    parser.add_argument("--no-llm", action="store_true", help="强制禁用 LLM，仅使用字典+规则清洗")
+    parser.add_argument("--check-links", action="store_true", help="执行在招岗位链接活性巡检")
+    parser.add_argument("--sync-supabase", action="store_true", help="同步数据到 Supabase（需配置环境变量）")
+    parser.add_argument("--all", action="store_true", help="执行完整自动更新（抓取+清洗+导出）")
+    args = parser.parse_args()
+
+    run_pipeline(
+        seed_demo=args.seed_demo,
+        fetch_sources=not args.no_fetch,
+        use_llm=not args.no_llm,
+        check_links=args.check_links,
+        sync_supabase=args.sync_supabase,
+    )
+
+
+if __name__ == "__main__":
+    main()

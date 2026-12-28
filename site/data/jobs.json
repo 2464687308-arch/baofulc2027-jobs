@@ -1,0 +1,497 @@
+{
+  "site_url": "https://zhaopin.baofulc2027.top",
+  "site_title": "2027届计算机校招聚合看板",
+  "generated_at": "2026-12-28T16:54:38+08:00",
+  "total": 12,
+  "jobs": [
+    {
+      "id": 3,
+      "dedup_key": "job_7e0a14533d22be10",
+      "company_name": "国家电网有限公司",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企",
+        "能源电力",
+        "二批统考"
+      ],
+      "title": "2027届高校毕业生第二批招聘（计算机类）",
+      "batch": "2027春招",
+      "directions": [
+        "后端",
+        "运维/云",
+        "安全",
+        "通用科技"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "明确招收计算机类（计科、软工、网工、信安、物联网、智能科学与技术）",
+      "locations": [
+        "北京",
+        "南京",
+        "武汉",
+        "成都",
+        "济南",
+        "全国多省"
+      ],
+      "apply_status": "upcoming",
+      "apply_method": "online",
+      "apply_url": "https://zhaopin.sgcc.com.cn/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://zhaopin.sgcc.com.cn/",
+      "apply_start_at": "2026-12-31T09:00:00+08:00",
+      "deadline_at": "2027-01-25T17:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "全国统一笔试（计算机专业大纲明确）；稳定性高，覆盖省公司信通分公司与直属科研单位。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-28T09:00:00+08:00"
+    },
+    {
+      "id": 8,
+      "dedup_key": "job_d99bedf6fadcf793",
+      "company_name": "字节跳动",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "互联网大厂"
+      ],
+      "title": "2027届春季校园招聘（研发/算法/客户端/安全）",
+      "batch": "2027春招",
+      "directions": [
+        "后端",
+        "前端",
+        "算法",
+        "客户端",
+        "测开",
+        "安全"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "不限专业，计算机及相关背景优先；2026.9-2027.8 毕业海内外应届生",
+      "locations": [
+        "北京",
+        "上海",
+        "深圳",
+        "杭州",
+        "广州",
+        "成都"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://jobs.bytedance.com/campus",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://jobs.bytedance.com/campus",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "开放超千个技术研发 HC，涵盖抖音、火山引擎、Seed 与飞书；滚动面试，录满即止。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-28T08:00:00+08:00"
+    },
+    {
+      "id": 5,
+      "dedup_key": "job_386f9d5476359c3c",
+      "company_name": "国家信息中心",
+      "employer_type": "public_institution",
+      "employer_type_label": "事业单位",
+      "employer_tags": [
+        "事业单位",
+        "部委直属",
+        "带编制"
+      ],
+      "title": "2027年度公开招聘应届毕业生（大数据与网络安全岗）",
+      "batch": "2027春招",
+      "directions": [
+        "数据",
+        "安全",
+        "后端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机类、电子信息类、数学与统计类应届硕士/博士，需查看原公告岗位表",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "open",
+      "apply_method": "notice_only",
+      "apply_url": "https://www.sic.gov.cn/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://www.sic.gov.cn/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-12T17:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "国家发改委直属事业单位，解决北京户口与事业编制；报名需下载原公告附件并按要求上传。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-27T16:00:00+08:00"
+    },
+    {
+      "id": 2,
+      "dedup_key": "job_69fcf904edc495f0",
+      "company_name": "中国移动通信集团",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企",
+        "通信运营商",
+        "金种子计划"
+      ],
+      "title": "2027届「金种子」技术研发校招",
+      "batch": "2027春招",
+      "directions": [
+        "算法",
+        "后端",
+        "运维/云",
+        "安全"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机科学与技术、人工智能、通信与信息系统、软件工程等硕士优先",
+      "locations": [
+        "北京",
+        "杭州",
+        "苏州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://job.10086.cn/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://job.10086.cn/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-19T18:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "聚焦算力网络、九天大模型与6G底座研发；提供北京/杭州落户支持与科研经费。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-27T14:00:00+08:00"
+    },
+    {
+      "id": 9,
+      "dedup_key": "job_17c7b1bbf06bac10",
+      "company_name": "深度求索",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "AI大模型",
+        "高薪"
+      ],
+      "title": "2027届校招 & 实习（深度学习系统/核心研发）",
+      "batch": "2028暑期实习",
+      "directions": [
+        "算法",
+        "后端",
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机、AI、数学、物理等专业；看重系统底层能力、ACM/开源贡献或顶会经历",
+      "locations": [
+        "北京",
+        "杭州"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://www.deepseek.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://www.deepseek.com/",
+      "apply_start_at": null,
+      "deadline_at": null,
+      "deadline_type": "rolling",
+      "summary": "聚焦基础大模型训练基础设施与推理内核优化；扁平研发团队，提供极具竞争力的校招薪酬。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-27T12:00:00+08:00"
+    },
+    {
+      "id": 10,
+      "dedup_key": "job_950aaf82858b446d",
+      "company_name": "微软中国",
+      "employer_type": "foreign",
+      "employer_type_label": "外企",
+      "employer_tags": [
+        "外企",
+        "WLB",
+        "全球研发中心"
+      ],
+      "title": "2027 Campus Recruiting - Software Engineer (SWE)",
+      "batch": "2027春招",
+      "directions": [
+        "后端",
+        "前端",
+        "算法",
+        "运维/云"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "Computer Science / Software Engineering / EE 等相关专业，需具备英文读写沟通能力",
+      "locations": [
+        "苏州",
+        "北京",
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://careers.microsoft.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://careers.microsoft.com/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-11T23:00:00+08:00",
+      "deadline_type": "batch",
+      "summary": "Azure / Copilot / M365 核心研发团队直招；英文简历友好，注重算法基础与系统设计。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-26T18:00:00+08:00"
+    },
+    {
+      "id": 6,
+      "dedup_key": "job_adb9d4b403dbf0c8",
+      "company_name": "上海数据集团有限公司",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "地方国企",
+        "市属国企",
+        "数据要素"
+      ],
+      "title": "2027届「数聚未来」校招（平台开发/数据工程）",
+      "batch": "2027春招",
+      "directions": [
+        "后端",
+        "数据",
+        "安全",
+        "前端"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机、软件工程、数据科学、信息安全等本科及以上应届生",
+      "locations": [
+        "上海"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://www.shdata.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://www.shdata.com/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-16T18:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "上海市属一级功能型国企，主攻城市数据空间与隐私计算平台；研发氛围较新，落户加分。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-26T15:00:00+08:00"
+    },
+    {
+      "id": 1,
+      "dedup_key": "job_a147483ccbf48795",
+      "company_name": "中国农业银行",
+      "employer_type": "central_soe",
+      "employer_type_label": "央企",
+      "employer_tags": [
+        "央企",
+        "国有六大行",
+        "金融科技"
+      ],
+      "title": "2027届校园招聘（软件开发/算法/安全方向）",
+      "batch": "2027春招",
+      "directions": [
+        "后端",
+        "算法",
+        "安全",
+        "数据"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机、软件工程、网络空间安全、电子信息、数学统计等本科及以上可投",
+      "locations": [
+        "北京",
+        "上海",
+        "广州",
+        "成都",
+        "西安",
+        "天津"
+      ],
+      "apply_status": "closing_soon",
+      "apply_method": "online",
+      "apply_url": "https://career.abchina.com.cn/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://career.abchina.com.cn/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-01T23:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "六大行总行直属研发中心；覆盖核心分布式系统、AI风控与云平台；统一笔试+技术面。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-26T10:00:00+08:00"
+    },
+    {
+      "id": 11,
+      "dedup_key": "job_071130d9215f55f4",
+      "company_name": "鹏城实验室",
+      "employer_type": "other",
+      "employer_type_label": "其他",
+      "employer_tags": [
+        "新型研发机构",
+        "国家实验室"
+      ],
+      "title": "2027届联合研发与工程技术岗（智算集群/网络通信）",
+      "batch": "2027春招",
+      "directions": [
+        "算法",
+        "后端",
+        "运维/云",
+        "安全"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机、人工智能、网络安全、通信工程等硕士/博士应届生",
+      "locations": [
+        "深圳"
+      ],
+      "apply_status": "open",
+      "apply_method": "online",
+      "apply_url": "https://www.pcl.ac.cn/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://www.pcl.ac.cn/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-27T18:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "国家级战略科技力量，拥有大规模算力集群与顶尖导师团队，深圳人才补贴友好。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-25T15:00:00+08:00"
+    },
+    {
+      "id": 4,
+      "dedup_key": "job_26ae41ec453ec1c1",
+      "company_name": "中国科学院计算技术研究所",
+      "employer_type": "public_institution",
+      "employer_type_label": "事业单位",
+      "employer_tags": [
+        "事业单位",
+        "科研院所",
+        "中科院"
+      ],
+      "title": "2027届科研工程与系统软件研发岗",
+      "batch": "2027春招",
+      "directions": [
+        "后端",
+        "算法",
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机系统结构、计算机软件与理论、人工智能、微电子等专业硕博可投",
+      "locations": [
+        "北京"
+      ],
+      "apply_status": "closing_soon",
+      "apply_method": "email",
+      "apply_url": "",
+      "apply_email": "hr-campus@ict.example.cn",
+      "email_subject_tpl": "2027校招-姓名-学校-计算机-系统软件研发",
+      "source_url": "https://www.ict.ac.cn/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-03T17:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "参与开源芯片、AI编译框架及高性能计算系统研发；支持京户指标及事业编制评估通道。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-25T11:00:00+08:00"
+    },
+    {
+      "id": 7,
+      "dedup_key": "job_72236eb2ae6774e9",
+      "company_name": "数字广东网络建设有限公司",
+      "employer_type": "local_soe",
+      "employer_type_label": "国企",
+      "employer_tags": [
+        "地方国企",
+        "政务大数据"
+      ],
+      "title": "2027届校园招聘（Java/Go/前端/测试开发）",
+      "batch": "2027春招",
+      "directions": [
+        "后端",
+        "前端",
+        "测开",
+        "运维/云"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机、软件、网络、电子信息等理工科本科及以上可投",
+      "locations": [
+        "广州",
+        "深圳"
+      ],
+      "apply_status": "closing_soon",
+      "apply_method": "online",
+      "apply_url": "https://www.digitalgd.com.cn/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://www.digitalgd.com.cn/",
+      "apply_start_at": null,
+      "deadline_at": "2027-01-02T18:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "负责「粤省事」「粤商通」等省级数字政府核心底座；技术栈贴近互联网，作息相对规律。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-24T09:00:00+08:00"
+    },
+    {
+      "id": 12,
+      "dedup_key": "job_4b9707c4778acc37",
+      "company_name": "华为技术有限公司",
+      "employer_type": "private",
+      "employer_type_label": "私企/民企",
+      "employer_tags": [
+        "私企/民企",
+        "硬科技"
+      ],
+      "title": "2027届秋招提前批（通用软开/AI算法/鸿蒙内核）",
+      "batch": "2027秋招",
+      "directions": [
+        "后端",
+        "算法",
+        "客户端",
+        "嵌入式"
+      ],
+      "is_cs_eligible": true,
+      "cs_eligible_note": "计算机、软件、电子、通信、自动化等理工科专业",
+      "locations": [
+        "深圳",
+        "上海",
+        "北京",
+        "杭州",
+        "西安",
+        "东莞"
+      ],
+      "apply_status": "closed",
+      "apply_method": "online",
+      "apply_url": "https://career.huawei.com/",
+      "apply_email": "",
+      "email_subject_tpl": "",
+      "source_url": "https://career.huawei.com/",
+      "apply_start_at": null,
+      "deadline_at": "2026-12-23T18:00:00+08:00",
+      "deadline_type": "exact",
+      "summary": "该批次示例用于演示「已截止」自动识别与归档效果，默认筛选开启「仅看可投递」时会自动隐藏。",
+      "source_name": "示例数据源(可替换)",
+      "closed_reason": "已过截止时间",
+      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "published_at": "2026-12-03T10:00:00+08:00"
+    }
+  ]
+}

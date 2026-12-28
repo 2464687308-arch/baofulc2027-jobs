@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>本地 AI 校招公告收录台 | 2027届计算机校招</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .admin-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 18px; align-items: start; }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+    .panel h2 { margin: 0 0 6px; font-size: 17px; }
+    .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; }
+    .field label { font-size: 12px; font-weight: 600; color: var(--text-muted); }
+    .field input, .field textarea, .field select {
+      width: 100%; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface-subtle); color: var(--text); font-size: 13px; font-family: inherit;
+    }
+    .field textarea { min-height: 200px; resize: vertical; line-height: 1.6; }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .status-banner { padding: 10px 12px; border-radius: 8px; font-size: 13px; margin-bottom: 12px; border: 1px solid var(--border); background: var(--surface-subtle); }
+    .status-banner.ok { border-color: #86efac; background: #f0fdf4; color: #166534; }
+    .status-banner.warn { border-color: #fdba74; background: #fff7ed; color: #9a3412; }
+    @media (max-width: 900px) { .admin-grid, .row-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-logo">AI</div>
+        <div>
+          <h1>本地 AI 招聘公告解析与收录台</h1>
+          <p class="brand-sub">粘贴公众号/高校就业网/社群公告 → 自动调用 newapi.dragon3api.com 提取结构化岗位 → 一键入库</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a class="nav-link" href="./index.html">← 返回岗位大厅</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="env-status" class="status-banner">正在检测本地配置...</div>
+
+    <div class="admin-grid">
+      <!-- 左侧：粘贴原始公告 & 模型配置 -->
+      <section class="panel">
+        <h2>1. 粘贴招聘公告原文</h2>
+        <p class="muted" style="margin-bottom:12px;">支持任意央国企、事业单位、私企或外企公告；未填 API Key 时自动使用本地规则引擎。</p>
+
+        <div class="field">
+          <label for="raw-text">招聘公告正文 *</label>
+          <textarea id="raw-text" placeholder="把公众号文章、高校就业网公告或微信群招聘通知直接粘贴到这里..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="raw-source-url">原始公告链接（可选，但建议填写便于学生核对附件）</label>
+          <input id="raw-source-url" type="url" placeholder="https://..." />
+        </div>
+
+        <details style="margin-bottom:14px;">
+          <summary class="muted" style="cursor:pointer; font-weight:600;">临时覆盖 API 接口 / 模型名称 / 密钥（留空则自动读取本地 .env）</summary>
+          <div style="margin-top:10px;">
+            <div class="field">
+              <label for="cfg-base-url">LLM Base URL</label>
+              <input id="cfg-base-url" type="url" value="https://newapi.dragon3api.com/v1" />
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="cfg-model">模型名称 (LLM_MODEL)</label>
+                <input id="cfg-model" type="text" placeholder="例如 gemini-2.5-flash / deepseek-chat" />
+              </div>
+              <div class="field">
+                <label for="cfg-api-key">API Key（仅本次请求使用，不会落盘）</label>
+                <input id="cfg-api-key" type="password" placeholder="sk-..." />
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button id="btn-parse" class="btn-primary" type="button">AI 自动解析公告</button>
+          <button id="btn-fill-sample" class="btn-secondary" type="button">填入示例公告</button>
+        </div>
+      </section>
+
+      <!-- 右侧：解析结果核对与一键入库 -->
+      <section class="panel">
+        <h2>2. 核对提取结果并入库</h2>
+        <div id="parse-feedback" class="status-banner hidden"></div>
+
+        <form id="job-form">
+          <div class="row-2">
+            <div class="field">
+              <label for="f-company">企业 / 单位名称 *</label>
+              <input id="f-company" required />
+            </div>
+            <div class="field">
+              <label for="f-emp-type">单位性质 *</label>
+              <select id="f-emp-type">
+                <option value="central_soe">央企</option>
+                <option value="local_soe">国企</option>
+                <option value="public_institution">事业单位</option>
+                <option value="private">私企/民企</option>
+                <option value="foreign">外企</option>
+                <option value="other">其他</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="f-title">招聘项目 / 岗位名称 *</label>
+              <input id="f-title" required />
+            </div>
+            <div class="field">
+              <label for="f-batch">招聘批次</label>
+              <input id="f-batch" value="2027春招" />
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="f-directions">岗位方向（逗号分隔）</label>
+              <input id="f-directions" placeholder="后端, 算法, 安全" />
+            </div>
+            <div class="field">
+              <label for="f-locations">工作城市（逗号分隔）</label>
+              <input id="f-locations" placeholder="北京, 上海, 南京" />
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="f-method">投递方式</label>
+              <select id="f-method">
+                <option value="online">官网网申 (online)</option>
+                <option value="email">邮箱投递 (email)</option>
+                <option value="notice_only">查看原公告报名 (notice_only)</option>
+                <option value="wechat">公众号/小程序 (wechat)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-deadline-type">截止类型</label>
+              <select id="f-deadline-type">
+                <option value="exact">明确截止日期 (exact)</option>
+                <option value="rolling">招满即止 (rolling)</option>
+                <option value="batch">分批滚动 (batch)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="f-apply-url">直接投递链接</label>
+              <input id="f-apply-url" type="url" placeholder="https://..." />
+            </div>
+            <div class="field">
+              <label for="f-source-url">原始公告链接 *</label>
+              <input id="f-source-url" type="url" required placeholder="https://..." />
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="f-apply-email">投递邮箱（如有）</label>
+              <input id="f-apply-email" placeholder="hr@example.cn" />
+            </div>
+            <div class="field">
+              <label for="f-deadline">精确截止时间（如 2027-03-31 18:00）</label>
+              <input id="f-deadline" placeholder="YYYY-MM-DD HH:MM（可留空）" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-cs-note">计算机专业可投说明</label>
+            <input id="f-cs-note" placeholder="计算机科学与技术、软件工程、网安等可投" />
+          </div>
+
+          <div class="field">
+            <label for="f-summary">核心要点摘要</label>
+            <input id="f-summary" placeholder="福利、编制、技术方向等简要提炼" />
+          </div>
+
+          <div style="display:flex; justify-content:flex-end; gap:10px;">
+            <button id="btn-save" class="btn-primary" type="submit">确认入库并刷新网站</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const toast = (msg) => {
+      $("toast").textContent = msg;
+      $("toast").classList.remove("hidden");
+      setTimeout(() => $("toast").classList.add("hidden"), 3000);
+    };
+
+    const SAMPLE = `【2027届校园招聘】某省大数据发展管理局直属省大数据中心公开招聘公告
+单位性质：省属公益一类事业单位，纳入事业编制管理。
+招聘岗位：数据架构工程师（2名）、网络安全运维工程师（2名）。
+专业要求：计算机科学与技术、软件工程、网络空间安全、数据科学与大数据技术全日制硕士研究生及以上。
+工作地点：南京市。
+报名方式：请于2027年3月25日17:00前将个人简历发送至 campus@jsdata-center.gov.cn，邮件主题请注明“2027校招-岗位-姓名-学校”。`;
+
+    async function loadConfigStatus() {
+      try {
+        const res = await fetch("/api/config/status");
+        const cfg = await res.json();
+        $("cfg-base-url").value = cfg.llm_base_url || "https://newapi.dragon3api.com/v1";
+        if (cfg.llm_model) $("cfg-model").value = cfg.llm_model;
+        const banner = $("env-status");
+        if (cfg.has_api_key && cfg.llm_model) {
+          banner.className = "status-banner ok";
+          banner.textContent = `已检测到本地 .env 模型配置：${cfg.llm_base_url}（模型：${cfg.llm_model}，API Key 已就绪）`;
+        } else {
+          banner.className = "status-banner warn";
+          banner.textContent = `当前 .env 尚未填写 LLM_API_KEY 或 LLM_MODEL（默认接口：${cfg.llm_base_url}）。你可在下方临时填入测试，或写入根目录 .env 文件。`;
+        }
+      } catch {
+        $("env-status").textContent = "提示：此收录台仅在本地运行 `python server.py` 时可用（线上静态托管模式只读）。";
+      }
+    }
+
+    $("btn-fill-sample").addEventListener("click", () => {
+      $("raw-text").value = SAMPLE;
+      $("raw-source-url").value = "https://example.gov.cn/notice/2027-cs";
+    });
+
+    $("btn-parse").addEventListener("click", async () => {
+      const raw_text = $("raw-text").value.trim();
+      if (!raw_text) return toast("请先粘贴招聘公告原文");
+      $("btn-parse").disabled = true;
+      $("btn-parse").textContent = "解析中...";
+      try {
+        const res = await fetch("/api/ai/parse", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            raw_text,
+            source_url: $("raw-source-url").value.trim(),
+            base_url: $("cfg-base-url").value.trim(),
+            model: $("cfg-model").value.trim(),
+            api_key: $("cfg-api-key").value.trim(),
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "解析失败");
+        const j = data.job;
+        $("f-company").value = j.company_name || "";
+        $("f-emp-type").value = j.employer_type || "other";
+        $("f-title").value = j.title || "";
+        $("f-batch").value = j.batch || "2027春招";
+        $("f-directions").value = (j.directions || []).join(", ");
+        $("f-locations").value = (j.locations || []).join(", ");
+        $("f-method").value = j.apply_method || "online";
+        $("f-deadline-type").value = j.deadline_type || "rolling";
+        $("f-apply-url").value = j.apply_url || "";
+        $("f-source-url").value = j.source_url || $("raw-source-url").value.trim();
+        $("f-apply-email").value = j.apply_email || "";
+        $("f-deadline").value = j.deadline_at ? j.deadline_at.replace("T", " ").slice(0, 16) : "";
+        $("f-cs-note").value = j.cs_eligible_note || "";
+        $("f-summary").value = j.summary || "";
+
+        const fb = $("parse-feedback");
+        fb.classList.remove("hidden");
+        fb.className = data.warning ? "status-banner warn" : "status-banner ok";
+        fb.textContent = data.warning || `解析成功（模式：${data.mode === "llm" ? "大模型 AI 提取" : "本地字典+规则引擎"}），核对无误后点击下方按钮即可入库。`;
+      } catch (err) {
+        toast(`解析失败：${err.message}`);
+      } finally {
+        $("btn-parse").disabled = false;
+        $("btn-parse").textContent = "AI 自动解析公告";
+      }
+    });
+
+    $("job-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const splitList = (v) => v.split(/[,，、/]+/).map((s) => s.trim()).filter(Boolean);
+      try {
+        const res = await fetch("/api/jobs/save", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            company_name: $("f-company").value.trim(),
+            employer_type: $("f-emp-type").value,
+            title: $("f-title").value.trim(),
+            batch: $("f-batch").value.trim(),
+            directions: splitList($("f-directions").value),
+            locations: splitList($("f-locations").value),
+            apply_method: $("f-method").value,
+            deadline_type: $("f-deadline-type").value,
+            apply_url: $("f-apply-url").value.trim(),
+            source_url: $("f-source-url").value.trim(),
+            apply_email: $("f-apply-email").value.trim(),
+            deadline_at: $("f-deadline").value.trim() || null,
+            cs_eligible_note: $("f-cs-note").value.trim(),
+            summary: $("f-summary").value.trim(),
+            is_cs_eligible: true,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "保存失败");
+        toast(`已入库并刷新网站！当前总岗位数：${data.total}`);
+      } catch (err) {
+        toast(`入库失败：${err.message}`);
+      }
+    });
+
+    loadConfigStatus();
+  </script>
+</body>
+</html>

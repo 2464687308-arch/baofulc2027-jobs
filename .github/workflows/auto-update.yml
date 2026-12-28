@@ -1,0 +1,65 @@
+name: Auto Update CS Campus Jobs
+
+on:
+  schedule:
+    # 每 4 小时自动运行一次（UTC 0,4,8,12,16,20 -> 北京时间 8,12,16,20,0,4 点）
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      check_links:
+        description: "是否同步执行在招岗位链接活性巡检"
+        required: false
+        default: "true"
+      seed_demo:
+        description: "是否重新导入内置演示数据"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run auto-update pipeline
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://zhaopin.baofulc2027.top' }}
+          SITE_TITLE: ${{ vars.SITE_TITLE || '2027届计算机校招聚合看板' }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://newapi.dragon3api.com/v1' }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          ARGS="--all"
+          if [ "${{ github.event.inputs.seed_demo }}" = "true" ]; then
+            ARGS="$ARGS --seed-demo"
+          fi
+          if [ "${{ github.event.inputs.check_links }}" != "false" ]; then
+            ARGS="$ARGS --check-links"
+          fi
+          if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_SERVICE_KEY" ]; then
+            ARGS="$ARGS --sync-supabase"
+          fi
+          python crawler/run_pipeline.py $ARGS
+
+      - name: Commit updated static data & RSS
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/jobs.json site/rss.xml site/sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "chore: auto-update campus jobs data"
+            git push
+          fi

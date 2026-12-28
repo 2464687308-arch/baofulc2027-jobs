@@ -1,0 +1,73 @@
+{
+  "description": "在此配置自动抓取的公开数据源（支持 rss / json / markdown_table / greenhouse / lever / html_list），将 enabled 改为 true 即可启用。",
+  "sources": [
+    {
+      "name": "开源 GitHub Markdown 校招汇总表（填入 raw URL 后启用）",
+      "type": "markdown_table",
+      "enabled": false,
+      "url": "https://raw.githubusercontent.com/owner/repo/main/README.md",
+      "source_page_url": "https://github.com/owner/repo",
+      "default_batch": "2027春招",
+      "limit": 100
+    },
+    {
+      "name": "高校就业网 / 事业单位招聘公告栏（填入实际列表页后启用）",
+      "type": "html_list",
+      "enabled": false,
+      "url": "https://example.edu.cn/career/list.html",
+      "default_batch": "2027春招",
+      "default_employer_type": "public_institution",
+      "title_keywords": ["2027", "招聘", "校招", "计算机", "信息", "技术"],
+      "fetch_detail": true,
+      "limit": 20
+    },
+    {
+      "name": "外企 / AI 独角兽 Greenhouse 公开职位接口",
+      "type": "greenhouse",
+      "enabled": false,
+      "board_token": "example-company",
+      "company_name": "Example Corp",
+      "employer_type": "foreign",
+      "location_keywords": ["China", "Beijing", "Shanghai", "Shenzhen", "Hangzhou", "Remote"],
+      "default_batch": "2027春招",
+      "limit": 30
+    },
+    {
+      "name": "外企 / 科技公司 Lever 公开职位接口",
+      "type": "lever",
+      "enabled": false,
+      "site_slug": "example-company",
+      "company_name": "Example Corp",
+      "employer_type": "foreign",
+      "location_keywords": ["China", "Beijing", "Shanghai", "Remote"],
+      "default_batch": "2027春招",
+      "limit": 30
+    },
+    {
+      "name": "高校就业网 / RSSHub 订阅源",
+      "type": "rss",
+      "enabled": false,
+      "url": "https://example.edu.cn/career/rss.xml",
+      "default_batch": "2027春招",
+      "default_employer_type": "other",
+      "limit": 30
+    },
+    {
+      "name": "公开 JSON 校招接口",
+      "type": "json",
+      "enabled": false,
+      "url": "https://example.com/api/campus-jobs.json",
+      "items_path": "data.items",
+      "default_batch": "2027春招",
+      "limit": 50,
+      "field_map": {
+        "company_name": "company",
+        "title": "title",
+        "apply_url": "applyUrl",
+        "source_url": "noticeUrl",
+        "deadline_at": "deadline",
+        "locations": "cities"
+      }
+    }
+  ]
+}
