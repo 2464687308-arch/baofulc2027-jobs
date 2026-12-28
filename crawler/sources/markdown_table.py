@@ -12,7 +12,7 @@ from typing import Dict, List, Optional, Tuple
 
 from crawler.config import HTTP_TIMEOUT_SECONDS
 from crawler.models import JobRecord
-from crawler.status_engine import parse_beijing_dt
+from crawler.status_engine import infer_batch, parse_beijing_dt
 
 _MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 _HTML_LINK_RE = re.compile(r'<a\s+[^>]*href=["\'](https?://[^"\']+)["\'][^>]*>([\s\S]*?)</a>', re.I)
@@ -197,9 +197,13 @@ def _row_to_job(
     batch_text, _ = _extract_text_and_url(get_cell("batch"))
     note_text, _ = _extract_text_and_url(get_cell("summary"))
 
-    batch = batch_text or default_batch
-    if "实习" in title and "校招" not in title and "实习" not in batch:
-        batch = "2027/28实习"
+    batch = batch_text or infer_batch(
+        title=title,
+        raw_text=f"{section_hint} {note_text}",
+        published_at=published_at,
+        deadline_at=deadline_at,
+        fallback_batch=default_batch,
+    )
 
     summary_parts = []
     if industry_text and industry_text.lower() not in _PLACEHOLDERS:

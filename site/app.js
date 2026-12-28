@@ -31,6 +31,10 @@ const state = {
 const el = {
   siteTitle: document.getElementById("site-title"),
   footerDomain: document.getElementById("footer-domain"),
+  rssBtn: document.getElementById("rss-btn"),
+  rssModal: document.getElementById("rss-modal"),
+  rssUrlInput: document.getElementById("rss-url-input"),
+  rssCopyBtn: document.getElementById("rss-copy-btn"),
   themeToggle: document.getElementById("theme-toggle"),
   statOpen: document.getElementById("stat-open"),
   statSoon: document.getElementById("stat-soon"),
@@ -425,6 +429,33 @@ function closeDetailModal() {
   el.modal.classList.add("hidden");
 }
 
+function getRssUrl() {
+  if (state.siteUrl && state.siteUrl.startsWith("http")) {
+    return `${state.siteUrl.replace(/\/$/, "")}/rss.xml`;
+  }
+  return new URL("./rss.xml", window.location.href).href;
+}
+
+function openRssModal() {
+  el.rssUrlInput.value = getRssUrl();
+  el.rssModal.classList.remove("hidden");
+}
+
+function closeRssModal() {
+  el.rssModal.classList.add("hidden");
+}
+
+async function copyRssUrl() {
+  const url = getRssUrl();
+  try {
+    await navigator.clipboard.writeText(url);
+    showToast("已复制 RSS 订阅地址，可粘贴到阅读器或机器人");
+  } catch {
+    el.rssUrlInput.select();
+    showToast(`请手动复制：${url}`);
+  }
+}
+
 async function copyEmailForJob(dedupKey) {
   const job = state.jobs.find((j) => j.dedup_key === dedupKey);
   if (!job || !job.apply_email) return;
@@ -440,6 +471,9 @@ async function copyEmailForJob(dedupKey) {
 }
 
 function bindEvents() {
+  el.rssBtn.addEventListener("click", openRssModal);
+  el.rssCopyBtn.addEventListener("click", copyRssUrl);
+
   el.searchInput.addEventListener("input", (e) => {
     state.filters.query = e.target.value;
     renderBoard();
@@ -509,6 +543,10 @@ function bindEvents() {
       closeDetailModal();
       return;
     }
+    if (e.target.closest("[data-close-rss='true']")) {
+      closeRssModal();
+      return;
+    }
     const detailTrigger = e.target.closest("[data-open-detail]");
     if (detailTrigger) {
       openDetailModal(detailTrigger.dataset.openDetail);
@@ -521,7 +559,10 @@ function bindEvents() {
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeDetailModal();
+    if (e.key === "Escape") {
+      closeDetailModal();
+      closeRssModal();
+    }
   });
 }
 

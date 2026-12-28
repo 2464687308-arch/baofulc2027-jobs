@@ -20,7 +20,7 @@ from crawler.models import JobRecord, build_dedup_key
 from crawler.sources.beisen_zhiye import _normalize_city
 from crawler.sources.markdown_table import parse_markdown_tables
 from crawler.sources.seed_demo import fetch_demo_jobs
-from crawler.status_engine import BEIJING_TZ, compute_apply_status
+from crawler.status_engine import BEIJING_TZ, compute_apply_status, infer_batch
 from crawler.storage import JobStorage
 
 
@@ -64,6 +64,41 @@ class TestStatusEngine(unittest.TestCase):
             now=now,
         )
         self.assertEqual(status, "open")
+
+    def test_infer_batch_accuracy(self) -> None:
+        self.assertEqual(
+            infer_batch(
+                title="隧道交通安全 AI 算法岗(J33842)",
+                published_at="2026-09-20T17:45:54+08:00",
+                deadline_at="2026-12-31T00:00:00+08:00",
+                fallback_batch="2027校招",
+            ),
+            "2027秋招",
+        )
+        self.assertEqual(
+            infer_batch(
+                title="2027届春招软件开发工程师",
+                published_at="2026-12-25T10:00:00+08:00",
+                fallback_batch="2027校招",
+            ),
+            "2027春招",
+        )
+        self.assertEqual(
+            infer_batch(
+                title="后端研发工程师",
+                published_at="2027-02-20T10:00:00+08:00",
+                fallback_batch="2027校招",
+            ),
+            "2027春招",
+        )
+        self.assertEqual(
+            infer_batch(
+                title="大模型算法实习生",
+                published_at="2026-12-25T10:00:00+08:00",
+                fallback_batch="2027校招",
+            ),
+            "2027/28实习",
+        )
 
 
 class TestEmployerClassifier(unittest.TestCase):

@@ -13,7 +13,9 @@ from typing import List, Set
 
 from crawler.config import HTTP_TIMEOUT_SECONDS
 from crawler.models import JobRecord
-from crawler.status_engine import parse_beijing_dt
+from crawler.status_engine import infer_batch, parse_beijing_dt
+
+_EXPERIENCED_HIRE_RE = re.compile(r"[3-9]\s*年及以上[^\n。；;]{0,12}(?:工作|开发|研发|从业|相关|项目)经验")
 
 _CS_TITLE_INCLUDE = (
     "软件", "开发", "研发", "算法", "计算机", "数据", "人工智能", "ai",
@@ -137,8 +139,12 @@ def fetch_beisen_jobs(source_cfg: dict) -> List[JobRecord]:
                     cities.append(c)
 
             org_name = str(item.get("Org") or "").strip()
-            req_text = _clean_multiline(str(item.get("Require") or ""), 160)
+            req_text = _clean_multiline(str(item.get("Require") or ""), 200)
             duty_text = _clean_multiline(str(item.get("Duty") or ""), 120)
+
+            # 过滤混入北森校招分类的社招岗位（如要求 3 年及以上工作/开发经验且未提应届/校招）
+            if _EXPERIENCED_HIRE_RE.search(req_text) and not any(k in (title + req_text) for k in ("应届", "校招", "2027", "27届")):
+                continue
 
             end_raw = str(item.get("EndTime") or "")
             deadline_at = None
@@ -157,11 +163,13 @@ def fetch_beisen_jobs(source_cfg: dict) -> List[JobRecord]:
                     published_at = pdt.isoformat(timespec="seconds")
 
             apply_url = f"{host}{apply_path}?id={job_uuid}"
-            batch = default_batch
-            if "实习" in title and "校招" not in title:
-                batch = "2027/28实习"
-            elif "27届" in title or "2027" in title:
-                batch = "2027春招"
+            batch = infer_batch(
+                title=title,
+                raw_text=req_text,
+                published_at=published_at,
+                deadline_at=deadline_at,
+                fallback_batch=default_batch,
+            )
 
             summary_parts = []
             if org_name:

@@ -8,7 +8,7 @@
       "host": "https://cnnc.zhiye.com",
       "company_name": "中核集团",
       "employer_type": "central_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "计算机", "算法", "安全"],
       "limit": 15
     },
@@ -19,7 +19,7 @@
       "host": "https://ccccltd.zhiye.com",
       "company_name": "中国交建",
       "employer_type": "central_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件开发", "人工智能", "计算机", "算法"],
       "limit": 15
     },
@@ -30,7 +30,7 @@
       "host": "https://picc.zhiye.com",
       "company_name": "中国人保",
       "employer_type": "central_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件开发", "数据", "安全", "人工智能"],
       "limit": 15
     },
@@ -41,7 +41,7 @@
       "host": "https://norincogroupzhaopin.zhiye.com",
       "company_name": "中国兵器工业集团",
       "employer_type": "central_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "嵌入式", "计算机"],
       "limit": 15
     },
@@ -52,7 +52,7 @@
       "host": "https://cmhk.zhiye.com",
       "company_name": "招商局集团",
       "employer_type": "central_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "数据", "计算机"],
       "limit": 15
     },
@@ -63,7 +63,7 @@
       "host": "https://sinotrans.zhiye.com",
       "company_name": "中国外运",
       "employer_type": "central_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "开发", "数据", "算法"],
       "limit": 12
     },
@@ -74,7 +74,7 @@
       "host": "https://ymtc.zhiye.com",
       "company_name": "长江存储",
       "employer_type": "local_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "开发", "算法", "数据"],
       "limit": 12
     },
@@ -85,7 +85,7 @@
       "host": "https://cxmt.zhiye.com",
       "company_name": "长鑫存储",
       "employer_type": "local_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "系统", "算法", "数据"],
       "limit": 12
     },
@@ -96,7 +96,7 @@
       "host": "https://changan.zhiye.com",
       "company_name": "长安汽车",
       "employer_type": "local_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "嵌入式", "人工智能"],
       "limit": 12
     },
@@ -107,7 +107,7 @@
       "host": "https://baicgroup.zhiye.com",
       "company_name": "北汽集团",
       "employer_type": "local_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "安全", "数据"],
       "limit": 12
     },
@@ -118,7 +118,7 @@
       "host": "https://guosen.zhiye.com",
       "company_name": "国信证券",
       "employer_type": "local_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["开发", "软件", "数据", "算法"],
       "limit": 10
     },
@@ -129,7 +129,7 @@
       "host": "https://chery.zhiye.com",
       "company_name": "奇瑞汽车",
       "employer_type": "local_soe",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "嵌入式", "数据"],
       "limit": 12
     },
@@ -140,7 +140,7 @@
       "host": "https://unitree.zhiye.com",
       "company_name": "宇树科技",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "嵌入式", "控制"],
       "limit": 10
     },
@@ -151,7 +151,7 @@
       "host": "https://iflytek.zhiye.com",
       "company_name": "科大讯飞",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "大模型", "研发"],
       "limit": 12
     },
@@ -162,7 +162,7 @@
       "host": "https://jssoft.zhiye.com",
       "company_name": "金山云",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["研发", "软件", "算法", "数据"],
       "limit": 12
     },
@@ -173,7 +173,7 @@
       "host": "https://dobot.zhiye.com",
       "company_name": "越疆科技",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "嵌入式", "算法"],
       "limit": 10
     },
@@ -184,7 +184,7 @@
       "host": "https://maxscend.zhiye.com",
       "company_name": "卓胜微",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "数据", "算法"],
       "limit": 10
     },
@@ -195,7 +195,7 @@
       "host": "https://ubtrobot.zhiye.com",
       "company_name": "优必选",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "测试", "嵌入式"],
       "limit": 10
     },
@@ -206,7 +206,7 @@
       "host": "https://dreame.zhiye.com",
       "company_name": "追觅科技",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "算法", "嵌入式"],
       "limit": 10
     },
@@ -217,7 +217,7 @@
       "host": "https://hellobike.zhiye.com",
       "company_name": "哈啰",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "研发", "算法", "测试"],
       "limit": 10
     },
@@ -228,7 +228,7 @@
       "host": "https://transsion.zhiye.com",
       "company_name": "传音控股",
       "employer_type": "private",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "keywords": ["软件", "开发", "测试", "算法"],
       "limit": 10
     },
@@ -239,7 +239,7 @@
       "url": "https://ict.cas.cn/rczp/",
       "default_company_name": "中国科学院计算技术研究所",
       "default_locations": ["北京"],
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_employer_type": "public_institution",
       "title_keywords": ["招聘", "校招", "启事", "工程师", "研发", "博士后"],
       "fetch_detail": false,
@@ -251,7 +251,7 @@
       "enabled": true,
       "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-Software-Engineer-Campus/main/README.md",
       "source_page_url": "https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_directions": ["后端"],
       "limit": 60
     },
@@ -261,7 +261,7 @@
       "enabled": true,
       "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-AI-Campus/main/README.md",
       "source_page_url": "https://github.com/jinliqiuzhi/2027-AI-Campus",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_directions": ["算法"],
       "limit": 50
     },
@@ -271,7 +271,7 @@
       "enabled": true,
       "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-AI-LLM-Jobs/main/README.md",
       "source_page_url": "https://github.com/jinliqiuzhi/2027-AI-LLM-Jobs",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_directions": ["算法"],
       "limit": 45
     },
@@ -281,7 +281,7 @@
       "enabled": true,
       "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-Data-Campus/main/README.md",
       "source_page_url": "https://github.com/jinliqiuzhi/2027-Data-Campus",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_directions": ["数据"],
       "limit": 40
     },
@@ -291,7 +291,7 @@
       "enabled": true,
       "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-Hardware-Campus/main/README.md",
       "source_page_url": "https://github.com/jinliqiuzhi/2027-Hardware-Campus",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_directions": ["嵌入式"],
       "include_keywords": ["软件", "嵌入式", "驱动", "固件", "算法", "芯片", "fpga", "soc", "验证", "系统", "开发", "研发", "ai"],
       "limit": 40
@@ -302,7 +302,7 @@
       "enabled": true,
       "url": "https://raw.githubusercontent.com/jinliqiuzhi/2027-SOE-Campus/main/README.md",
       "source_page_url": "https://github.com/jinliqiuzhi/2027-SOE-Campus",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_employer_type": "central_soe",
       "include_keywords": ["软件", "开发", "研发", "计算机", "算法", "数据", "安全", "网安", "信息", "运维", "测试", "网络", "人工智能", "ai", "数字化", "系统", "智慧"],
       "exclude_keywords": ["人力", "会计", "出纳", "财务", "党群", "行政", "法务", "审计", "采购", "文秘", "销售"],
@@ -324,7 +324,7 @@
       "enabled": true,
       "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_INTL.md",
       "source_page_url": "https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_INTL.md",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "default_employer_type": "foreign",
       "default_directions": ["后端"],
       "include_keywords": ["china", "shanghai", "beijing", "shenzhen", "hangzhou", "suzhou", "hong kong", "singapore"],
@@ -349,7 +349,7 @@
       "multi_job_ai": true,
       "max_articles": 5,
       "url": "https://your-wewe-rss.example.com/feeds/all.atom",
-      "default_batch": "2027春招",
+      "default_batch": "2027校招",
       "limit": 10
     }
   ]

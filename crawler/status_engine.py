@@ -102,3 +102,59 @@ def compute_apply_status(
         return current_status, ""
 
     return "unknown", ""
+
+
+def infer_batch(
+    title: str = "",
+    raw_text: str = "",
+    published_at: Optional[str] = None,
+    deadline_at: Optional[str] = None,
+    fallback_batch: str = "2027校招",
+) -> str:
+    """根据原文显式标注及发布/截止时间准确推断招聘批次，避免误标春招/秋招。"""
+    t = (title or "").strip()
+    t_low = t.lower()
+    full = f"{t} {(raw_text or '')[:400]}"
+    full_low = full.lower()
+
+    # 1. 优先识别实习类
+    if "暑期实习" in full:
+        if "2028" in full or "28届" in full:
+            return "2028暑期实习"
+        return "2027暑期实习"
+    if ("实习" in t or "intern" in t_low) and not any(k in t for k in ("校招", "应届", "秋招", "春招")):
+        return "2027/28实习"
+    if fallback_batch == "2027/28实习":
+        return "2027/28实习"
+
+    # 2. 原文显式写明届别 + 季节/批次
+    is_2026 = any(k in t for k in ("2026届", "26届"))
+    year_prefix = "2026" if is_2026 else "2027"
+
+    if "秋招补录" in full or ("秋招" in full and "补录" in full):
+        return f"{year_prefix}秋招补录"
+    if "提前批" in full:
+        return f"{year_prefix}提前批"
+    if "春招" in full:
+        return f"{year_prefix}春招"
+    if "秋招" in full:
+        return f"{year_prefix}秋招"
+
+    # 3. 原文未写明季节时，按发布/截止时间客观推断（绝不把 2026 下半年截止岗位硬标春招）
+    pub_dt = parse_beijing_dt(published_at)
+    end_dt = parse_beijing_dt(deadline_at)
+
+    if end_dt and end_dt.year == 2026:
+        return f"{year_prefix}秋招"
+    if pub_dt:
+        if pub_dt.year == 2026 and pub_dt.month >= 7:
+            # 2026下半年发布且在2027年1月前截止 -> 秋招；跨到2027年春夏 -> 通用2027校招
+            if end_dt and (end_dt.year == 2026 or (end_dt.year == 2027 and end_dt.month <= 1)):
+                return f"{year_prefix}秋招"
+            return f"{year_prefix}校招"
+        if pub_dt.year == 2027 and 1 <= pub_dt.month <= 6:
+            return f"{year_prefix}春招"
+        if pub_dt.year == 2027 and pub_dt.month >= 7:
+            return "2028秋招"
+
+    return fallback_batch or "2027校招"
