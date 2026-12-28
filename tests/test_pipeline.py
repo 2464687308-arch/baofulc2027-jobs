@@ -93,6 +93,22 @@ class TestStatusEngine(unittest.TestCase):
         )
         self.assertEqual(
             infer_batch(
+                title="2027届春招提前批算法工程师",
+                published_at="2026-12-28T10:00:00+08:00",
+                fallback_batch="2027校招",
+            ),
+            "2027春招提前批",
+        )
+        self.assertEqual(
+            infer_batch(
+                title="视觉工程研发（27届博士提前批）",
+                published_at="2026-12-28T10:00:00+08:00",
+                fallback_batch="2027校招",
+            ),
+            "2027提前批",
+        )
+        self.assertEqual(
+            infer_batch(
                 title="大模型算法实习生",
                 published_at="2026-12-25T10:00:00+08:00",
                 fallback_batch="2027校招",

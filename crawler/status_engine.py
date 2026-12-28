@@ -133,6 +133,10 @@ def infer_batch(
 
     if "秋招补录" in full or ("秋招" in full and "补录" in full):
         return f"{year_prefix}秋招补录"
+    if "春招提前批" in full or ("春招" in full and "提前批" in full):
+        return f"{year_prefix}春招提前批"
+    if "秋招提前批" in full or ("秋招" in full and "提前批" in full):
+        return f"{year_prefix}秋招提前批"
     if "提前批" in full:
         return f"{year_prefix}提前批"
     if "春招" in full:

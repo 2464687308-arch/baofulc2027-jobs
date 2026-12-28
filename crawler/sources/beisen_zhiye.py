@@ -71,8 +71,10 @@ def fetch_beisen_jobs(source_cfg: dict) -> List[JobRecord]:
 
     company_name = source_cfg.get("company_name") or host
     employer_type = source_cfg.get("employer_type", "central_soe")
-    default_batch = source_cfg.get("default_batch", "2027春招")
-    keywords = list(source_cfg.get("keywords") or ["软件", "算法", "计算机"])
+    default_batch = source_cfg.get("default_batch", "2027校招")
+    base_keywords = list(source_cfg.get("keywords") or ["软件", "算法", "计算机"])
+    # 优先检索春招提前批 / 春招 / 提前批，确保抢跑批次始终优先入库不被 limit 挤掉
+    keywords = list(dict.fromkeys(["春招提前批", "春招", "提前批", *base_keywords]))
     category = list(source_cfg.get("category") or ["2"])
     page_size = int(source_cfg.get("page_size", 15))
     limit = int(source_cfg.get("limit", 15))

@@ -36,7 +36,7 @@ JSON Schema:
   "employer_type": "central_soe|local_soe|public_institution|private|foreign|other",
   "employer_tags": ["string"],
   "title": "string",
-  "batch": "如 2027春招 / 2027秋招补录 / 2028暑期实习 / 日常实习",
+  "batch": "如 2027春招提前批 / 2027春招 / 2027提前批 / 2027秋招补录 / 2027校招 / 2027/28实习",
   "directions": ["后端", "前端", "算法", "安全", "数据", "测试", "客户端", "嵌入式", "通用科技"],
   "is_cs_eligible": true,
   "cs_eligible_note": "简洁说明专业与学历要求",

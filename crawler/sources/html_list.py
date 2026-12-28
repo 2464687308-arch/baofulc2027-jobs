@@ -76,7 +76,10 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
     default_locations = list(source_cfg.get("default_locations") or [])
     default_batch = source_cfg.get("default_batch", "2027春招")
     default_employer_type = source_cfg.get("default_employer_type", "other")
-    title_keywords = [k.lower() for k in (source_cfg.get("title_keywords") or ["招聘", "校招", "实习", "招录"])]
+    title_keywords = [
+        k.lower()
+        for k in (source_cfg.get("title_keywords") or ["招聘", "校招", "春招提前批", "提前批", "春招", "实习", "招录"])
+    ]
     url_pattern = source_cfg.get("url_pattern", "")
     fetch_detail = bool(source_cfg.get("fetch_detail", False))
     limit = int(source_cfg.get("limit", 20))
