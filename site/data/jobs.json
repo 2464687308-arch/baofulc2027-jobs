@@ -1,11 +1,11 @@
 {
   "site_url": "https://zhaopin.baofulc2027.top",
   "site_title": "2027届计算机校招聚合看板",
-  "generated_at": "2026-12-28T16:54:38+08:00",
+  "generated_at": "2026-12-28T17:40:35+08:00",
   "total": 12,
   "jobs": [
     {
-      "id": 3,
+      "id": 1,
       "dedup_key": "job_7e0a14533d22be10",
       "company_name": "国家电网有限公司",
       "employer_type": "central_soe",
@@ -49,7 +49,7 @@
       "published_at": "2026-12-28T09:00:00+08:00"
     },
     {
-      "id": 8,
+      "id": 2,
       "dedup_key": "job_d99bedf6fadcf793",
       "company_name": "字节跳动",
       "employer_type": "private",
@@ -90,11 +90,11 @@
       "summary": "开放超千个技术研发 HC，涵盖抖音、火山引擎、Seed 与飞书；滚动面试，录满即止。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:22+08:00",
       "published_at": "2026-12-28T08:00:00+08:00"
     },
     {
-      "id": 5,
+      "id": 3,
       "dedup_key": "job_386f9d5476359c3c",
       "company_name": "国家信息中心",
       "employer_type": "public_institution",
@@ -128,11 +128,11 @@
       "summary": "国家发改委直属事业单位，解决北京户口与事业编制；报名需下载原公告附件并按要求上传。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:23+08:00",
       "published_at": "2026-12-27T16:00:00+08:00"
     },
     {
-      "id": 2,
+      "id": 4,
       "dedup_key": "job_69fcf904edc495f0",
       "company_name": "中国移动通信集团",
       "employer_type": "central_soe",
@@ -169,11 +169,11 @@
       "summary": "聚焦算力网络、九天大模型与6G底座研发；提供北京/杭州落户支持与科研经费。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:27+08:00",
       "published_at": "2026-12-27T14:00:00+08:00"
     },
     {
-      "id": 9,
+      "id": 5,
       "dedup_key": "job_17c7b1bbf06bac10",
       "company_name": "深度求索",
       "employer_type": "private",
@@ -208,11 +208,11 @@
       "summary": "聚焦基础大模型训练基础设施与推理内核优化；扁平研发团队，提供极具竞争力的校招薪酬。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:27+08:00",
       "published_at": "2026-12-27T12:00:00+08:00"
     },
     {
-      "id": 10,
+      "id": 6,
       "dedup_key": "job_950aaf82858b446d",
       "company_name": "微软中国",
       "employer_type": "foreign",
@@ -249,11 +249,11 @@
       "summary": "Azure / Copilot / M365 核心研发团队直招；英文简历友好，注重算法基础与系统设计。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:27+08:00",
       "published_at": "2026-12-26T18:00:00+08:00"
     },
     {
-      "id": 6,
+      "id": 7,
       "dedup_key": "job_adb9d4b403dbf0c8",
       "company_name": "上海数据集团有限公司",
       "employer_type": "local_soe",
@@ -288,11 +288,11 @@
       "summary": "上海市属一级功能型国企，主攻城市数据空间与隐私计算平台；研发氛围较新，落户加分。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:30+08:00",
       "published_at": "2026-12-26T15:00:00+08:00"
     },
     {
-      "id": 1,
+      "id": 8,
       "dedup_key": "job_a147483ccbf48795",
       "company_name": "中国农业银行",
       "employer_type": "central_soe",
@@ -332,11 +332,11 @@
       "summary": "六大行总行直属研发中心；覆盖核心分布式系统、AI风控与云平台；统一笔试+技术面。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:32+08:00",
       "published_at": "2026-12-26T10:00:00+08:00"
     },
     {
-      "id": 11,
+      "id": 9,
       "dedup_key": "job_071130d9215f55f4",
       "company_name": "鹏城实验室",
       "employer_type": "other",
@@ -370,11 +370,11 @@
       "summary": "国家级战略科技力量，拥有大规模算力集群与顶尖导师团队，深圳人才补贴友好。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:34+08:00",
       "published_at": "2026-12-25T15:00:00+08:00"
     },
     {
-      "id": 4,
+      "id": 10,
       "dedup_key": "job_26ae41ec453ec1c1",
       "company_name": "中国科学院计算技术研究所",
       "employer_type": "public_institution",
@@ -412,7 +412,7 @@
       "published_at": "2026-12-25T11:00:00+08:00"
     },
     {
-      "id": 7,
+      "id": 11,
       "dedup_key": "job_72236eb2ae6774e9",
       "company_name": "数字广东网络建设有限公司",
       "employer_type": "local_soe",
@@ -447,7 +447,7 @@
       "summary": "负责「粤省事」「粤商通」等省级数字政府核心底座；技术栈贴近互联网，作息相对规律。",
       "source_name": "示例数据源(可替换)",
       "closed_reason": "",
-      "last_verified_at": "2026-12-28T16:54:38+08:00",
+      "last_verified_at": "2026-12-28T17:40:35+08:00",
       "published_at": "2026-12-24T09:00:00+08:00"
     },
     {
