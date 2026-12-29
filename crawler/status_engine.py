@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from datetime import datetime, timedelta, timezone
 from typing import Optional, Tuple
 
@@ -172,20 +173,63 @@ EDUCATION_LABELS = {
 }
 
 
+_PHD_PREF_RE = re.compile(r"博士(?:研究生|学历|学位)?优先")
+
+
+def _norm_degree_text(text: str) -> str:
+    return re.sub(r"博士研究生", "博士", (text or "").lower())
+
+
 def infer_education(title: str = "", raw_text: str = "", degree_hint: str = "") -> str:
     """根据岗位标题、要求原文和 ATS 学历字段推断最低学历要求：bachelor | master | phd。
 
-    常规校园招聘未特别限定硕博的默认归为 bachelor（本科+）。
+    常规校园招聘未特别限定硕博的默认归为 bachelor（本科+）；
+    对“博士研究生”“博士后”“（博士）”“博士提前批”等明确仅招博士的岗位准确识别为 phd。
     """
-    for src in (degree_hint or "", title or "", (raw_text or "")[:600]):
-        low = src.lower()
-        if not low.strip():
+    title_norm = _norm_degree_text(title)
+    has_non_phd_in_title = any(
+        k in title_norm for k in ("本科", "本硕", "学士", "硕士", "硕博", "bachelor", "master")
+    )
+    if (
+        title_norm
+        and not has_non_phd_in_title
+        and any(k in title_norm for k in ("博士", "博士后", "phd", "ph.d", "postdoc"))
+    ):
+        return "phd"
+
+    raw_norm = _PHD_PREF_RE.sub("", _norm_degree_text((raw_text or "")[:600]))
+    for src in (title_norm, raw_norm):
+        if not src.strip():
             continue
         # 优先看最低门槛（如“本科及以上，硕士优先”最低门槛仍是本科+）
-        if any(k in low for k in ("本科", "本硕", "学士", "bachelor", "undergraduate")):
+        if any(k in src for k in ("本科", "本硕", "学士", "bachelor", "undergraduate")):
             return "bachelor"
-        if any(k in low for k in ("硕士", "硕博", "研究生", "master")):
+        if any(k in src for k in ("硕士", "硕博", "master")):
             return "master"
-        if any(k in low for k in ("博士", "博士后", "phd", "ph.d", "postdoc")):
+        if any(k in src for k in ("博士", "博士后", "phd", "ph.d", "postdoc")):
             return "phd"
+        if "研究生" in src:
+            return "master"
+
+    hint_norm = _norm_degree_text(degree_hint)
+    if hint_norm.strip():
+        if any(k in hint_norm for k in ("本科", "本硕", "学士", "bachelor", "undergraduate")):
+            return "bachelor"
+        if any(k in hint_norm for k in ("硕士", "硕博", "研究生", "master")):
+            return "master"
+        if any(k in hint_norm for k in ("博士", "博士后", "phd", "ph.d", "postdoc")):
+            return "phd"
+
     return "bachelor"
+
+
+def is_phd_only(
+    title: str = "",
+    raw_text: str = "",
+    degree_hint: str = "",
+    education: str = "",
+) -> bool:
+    """判断岗位是否仅限博士/博士后投递。"""
+    if (education or "").strip().lower() == "phd":
+        return True
+    return infer_education(title=title, raw_text=raw_text, degree_hint=degree_hint) == "phd"

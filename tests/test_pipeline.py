@@ -120,6 +120,12 @@ class TestStatusEngine(unittest.TestCase):
         self.assertEqual(infer_education(raw_text="本科及以上学历，硕士优先"), "bachelor")
         self.assertEqual(infer_education(raw_text="全日制硕士研究生及以上学历"), "master")
         self.assertEqual(infer_education(title="软件研发工程师（博士）"), "phd")
+        self.assertEqual(infer_education(title="广东省清远市事业单位2026年公开招聘博士研究生公告"), "phd")
+        self.assertEqual(infer_education(title="博士后（前沿人工智能技术方向）", degree_hint="研究生"), "phd")
+        self.assertEqual(infer_education(title="视觉工程研发（27届博士提前批）", degree_hint="研究生"), "phd")
+        self.assertEqual(infer_education(title="人工智能科研岗", raw_text="1. 博士学历，计算机相关专业", degree_hint="研究生"), "phd")
+        self.assertEqual(infer_education(title="27届校招-人工智能工程师", raw_text="计算机相关专业，博士优先"), "bachelor")
+        self.assertEqual(infer_education(title="2026年博士、博士后、硕士岗位招聘公告"), "master")
         self.assertEqual(infer_education(title="开发工程师"), "bachelor")
 
 

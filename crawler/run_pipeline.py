@@ -18,6 +18,7 @@ from crawler.ai_enricher import AIEnricher
 from crawler.config import SOURCES_CONFIG_PATH
 from crawler.link_checker import check_url_availability
 from crawler.models import JobRecord
+from crawler.status_engine import is_phd_only
 from crawler.sources.ats_public import fetch_greenhouse_jobs, fetch_lever_jobs
 from crawler.sources.beisen_zhiye import fetch_beisen_jobs
 from crawler.sources.ccb_job import fetch_ccb_jobs
@@ -51,6 +52,10 @@ def run_pipeline(
     restored = storage.bootstrap_from_json()
     if restored:
         print(f"[Pipeline] 从已有 site/data/jobs.json 恢复历史岗位: {restored} 条")
+
+    purged_phd = storage.purge_phd_only_jobs()
+    if purged_phd:
+        print(f"[Pipeline] 已自动剔除历史库中仅限博士岗位: {purged_phd} 条")
 
     if clear_demo:
         removed = storage.delete_by_source("示例数据源(可替换)")
@@ -140,6 +145,21 @@ def run_pipeline(
             llm_results = list(pool.map(lambda j: enricher.enrich_job(j, use_llm=True), llm_jobs))
         enriched.extend(llm_results)
         print(f"[Pipeline] 大模型清洗完成: {len(llm_results)} 条", flush=True)
+
+    # 剔除仅限博士/博士后的岗位
+    before_phd_filter = len(enriched)
+    enriched = [
+        j
+        for j in enriched
+        if not is_phd_only(
+            title=j.title,
+            raw_text=f"{j.cs_eligible_note} {j.summary} {j.raw_text}",
+            education=j.education,
+        )
+    ]
+    skipped_phd = before_phd_filter - len(enriched)
+    if skipped_phd:
+        print(f"[Pipeline] 已过滤仅限博士/博士后岗位: {skipped_phd} 条")
 
     upserted = storage.upsert_jobs(enriched)
     print(f"[Pipeline] 入库/更新岗位: {upserted} 条")

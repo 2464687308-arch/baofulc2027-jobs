@@ -232,22 +232,24 @@ function evaluateLiveStatus(job) {
 }
 
 function hydrateJobs(rawJobs) {
-  return rawJobs.map((job) => {
-    const normalizedType = job.employer_type === "other" ? "private" : job.employer_type;
-    const normalizedLocations = [
-      ...new Set((job.locations || []).map(normalizeLocationLabel).filter(Boolean)),
-    ];
-    const education = inferClientEducation(job);
-    return {
-      ...job,
-      employer_type: normalizedType,
-      employer_type_label: EMPLOYER_LABEL_MAP[normalizedType] || "私企/民企",
-      normalizedLocations,
-      education,
-      educationLabel: EDUCATION_LABELS[education] || "本科+",
-      live: evaluateLiveStatus(job),
-    };
-  });
+  return rawJobs
+    .map((job) => {
+      const normalizedType = job.employer_type === "other" ? "private" : job.employer_type;
+      const normalizedLocations = [
+        ...new Set((job.locations || []).map(normalizeLocationLabel).filter(Boolean)),
+      ];
+      const education = inferClientEducation(job);
+      return {
+        ...job,
+        employer_type: normalizedType,
+        employer_type_label: EMPLOYER_LABEL_MAP[normalizedType] || "私企/民企",
+        normalizedLocations,
+        education,
+        educationLabel: EDUCATION_LABELS[education] || "本科+",
+        live: evaluateLiveStatus(job),
+      };
+    })
+    .filter((job) => job.education !== "phd");
 }
 
 function countMap(items) {
@@ -278,18 +280,16 @@ function populateDynamicFilters() {
     count: c,
   }));
 
-  const eduCounts = { bachelor: 0, master: 0, phd: 0 };
+  const eduCounts = { bachelor: 0, master: 0 };
   for (const j of state.jobs) {
     if (eduCounts[j.education] !== undefined) eduCounts[j.education] += 1;
   }
-  const cumPhd = eduCounts.phd;
-  const cumMaster = eduCounts.master + cumPhd;
+  const cumMaster = eduCounts.master;
   const cumBachelor = eduCounts.bachelor + cumMaster;
   el.educationFilter.innerHTML = `
     <option value="all">全部学历</option>
     <option value="bachelor">本科+ (${cumBachelor})</option>
     <option value="master">硕士+ (${cumMaster})</option>
-    <option value="phd">博士+ (${cumPhd})</option>
   `;
 
   const statusCounts = {};

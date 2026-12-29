@@ -23,7 +23,7 @@ from crawler.config import (
 )
 from crawler.employer_classifier import EMPLOYER_TYPE_LABELS
 from crawler.models import JobRecord
-from crawler.status_engine import compute_apply_status, now_beijing, parse_beijing_dt
+from crawler.status_engine import compute_apply_status, is_phd_only, now_beijing, parse_beijing_dt
 
 SQLITE_SCHEMA = """
 CREATE TABLE IF NOT EXISTS jobs (
@@ -303,10 +303,34 @@ class JobStorage:
                     (closed_reason or "链接巡检已失效", now_iso, now_iso, dedup_key),
                 )
 
-    def list_jobs(self, only_cs_eligible: bool = True) -> List[Dict[str, Any]]:
-        query = "SELECT * FROM jobs"
+    def purge_phd_only_jobs(self) -> int:
+        """清理数据库中仅限博士/博士后的岗位。"""
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT id, title, cs_eligible_note, summary, education FROM jobs"
+            ).fetchall()
+            to_delete = [
+                (r["id"],)
+                for r in rows
+                if is_phd_only(
+                    title=r["title"] or "",
+                    raw_text=f"{r['cs_eligible_note'] or ''} {r['summary'] or ''}",
+                    education=r["education"] or "",
+                )
+            ]
+            if to_delete:
+                conn.executemany("DELETE FROM jobs WHERE id = ?", to_delete)
+        return len(to_delete)
+
+    def list_jobs(self, only_cs_eligible: bool = True, exclude_phd_only: bool = True) -> List[Dict[str, Any]]:
+        clauses = []
         if only_cs_eligible:
-            query += " WHERE is_cs_eligible = 1"
+            clauses.append("is_cs_eligible = 1")
+        if exclude_phd_only:
+            clauses.append("COALESCE(education, 'bachelor') != 'phd'")
+        query = "SELECT * FROM jobs"
+        if clauses:
+            query += " WHERE " + " AND ".join(clauses)
         query += " ORDER BY published_at DESC, id DESC"
         with self._connect() as conn:
             rows = conn.execute(query).fetchall()
@@ -353,8 +377,9 @@ class JobStorage:
         site_title: str = SITE_TITLE,
     ) -> Dict[str, Any]:
         """导出静态前端所需的 jobs.json、rss.xml 和 sitemap.xml。"""
+        self.purge_phd_only_jobs()
         self.refresh_all_statuses()
-        jobs = self.list_jobs(only_cs_eligible=True)
+        jobs = self.list_jobs(only_cs_eligible=True, exclude_phd_only=True)
         generated_at = now_beijing().isoformat(timespec="seconds")
 
         data_dir = site_dir / "data"
