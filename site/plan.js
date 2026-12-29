@@ -9,7 +9,7 @@ const state = {
   notes: [],
   updatedAt: "",
   progress: {}, // { [id]: { status: string, memo: string } }
-  view: window.innerWidth <= 768 ? "cards" : "table",
+  view: window.innerWidth <= 860 ? "cards" : "table",
   filters: {
     query: "",
     categories: new Set(),
@@ -35,6 +35,7 @@ const el = {
   updated: document.getElementById("plan-updated"),
   content: document.getElementById("plan-content"),
   notes: document.getElementById("plan-notes"),
+  autumnBankBar: document.getElementById("autumn-bank-bar"),
   exportCsvBtn: document.getElementById("export-csv-btn"),
   themeToggle: document.getElementById("theme-toggle"),
   backupBtn: document.getElementById("backup-btn"),
@@ -142,7 +143,27 @@ function evaluateBadge(item) {
   if (days <= 7) {
     return { cls: "pill-soon", text: `剩 ${days} 天截止`, urgent: false };
   }
-  return { cls: "pill-live", text: `今年在招 · 剩 ${days} 天`, urgent: false };
+  return { cls: "pill-live", text: `剩 ${days} 天截止`, urgent: false };
+}
+
+function renderStatusNoteChips(noteText) {
+  const raw = String(noteText || "").trim();
+  if (!raw || raw === "今年" || raw === "往年" || raw === "往年链接") return "";
+  const parts = raw
+    .split(/[；;·]+/)
+    .map((s) => s.trim())
+    .filter((s) => s && s !== "今年" && s !== "往年" && s !== "往年链接");
+  if (!parts.length) return "";
+  const chips = parts
+    .map((part) => {
+      let cls = "";
+      if (part.includes("已offer")) cls = "chip-offer";
+      else if (part.includes("终面")) cls = "chip-final";
+      else if (part.includes("待核") || part.includes("未定") || part.includes("待确认")) cls = "chip-warn";
+      return `<span class="note-chip ${cls}">${escapeHtml(part)}</span>`;
+    })
+    .join("");
+  return `<div class="note-chips">${chips}</div>`;
 }
 
 function isHttpUrl(val) {
@@ -152,16 +173,16 @@ function isHttpUrl(val) {
 function renderLinkCell(item) {
   const parts = [];
   if (isHttpUrl(item.link)) {
-    const label = item.is_forecast ? "往年公告/官网 ↗" : "官网/公告 ↗";
+    const label = item.is_forecast ? "往年参考 ↗" : "官网/公告 ↗";
     parts.push(
       `<a class="link-btn" href="${escapeHtml(item.link)}" target="_blank" rel="noopener">${label}</a>`
     );
   } else if (item.link) {
-    parts.push(`<span class="muted">${escapeHtml(item.link)}</span>`);
+    parts.push(`<span class="link-fallback">${escapeHtml(item.link)}</span>`);
   }
   if (item.apply_email) {
     parts.push(
-      `<button type="button" class="link-btn" data-copy-email="${escapeHtml(item.apply_email)}">复制邮箱</button>`
+      `<button type="button" class="link-btn link-secondary" data-copy-email="${escapeHtml(item.apply_email)}">复制邮箱</button>`
     );
   }
   return `<div class="link-stack">${parts.join("")}</div>`;
@@ -184,7 +205,7 @@ function renderActionCell(item) {
         class="action-memo"
         data-memo-id="${escapeHtml(item.id)}"
         value="${escapeHtml(p.memo)}"
-        placeholder="个人备注..."
+        placeholder="填写个人备注..."
       />
     </div>
   `;
@@ -271,7 +292,20 @@ function getFilteredItems() {
   });
 }
 
-function renderTable(list) {
+function renderExamLine(item) {
+  const examParts = [item.exam_time, item.exam_content].filter(
+    (x) => x && x !== "待核"
+  );
+  const examText = examParts.length ? examParts.join(" · ") : "待核";
+  return `
+    <div class="schedule-lines">
+      <div class="sch-row"><span class="sch-tag">报名</span><span>${escapeHtml(item.apply_window)}</span></div>
+      <div class="sch-row"><span class="sch-tag">考试</span><span>${escapeHtml(examText)}</span></div>
+    </div>
+  `;
+}
+
+function renderTableBlock(list) {
   const rows = list
     .map((item) => {
       const badge = evaluateBadge(item);
@@ -285,23 +319,21 @@ function renderTable(list) {
 
       return `
         <tr class="${rowCls}" data-row-id="${escapeHtml(item.id)}">
-          <td class="time-cell">
+          <td>
             <span class="time-main">${escapeHtml(item.time_node)}</span>
             <span class="plan-pill ${badge.cls}">${escapeHtml(badge.text)}</span>
           </td>
           <td>
-            <div class="name-title">${escapeHtml(item.name)}</div>
+            <div class="name-head">
+              <span class="name-title">${escapeHtml(item.name)}</span>
+              <span class="cat-badge cat-${escapeHtml(item.category)}">${escapeHtml(item.category)}</span>
+            </div>
+            <div class="loc-line">📍 ${escapeHtml(item.location)}</div>
+            ${renderStatusNoteChips(item.status_note)}
           </td>
-          <td>
-            <span class="cat-badge cat-${escapeHtml(item.category)}">${escapeHtml(item.category)}</span>
-          </td>
-          <td>${escapeHtml(item.location)}</td>
           <td>${escapeHtml(item.roles_scale)}</td>
+          <td>${renderExamLine(item)}</td>
           <td>${renderLinkCell(item)}</td>
-          <td>${escapeHtml(item.apply_window)}</td>
-          <td>${escapeHtml(item.exam_time)}</td>
-          <td>${escapeHtml(item.exam_content)}</td>
-          <td>${escapeHtml(item.status_note)}</td>
           <td>${renderActionCell(item)}</td>
         </tr>
       `;
@@ -313,17 +345,12 @@ function renderTable(list) {
       <table class="plan-table">
         <thead>
           <tr>
-            <th>时间节点</th>
-            <th>名称</th>
-            <th>类别</th>
-            <th>地点</th>
-            <th>岗位 / 规模</th>
-            <th>链接</th>
-            <th>报名时间</th>
-            <th>考试时间</th>
-            <th>考试内容</th>
-            <th>状态 / 备注</th>
-            <th>我的处理</th>
+            <th class="col-time">时间节点</th>
+            <th class="col-name">项目名称 · 地点 · 备注</th>
+            <th class="col-role">岗位 / 规模</th>
+            <th class="col-exam">报名与考试安排</th>
+            <th class="col-link">官方入口</th>
+            <th class="col-action">我的处理</th>
           </tr>
         </thead>
         <tbody>${rows}</tbody>
@@ -332,7 +359,7 @@ function renderTable(list) {
   `;
 }
 
-function renderCards(list) {
+function renderCardsBlock(list) {
   const cards = list
     .map((item) => {
       const badge = evaluateBadge(item);
@@ -344,39 +371,31 @@ function renderCards(list) {
       ]
         .filter(Boolean)
         .join(" ");
+      const longExam = String(item.exam_content || "").length > 14;
 
       return `
         <article class="${cardCls}" data-row-id="${escapeHtml(item.id)}">
           <div class="plan-card-head">
             <div>
-              <div class="plan-card-title-row">
+              <div class="name-head">
                 <span class="name-title">${escapeHtml(item.name)}</span>
                 <span class="cat-badge cat-${escapeHtml(item.category)}">${escapeHtml(item.category)}</span>
               </div>
-              <div class="muted" style="margin-top:4px;">📍 ${escapeHtml(item.location)} · ${escapeHtml(item.status_note)}</div>
+              <div class="loc-line">📍 ${escapeHtml(item.location)}</div>
+              ${renderStatusNoteChips(item.status_note)}
             </div>
-            <div style="text-align:right;flex-shrink:0;">
+            <div class="plan-card-right">
               <span class="time-main">${escapeHtml(item.time_node)}</span>
               <span class="plan-pill ${badge.cls}">${escapeHtml(badge.text)}</span>
             </div>
           </div>
 
-          <div class="plan-card-meta">
-            <div class="meta-kv full">
-              <span class="meta-k">岗位 / 规模</span>
-              <span class="meta-v">${escapeHtml(item.roles_scale)}</span>
-            </div>
-            <div class="meta-kv">
-              <span class="meta-k">报名时间</span>
-              <span class="meta-v">${escapeHtml(item.apply_window)}</span>
-            </div>
-            <div class="meta-kv">
-              <span class="meta-k">考试时间</span>
-              <span class="meta-v">${escapeHtml(item.exam_time)}</span>
-            </div>
-            <div class="meta-kv full">
-              <span class="meta-k">考试内容</span>
-              <span class="meta-v">${escapeHtml(item.exam_content)}</span>
+          <div class="plan-card-body">
+            <div class="card-role-text">${escapeHtml(item.roles_scale)}</div>
+            <div class="card-exam-grid">
+              <div class="sch-row"><span class="sch-tag">报名</span><span>${escapeHtml(item.apply_window)}</span></div>
+              <div class="sch-row"><span class="sch-tag">考试</span><span>${escapeHtml(item.exam_time)}</span></div>
+              <div class="sch-row ${longExam ? "full" : ""}"><span class="sch-tag">内容</span><span>${escapeHtml(item.exam_content)}</span></div>
             </div>
           </div>
 
@@ -394,12 +413,65 @@ function renderCards(list) {
 
 function renderList() {
   const list = getFilteredItems();
-  el.summary.textContent = `共筛选出 ${list.length} 条日程（总计 ${state.items.length} 条）`;
+  el.summary.textContent = `显示 ${list.length} / ${state.items.length} 条`;
   if (!list.length) {
     el.content.innerHTML = `<div class="empty-state"><p>当前筛选条件下没有匹配的日程项。</p></div>`;
     return;
   }
-  el.content.innerHTML = state.view === "table" ? renderTable(list) : renderCards(list);
+
+  const liveItems = list.filter((x) => !x.is_forecast);
+  const forecastItems = list.filter((x) => x.is_forecast);
+  const renderBlock = state.view === "table" ? renderTableBlock : renderCardsBlock;
+
+  const sections = [];
+  if (liveItems.length) {
+    sections.push(`
+      <div class="plan-group">
+        <div class="plan-group-header">
+          <h2 class="plan-group-title">🔥 今年已发公告 · 优先处理 <span class="group-count-badge">${liveItems.length} 项</span></h2>
+          <span class="muted">按截止时间从近到远排序</span>
+        </div>
+        ${renderBlock(liveItems)}
+      </div>
+    `);
+  }
+  if (forecastItems.length) {
+    sections.push(`
+      <div class="plan-group">
+        <div class="plan-group-header">
+          <h2 class="plan-group-title">📅 2027 往年节奏预测 · 提前关注 <span class="group-count-badge">${forecastItems.length} 项</span></h2>
+          <span class="muted">带 * 为按 2026 年节奏预测，具体以 2027 当年公告为准</span>
+        </div>
+        ${renderBlock(forecastItems)}
+      </div>
+    `);
+  }
+  el.content.innerHTML = sections.join("");
+}
+
+function renderNotesSection() {
+  const bankLine = state.notes.find((n) => n.startsWith("银行秋招："));
+  const otherNotes = state.notes.filter((n) => n !== bankLine);
+
+  if (bankLine) {
+    const segments = bankLine
+      .replace(/^银行秋招：/, "")
+      .split("；")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    el.autumnBankBar.innerHTML = segments
+      .map((seg) => {
+        let cls = "";
+        if (seg.includes("已offer")) cls = "stage-offer";
+        else if (seg.includes("终面")) cls = "stage-final";
+        return `<span class="bank-stage-pill ${cls}"><b>秋招进度</b>${escapeHtml(seg)}</span>`;
+      })
+      .join("");
+  } else {
+    el.autumnBankBar.innerHTML = "";
+  }
+
+  el.notes.innerHTML = otherNotes.map((n) => `<li>${escapeHtml(n)}</li>`).join("");
 }
 
 function syncViewButtons() {
@@ -618,15 +690,14 @@ async function bootstrap() {
 
     if (data.title) el.title.textContent = data.title;
     if (data.subtitle) el.subtitle.textContent = data.subtitle;
-    if (state.updatedAt) el.updated.textContent = `整理更新于：${state.updatedAt}`;
+    if (state.updatedAt) el.updated.textContent = `整理于 ${state.updatedAt}`;
 
-    el.notes.innerHTML = state.notes.map((n) => `<li>${escapeHtml(n)}</li>`).join("");
-
+    renderNotesSection();
     updateStats();
     renderCategoryTabs();
     renderList();
   } catch (err) {
-    el.summary.textContent = "加载日程表失败";
+    el.summary.textContent = "加载失败";
     el.content.innerHTML = `<div class="empty-state"><p>未能读取 <code>data/plan.json</code>（${escapeHtml(err.message)}）</p></div>`;
   }
 }

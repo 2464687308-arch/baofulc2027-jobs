@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow" />
   <title>2027 重点日程表 | 央国企·事业编·银行春招个人追踪</title>
-  <link rel="stylesheet" href="./styles.css?v=20261229a" />
-  <link rel="stylesheet" href="./plan.css?v=20261229a" />
+  <link rel="stylesheet" href="./styles.css?v=20261229b" />
+  <link rel="stylesheet" href="./plan.css?v=20261229b" />
 </head>
 <body>
   <header class="topbar">
-    <div class="container topbar-inner">
+    <div class="container plan-container topbar-inner">
       <div class="brand">
         <div class="brand-logo plan-logo" aria-hidden="true">日程</div>
         <div>
@@ -28,91 +28,104 @@
     </div>
   </header>
 
-  <main class="container main-content">
-    <!-- 顶部统计卡片 -->
-    <section class="stats-grid" aria-label="日程统计">
-      <article class="stat-card stat-soon">
-        <span class="stat-label">今年已发公告</span>
-        <strong id="pstat-live" class="stat-value">-</strong>
-        <span class="stat-hint" id="pstat-urgent-hint">请优先关注近期截止</span>
+  <main class="container plan-container plan-main">
+    <!-- 紧凑单行概览条 -->
+    <section class="plan-stats-strip" aria-label="日程统计">
+      <article class="pstat-card pstat-urgent">
+        <div class="pstat-top">
+          <span class="pstat-label">今年已发公告</span>
+          <strong id="pstat-live" class="pstat-val">-</strong>
+        </div>
+        <span class="pstat-hint" id="pstat-urgent-hint">请优先关注近期截止</span>
       </article>
-      <article class="stat-card stat-public">
-        <span class="stat-label">带*往年节奏预测</span>
-        <strong id="pstat-forecast" class="stat-value">-</strong>
-        <span class="stat-hint">按 2026 公告节点参考</span>
+      <article class="pstat-card pstat-forecast">
+        <div class="pstat-top">
+          <span class="pstat-label">带*往年预测</span>
+          <strong id="pstat-forecast" class="pstat-val">-</strong>
+        </div>
+        <span class="pstat-hint">按 2026 公告节奏参考</span>
       </article>
-      <article class="stat-card stat-open">
-        <span class="stat-label">待投 / 已投 / 流程中</span>
-        <strong id="pstat-active" class="stat-value">-</strong>
-        <span class="stat-hint">随“我的处理”实时统计</span>
+      <article class="pstat-card pstat-active">
+        <div class="pstat-top">
+          <span class="pstat-label">待投 / 流程中</span>
+          <strong id="pstat-active" class="pstat-val">-</strong>
+        </div>
+        <span class="pstat-hint">随“我的处理”实时统计</span>
       </article>
-      <article class="stat-card stat-private">
-        <span class="stat-label">已 offer / 已放弃</span>
-        <strong id="pstat-done" class="stat-value">-</strong>
-        <span class="stat-hint">保存在当前浏览器本地</span>
+      <article class="pstat-card pstat-done">
+        <div class="pstat-top">
+          <span class="pstat-label">已 offer / 放弃</span>
+          <strong id="pstat-done" class="pstat-val">-</strong>
+        </div>
+        <span class="pstat-hint">保存在当前浏览器本地</span>
       </article>
     </section>
 
-    <!-- 筛选与视图切换 -->
-    <section class="filter-panel">
-      <div class="filter-row-primary">
-        <div class="search-box">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input
-            id="plan-search"
-            type="search"
-            placeholder="搜索名称、地点、岗位/规模、考试内容、备注（如：上海、成方金信、事业编、秋招终面）..."
-            autocomplete="off"
-          />
-        </div>
-        <div class="view-switch" role="group" aria-label="视图切换">
-          <button type="button" class="view-btn active" data-view="table">表格视图</button>
-          <button type="button" class="view-btn" data-view="cards">卡片视图</button>
+    <!-- 紧凑两行筛选栏 -->
+    <section class="filter-panel plan-toolbar">
+      <div class="toolbar-row-1">
+        <div id="plan-cat-tabs" class="employer-tabs plan-cat-tabs" role="group" aria-label="类别筛选"></div>
+        <div class="toolbar-right-1">
+          <div class="search-box plan-search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="plan-search"
+              type="search"
+              placeholder="搜名称、地点、岗位、考情、备注..."
+              autocomplete="off"
+            />
+          </div>
+          <div class="view-switch" role="group" aria-label="视图切换">
+            <button type="button" class="view-btn active" data-view="table">表格</button>
+            <button type="button" class="view-btn" data-view="cards">卡片</button>
+          </div>
         </div>
       </div>
 
-      <div id="plan-cat-tabs" class="employer-tabs" role="group" aria-label="类别筛选"></div>
+      <div class="toolbar-row-2">
+        <div class="inline-filters">
+          <label class="inline-select-wrap">
+            <span>公告</span>
+            <select id="plan-stage-filter">
+              <option value="all">全部（今年 + 预测）</option>
+              <option value="live">仅看今年已发公告</option>
+              <option value="forecast">仅看带*往年预测</option>
+            </select>
+          </label>
+          <label class="inline-select-wrap">
+            <span>处理</span>
+            <select id="plan-action-filter">
+              <option value="all">全部状态</option>
+              <option value="__empty__">未设置</option>
+              <option value="待投">待投</option>
+              <option value="已投">已投</option>
+              <option value="笔试/测评">笔试/测评</option>
+              <option value="面试中">面试中</option>
+              <option value="已offer">已offer</option>
+              <option value="放弃">放弃</option>
+            </select>
+          </label>
+          <button id="plan-reset-btn" class="btn-ghost btn-sm" type="button">重置</button>
+        </div>
 
-      <div class="plan-filter-row">
-        <div class="select-group">
-          <label for="plan-stage-filter">公告状态</label>
-          <select id="plan-stage-filter">
-            <option value="all">全部（今年 + 预测）</option>
-            <option value="live">仅看今年已发公告</option>
-            <option value="forecast">仅看带*往年预测</option>
-          </select>
-        </div>
-        <div class="select-group">
-          <label for="plan-action-filter">我的处理</label>
-          <select id="plan-action-filter">
-            <option value="all">全部处理状态</option>
-            <option value="__empty__">未设置</option>
-            <option value="待投">待投</option>
-            <option value="已投">已投</option>
-            <option value="笔试/测评">笔试/测评</option>
-            <option value="面试中">面试中</option>
-            <option value="已offer">已offer</option>
-            <option value="放弃">放弃</option>
-          </select>
-        </div>
-        <button id="plan-reset-btn" class="btn-ghost" type="button">重置筛选</button>
-        <div class="plan-sync-actions">
-          <button id="backup-btn" class="btn-ghost" type="button" title="复制或导入“我的处理”进度，方便跨设备同步">同步/备份进度</button>
+        <div class="toolbar-meta">
+          <span id="plan-summary" class="summary-pill">加载中...</span>
+          <span id="plan-updated" class="muted"></span>
+          <button id="backup-btn" class="btn-ghost btn-sm" type="button" title="复制或导入“我的处理”进度，方便跨设备同步">同步/备份进度</button>
         </div>
       </div>
     </section>
 
-    <div class="list-meta">
-      <span id="plan-summary">正在加载日程表...</span>
-      <span id="plan-updated" class="muted"></span>
-    </div>
-
-    <!-- 主内容区：表格或卡片 -->
+    <!-- 主内容区：分组表格或分组卡片 -->
     <section id="plan-content" aria-live="polite"></section>
 
-    <!-- 底部整理说明卡片 -->
+    <!-- 底部整理说明与秋招银行进度看板 -->
     <section class="notes-card" aria-label="整理说明与秋招进度">
-      <h2 class="notes-title">整理说明与备注</h2>
+      <div class="notes-head">
+        <h2 class="notes-title">整理说明与秋招参考</h2>
+        <span class="muted">独立数据文件 <code>data/plan.json</code>，不受每日自动爬虫覆盖</span>
+      </div>
+      <div id="autumn-bank-bar" class="autumn-bank-bar"></div>
       <ul id="plan-notes" class="notes-list"></ul>
     </section>
   </main>
@@ -142,12 +155,12 @@
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>独立日程表页面 · 数据文件 <code>data/plan.json</code> 不受每日自动爬虫覆盖</span>
+    <div class="container plan-container footer-inner">
+      <span>2027 重点日程表 · 与自动聚合看板完全隔离</span>
       <span><a href="./index.html" class="footer-back-link">返回自动聚合看板 →</a></span>
     </div>
   </footer>
 
-  <script src="./plan.js?v=20261229a"></script>
+  <script src="./plan.js?v=20261229b"></script>
 </body>
 </html>
