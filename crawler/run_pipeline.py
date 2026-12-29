@@ -20,6 +20,7 @@ from crawler.link_checker import check_url_availability
 from crawler.models import JobRecord
 from crawler.sources.ats_public import fetch_greenhouse_jobs, fetch_lever_jobs
 from crawler.sources.beisen_zhiye import fetch_beisen_jobs
+from crawler.sources.ccb_job import fetch_ccb_jobs
 from crawler.sources.html_list import fetch_html_list
 from crawler.sources.json_feed import fetch_json_feed
 from crawler.sources.manual_import import fetch_manual_jobs
@@ -102,6 +103,8 @@ def run_pipeline(
                     batch = fetch_lever_jobs(src)
                 elif src_type == "beisen":
                     batch = fetch_beisen_jobs(src)
+                elif src_type == "ccb_job":
+                    batch = fetch_ccb_jobs(src)
                 elif src_type == "html_list":
                     batch = fetch_html_list(src)
                 else:

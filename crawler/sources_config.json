@@ -424,6 +424,27 @@
       "limit": 15
     },
     {
+      "name": "建信金融科技(建信金科)官方校招与实习直连",
+      "type": "ccb_job",
+      "enabled": true,
+      "org_id": "8ba3bc9962e2c55501636c1220b10648",
+      "plan_types": ["XY", "SX", "DX"],
+      "only_effective": true,
+      "only_tech": false,
+      "default_batch": "2027春招",
+      "limit": 20
+    },
+    {
+      "name": "中国建设银行全行科技岗官方校招与实习直连",
+      "type": "ccb_job",
+      "enabled": true,
+      "plan_types": ["XY", "SX", "DX"],
+      "only_effective": true,
+      "only_tech": true,
+      "default_batch": "2027春招",
+      "limit": 30
+    },
+    {
       "name": "银行与金融机构科技校招监控(含15家重点银行)",
       "type": "html_list",
       "enabled": true,
@@ -449,7 +470,7 @@
       "default_directions": ["通用科技", "数据"],
       "include_keywords": [
         "招商银行", "上海银行", "杭州银行", "中信银行", "华夏银行", "杭州联合", "平安银行",
-        "中国银行", "工商银行", "农业银行", "建设银行", "邮储银行", "兴业银行", "浙商银行", "恒丰银行",
+        "中国银行", "工商银行", "农业银行", "建设银行", "建信金科", "建信金融科技", "邮储银行", "兴业银行", "浙商银行", "恒丰银行",
         "金融科技", "科技菁英", "软件开发", "信息技术", "数据开发", "算法", "网络安全"
       ],
       "exclude_keywords": ["柜员", "大堂", "营销", "客户经理", "理财经理", "证券事务", "承销", "会计", "审计"],

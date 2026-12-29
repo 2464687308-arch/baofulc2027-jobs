@@ -323,6 +323,36 @@ class TestMarkdownTableAdapter(unittest.TestCase):
         self.assertEqual(jobs[0].apply_url, "https://jobs.apple.com/123")
         self.assertIn("Shanghai", jobs[0].locations)
 
+    def test_ccb_job_parser(self) -> None:
+        from crawler.sources.ccb_job import _normalize_ccb_cities, parse_ccb_item
+
+        self.assertEqual(_normalize_ccb_cities("上海市浦东新区"), ["上海"])
+        self.assertEqual(_normalize_ccb_cities("广东省深圳市、广州市"), ["深圳", "广州"])
+        sample = {
+            "planId": "202703100001",
+            "planPost": "20260202110631722305",
+            "planPostName": "科技类专项人才",
+            "planType": "XY",
+            "orgId": "8ba3bc9962e2c55501636c1220b10648",
+            "orgName": "建信金融科技有限责任公司",
+            "secondOrgId": "8ba3bc9962e2c55501636c1220b10648",
+            "secondOName": "建信金融科技有限责任公司",
+            "workPlace": "上海市浦东新区",
+            "postDate": "2027-03-10 09:00:00",
+            "endDate": "2027-03-31",
+            "planStatus": "1",
+        }
+        rec = parse_ccb_item(sample, {"name": "建信金融科技官方直连", "only_tech": False})
+        self.assertIsNotNone(rec)
+        assert rec is not None
+        self.assertEqual(rec.company_name, "建信金融科技")
+        self.assertEqual(rec.employer_type, "central_soe")
+        self.assertEqual(rec.batch, "2027春招")
+        self.assertEqual(rec.locations, ["上海"])
+        self.assertEqual(rec.deadline_at, "2027-03-31T23:59:59+08:00")
+        self.assertEqual(rec.apply_status, "open")
+        self.assertIn("https://job1.ccb.com/cn/job/job_detail.html?", rec.apply_url)
+
 
 if __name__ == "__main__":
     unittest.main()
