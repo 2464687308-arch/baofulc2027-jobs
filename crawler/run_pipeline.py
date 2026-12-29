@@ -43,6 +43,7 @@ def run_pipeline(
     use_llm: bool = True,
     max_llm_calls: int = 20,
     check_links: bool = False,
+    max_check_links: int = 80,
     sync_supabase: bool = False,
 ) -> dict:
     storage = JobStorage()
@@ -148,14 +149,21 @@ def run_pipeline(
             for j in storage.list_jobs(only_cs_eligible=False)
             if j["apply_status"] in ("open", "closing_soon", "unknown") and j["apply_url"]
         ]
-        for j in active_jobs:
-            is_alive, reason = check_url_availability(j["apply_url"])
+        # 优先轮巡最久未核验的岗位，并发探测大幅缩短耗时
+        active_jobs.sort(key=lambda x: x.get("last_verified_at") or "")
+        probe_targets = active_jobs[: max(0, max_check_links)]
+        print(f"[LinkChecker] 开始 16 并发轮巡链接: {len(probe_targets)} / {len(active_jobs)} 条...", flush=True)
+        with ThreadPoolExecutor(max_workers=16) as pool:
+            probe_results = list(
+                pool.map(lambda j: (j, check_url_availability(j["apply_url"], timeout=6)), probe_targets)
+            )
+        for j, (is_alive, reason) in probe_results:
             storage.mark_link_result(j["dedup_key"], is_alive=is_alive, closed_reason=reason)
             checked_count += 1
             if not is_alive:
                 closed_by_probe += 1
-                print(f"[LinkChecker] 发现失效链接并已标记关闭: {j['company_name']} - {j['title']} ({reason})")
-        print(f"[Pipeline] 链接巡检完成: 检查 {checked_count} 条，新标记关闭 {closed_by_probe} 条")
+                print(f"[LinkChecker] 发现失效链接并已标记关闭: {j['company_name']} - {j['title']} ({reason})", flush=True)
+        print(f"[Pipeline] 链接巡检完成: 检查 {checked_count} 条，新标记关闭 {closed_by_probe} 条", flush=True)
 
     payload = storage.export_static_site_data()
     print(f"[Pipeline] 已生成静态数据 site/data/jobs.json（共 {payload['total']} 条 CS 可投岗位）及 rss.xml / sitemap.xml")
@@ -183,6 +191,7 @@ def main() -> None:
     parser.add_argument("--no-llm", action="store_true", help="强制禁用 LLM，仅使用字典+规则清洗")
     parser.add_argument("--max-llm", type=int, default=20, help="单次运行最多调用 LLM 清洗的新增岗位数（默认 20）")
     parser.add_argument("--check-links", action="store_true", help="执行在招岗位链接活性巡检")
+    parser.add_argument("--max-check-links", type=int, default=80, help="单次轮巡最多检查的链接数（默认 80）")
     parser.add_argument("--sync-supabase", action="store_true", help="同步数据到 Supabase（需配置环境变量）")
     parser.add_argument("--all", action="store_true", help="执行完整自动更新（抓取+清洗+导出）")
     args = parser.parse_args()
@@ -194,6 +203,7 @@ def main() -> None:
         use_llm=not args.no_llm,
         max_llm_calls=args.max_llm,
         check_links=args.check_links,
+        max_check_links=args.max_check_links,
         sync_supabase=args.sync_supabase,
     )
 

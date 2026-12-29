@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       check_links:
-        description: "是否同步执行在招岗位链接活性巡检"
+        description: "是否同步执行在招岗位链接活性轮巡"
         required: false
         default: "true"
       max_llm:
@@ -18,9 +18,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: auto-update-cs-campus-jobs
+  cancel-in-progress: false
+
 jobs:
   sync-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -41,14 +46,14 @@ jobs:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: |
           MAX_LLM="${{ github.event.inputs.max_llm || '20' }}"
-          ARGS="--all --max-llm $MAX_LLM"
+          ARGS="--all --max-llm $MAX_LLM --max-check-links 80"
           if [ "${{ github.event.inputs.check_links }}" != "false" ]; then
             ARGS="$ARGS --check-links"
           fi
           if [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_SERVICE_KEY" ]; then
             ARGS="$ARGS --sync-supabase"
           fi
-          python crawler/run_pipeline.py $ARGS
+          python -u crawler/run_pipeline.py $ARGS
 
       - name: Commit updated static data & RSS
         run: |
@@ -59,5 +64,6 @@ jobs:
             echo "No changes to publish."
           else
             git commit -m "chore: daily auto-update CS campus jobs"
-            git push
+            git pull --rebase -X theirs origin main
+            git push origin main
           fi
