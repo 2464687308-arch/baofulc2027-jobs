@@ -430,6 +430,44 @@
   border-color: #fcd34d;
 }
 
+.note-chip.chip-auto {
+  background: #ecfeff;
+  color: #0e7490;
+  border-color: #a5f3fc;
+}
+
+.live-alert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 5px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+.live-alert-link:hover {
+  background: #16a34a;
+  color: #fff;
+}
+
+:root[data-theme="dark"] .note-chip.chip-auto {
+  background: rgba(6, 182, 212, 0.18);
+  color: #67e8f9;
+  border-color: rgba(103, 232, 249, 0.35);
+}
+
+:root[data-theme="dark"] .live-alert-link {
+  background: rgba(22, 163, 74, 0.22);
+  color: #86efac;
+  border-color: rgba(134, 239, 172, 0.4);
+}
+
 :root[data-theme="dark"] .note-chip.chip-offer {
   background: rgba(22, 163, 74, 0.2);
   color: #86efac;

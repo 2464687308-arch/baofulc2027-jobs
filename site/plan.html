@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow" />
   <title>2027 重点日程表 | 央国企·事业编·银行春招个人追踪</title>
-  <link rel="stylesheet" href="./styles.css?v=20261229c" />
-  <link rel="stylesheet" href="./plan.css?v=20261229c" />
+  <link rel="stylesheet" href="./styles.css?v=20261229d" />
+  <link rel="stylesheet" href="./plan.css?v=20261229d" />
 </head>
 <body>
   <header class="topbar">
@@ -33,10 +33,10 @@
     <section class="plan-stats-strip" aria-label="日程统计">
       <article class="pstat-card pstat-urgent">
         <div class="pstat-top">
-          <span class="pstat-label">今年已发公告</span>
+          <span class="pstat-label">今年在招 + 自动检索</span>
           <strong id="pstat-live" class="pstat-val">-</strong>
         </div>
-        <span class="pstat-hint" id="pstat-urgent-hint">请优先关注近期截止</span>
+        <span class="pstat-hint" id="pstat-urgent-hint">每天 08:30 / 20:30 自动检索类似机会</span>
       </article>
       <article class="pstat-card pstat-forecast">
         <div class="pstat-top">
@@ -87,8 +87,9 @@
           <label class="inline-select-wrap">
             <span>公告</span>
             <select id="plan-stage-filter">
-              <option value="all">全部（今年 + 预测）</option>
-              <option value="live">仅看今年已发公告</option>
+              <option value="all">全部（整理 + 自动检索 + 预测）</option>
+              <option value="live">仅看今年已发（个人整理）</option>
+              <option value="auto">仅看每日自动检索（类似机会）</option>
               <option value="forecast">仅看带*往年预测</option>
             </select>
           </label>
@@ -123,7 +124,7 @@
     <section class="notes-card" aria-label="整理说明与秋招进度">
       <div class="notes-head">
         <h2 class="notes-title">整理说明与秋招参考</h2>
-        <span class="muted">独立数据文件 <code>data/plan.json</code>，不受每日自动爬虫覆盖</span>
+        <span class="muted">个人整理条目永久保留；每日 08:30 / 20:30 仅增量同步「自动检索」新机会</span>
       </div>
       <div id="autumn-bank-bar" class="autumn-bank-bar"></div>
       <ul id="plan-notes" class="notes-list"></ul>
@@ -161,6 +162,6 @@
     </div>
   </footer>
 
-  <script src="./plan.js?v=20261229b"></script>
+  <script src="./plan.js?v=20261229d"></script>
 </body>
 </html>

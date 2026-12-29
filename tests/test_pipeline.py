@@ -359,6 +359,25 @@ class TestMarkdownTableAdapter(unittest.TestCase):
         self.assertEqual(rec.apply_status, "open")
         self.assertIn("https://job1.ccb.com/cn/job/job_detail.html?", rec.apply_url)
 
+    def test_plan_updater_dedup_and_deadline_extract(self) -> None:
+        from crawler.plan_updater import _extract_deadline_from_text, _is_duplicate_of_existing
+
+        dl, hint = _extract_deadline_from_text("本次报名截止时间为2027年1月4日（周一）17：00，请及时提交。")
+        self.assertEqual(dl, "2027-01-04T17:00:00+08:00")
+        self.assertIn("2027-01-04", hint)
+
+        curated = [
+            {"name": "成方金信（央行所属）", "link": "https://www.zhipin.com/dz/cfjx2027/", "is_forecast": False},
+            {"name": "广州黄埔装备产业岗", "link": "https://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11161870.html", "is_forecast": False},
+            {"name": "平安银行春招", "link": "https://campus.pingan.com/pab", "is_forecast": True},
+        ]
+        # 别名去重（成方金融信息 == 成方金信）
+        self.assertTrue(_is_duplicate_of_existing({"name": "成方金融信息技术服务有限公司", "link": "https://www.pbc.gov.cn/x", "is_forecast": False}, curated))
+        # http vs https 同 URL 去重
+        self.assertTrue(_is_duplicate_of_existing({"name": "黄埔区招聘", "link": "http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11161870.html", "is_forecast": False}, curated))
+        # 预测项不阻挡今年真实发现
+        self.assertFalse(_is_duplicate_of_existing({"name": "平安银行", "link": "https://example.com/pab-2027", "is_forecast": False}, curated))
+
 
 if __name__ == "__main__":
     unittest.main()

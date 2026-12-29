@@ -8,6 +8,7 @@ const state = {
   items: [],
   notes: [],
   updatedAt: "",
+  autoUpdatedAt: "",
   progress: {}, // { [id]: { status: string, memo: string } }
   view: window.innerWidth <= 860 ? "cards" : "table",
   filters: {
@@ -146,24 +147,31 @@ function evaluateBadge(item) {
   return { cls: "pill-live", text: `剩 ${days} 天截止`, urgent: false };
 }
 
-function renderStatusNoteChips(noteText) {
-  const raw = String(noteText || "").trim();
-  if (!raw || raw === "今年" || raw === "往年" || raw === "往年链接") return "";
-  const parts = raw
-    .split(/[；;·]+/)
-    .map((s) => s.trim())
-    .filter((s) => s && s !== "今年" && s !== "往年" && s !== "往年链接");
-  if (!parts.length) return "";
-  const chips = parts
-    .map((part) => {
+function renderStatusNoteChips(item) {
+  const raw = String(item.status_note || "").trim();
+  const chips = [];
+  if (item.auto_discovered) {
+    const dt = item.discovered_at ? ` · ${item.discovered_at.slice(5)}` : "";
+    chips.push(`<span class="note-chip chip-auto">✨ 自动检索${escapeHtml(dt)}</span>`);
+  }
+  if (raw && raw !== "今年" && raw !== "往年" && raw !== "往年链接") {
+    const parts = raw
+      .split(/[；;·]+/)
+      .map((s) => s.trim())
+      .filter((s) => s && s !== "今年" && s !== "往年" && s !== "往年链接" && s !== "自动检索");
+    for (const part of parts) {
       let cls = "";
       if (part.includes("已offer")) cls = "chip-offer";
       else if (part.includes("终面")) cls = "chip-final";
       else if (part.includes("待核") || part.includes("未定") || part.includes("待确认")) cls = "chip-warn";
-      return `<span class="note-chip ${cls}">${escapeHtml(part)}</span>`;
-    })
-    .join("");
-  return `<div class="note-chips">${chips}</div>`;
+      chips.push(`<span class="note-chip ${cls}">${escapeHtml(part)}</span>`);
+    }
+  }
+  let html = chips.length ? `<div class="note-chips">${chips.join("")}</div>` : "";
+  if (item.live_2027_alert && item.live_2027_alert.url) {
+    html += `<a class="live-alert-link" href="${escapeHtml(item.live_2027_alert.url)}" target="_blank" rel="noopener">🆕 检测到2027新公告 ↗</a>`;
+  }
+  return html;
 }
 
 function isHttpUrl(val) {
@@ -263,7 +271,8 @@ function getFilteredItems() {
 
   return state.items.filter((item) => {
     if (categories.size > 0 && !categories.has(item.category)) return false;
-    if (stage === "live" && item.is_forecast) return false;
+    if (stage === "live" && (item.is_forecast || item.auto_discovered)) return false;
+    if (stage === "auto" && !item.auto_discovered) return false;
     if (stage === "forecast" && !item.is_forecast) return false;
 
     const p = getProgress(item.id);
@@ -329,7 +338,7 @@ function renderTableBlock(list) {
               <span class="cat-badge cat-${escapeHtml(item.category)}">${escapeHtml(item.category)}</span>
             </div>
             <div class="loc-line">📍 ${escapeHtml(item.location)}</div>
-            ${renderStatusNoteChips(item.status_note)}
+            ${renderStatusNoteChips(item)}
           </td>
           <td>${escapeHtml(item.roles_scale)}</td>
           <td>${renderExamLine(item)}</td>
@@ -382,7 +391,7 @@ function renderCardsBlock(list) {
                 <span class="cat-badge cat-${escapeHtml(item.category)}">${escapeHtml(item.category)}</span>
               </div>
               <div class="loc-line">📍 ${escapeHtml(item.location)}</div>
-              ${renderStatusNoteChips(item.status_note)}
+              ${renderStatusNoteChips(item)}
             </div>
             <div class="plan-card-right">
               <span class="time-main">${escapeHtml(item.time_node)}</span>
@@ -419,7 +428,8 @@ function renderList() {
     return;
   }
 
-  const liveItems = list.filter((x) => !x.is_forecast);
+  const liveItems = list.filter((x) => !x.is_forecast && !x.auto_discovered);
+  const autoItems = list.filter((x) => x.auto_discovered);
   const forecastItems = list.filter((x) => x.is_forecast);
   const renderBlock = state.view === "table" ? renderTableBlock : renderCardsBlock;
 
@@ -428,10 +438,21 @@ function renderList() {
     sections.push(`
       <div class="plan-group">
         <div class="plan-group-header">
-          <h2 class="plan-group-title">🔥 今年已发公告 · 优先处理 <span class="group-count-badge">${liveItems.length} 项</span></h2>
+          <h2 class="plan-group-title">🔥 今年已发公告 · 个人整理 <span class="group-count-badge">${liveItems.length} 项</span></h2>
           <span class="muted">按截止时间从近到远排序</span>
         </div>
         ${renderBlock(liveItems)}
+      </div>
+    `);
+  }
+  if (autoItems.length) {
+    sections.push(`
+      <div class="plan-group">
+        <div class="plan-group-header">
+          <h2 class="plan-group-title">✨ 每日自动检索 · 类似高匹配机会 <span class="group-count-badge">${autoItems.length} 项</span></h2>
+          <span class="muted">每天 08:30 / 20:30 自动同步央行系、部委/省市事业编、核心央企院所与目标银行</span>
+        </div>
+        ${renderBlock(autoItems)}
       </div>
     `);
   }
@@ -687,10 +708,15 @@ async function bootstrap() {
     state.items = data.items || [];
     state.notes = data.notes || [];
     state.updatedAt = data.updated_at || "";
+    state.autoUpdatedAt = data.auto_updated_at || "";
 
     if (data.title) el.title.textContent = data.title;
     if (data.subtitle) el.subtitle.textContent = data.subtitle;
-    if (state.updatedAt) el.updated.textContent = `整理于 ${state.updatedAt}`;
+    if (state.autoUpdatedAt) {
+      el.updated.textContent = `自动检索于 ${state.autoUpdatedAt.slice(0, 16).replace("T", " ")}`;
+    } else if (state.updatedAt) {
+      el.updated.textContent = `整理于 ${state.updatedAt}`;
+    }
 
     renderNotesSection();
     updateStats();
