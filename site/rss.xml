@@ -1,190 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>2027届计算机校招聚合看板</title>
+    <title>2027届计算机校招信息看板</title>
     <link>https://zhaopin.baofulc2027.top</link>
     <description>计算机专业及可投递校园招聘自动更新聚合（央企/国企/事业单位/私企/外企）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:44:18 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:00:52 +0800</lastBuildDate>
     <item>
-      <title>[事业单位] 福建省武夷山市事业单位 - 开始报名！2027年福建省武夷山市事业单位考试公告发布</title>
-      <link>https://www.gwy.com/sydw/416916.html</link>
-      <guid isPermaLink="false">job_db2315c213d140c1</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 福建省武夷山市事业单位 - 开始报名！2027年福建省武夷山市事业单位考试公告发布
+      <title>[外企] PTC - Associate Software Engineer</title>
+      <link>https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_INTL.md</link>
+      <guid isPermaLink="false">job_5345715a901fb62e</guid>
+      <pubDate>Tue, 29 Dec 2026 15:59:14 +0800</pubDate>
+      <description>[外企] PTC - Associate Software Engineer
 批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；开始报名！2027年福建省武夷山市事业单位考试公告发布</description>
+专业要求：岗位为软件开发岗（Associate Software Engineer），原文未列明专业与学历限制，计算机/软件工程等CS相关专业可投，具体以官方JD为准
+要点：PTC（外企工业软件）2027校招，苏州招 Associate Software Engineer；原文未写专业限制与截止时间，CS专业可关注，投递入口需查看官方JD。</description>
     </item>
     <item>
-      <title>[事业单位] 竹山县事业单位 - 招85人！2026年竹山县事业单位招聘公告发布 湖北省十堰市竹山县发布事业单位招聘公告，计划招聘85名事业单位工作人员。报名时间是2026年12月14日8：30至12月18日17:30，准考证时间是2</title>
-      <link>https://www.gwy.com/sydw/416970.html</link>
-      <guid isPermaLink="false">job_49ee8c9077dfeab7</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 竹山县事业单位 - 招85人！2026年竹山县事业单位招聘公告发布 湖北省十堰市竹山县发布事业单位招聘公告，计划招聘85名事业单位工作人员。报名时间是2026年12月14日8：30至12月18日17:30，准考证时间是2
+      <title>[外企] Honeywell - Embedded Engr I</title>
+      <link>https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_INTL.md</link>
+      <guid isPermaLink="false">job_c6bd41562eeacd03</guid>
+      <pubDate>Tue, 29 Dec 2026 15:59:14 +0800</pubDate>
+      <description>[外企] Honeywell - Embedded Engr I
 批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招85人！2026年竹山县事业单位招聘公告发布 湖北省十堰市竹山县发布事业单位招聘公告，计划招聘85名事业单位工作人员。报名时间是2026年12月14日8：30</description>
+专业要求：岗位为嵌入式工程方向，计算机、软件、电子等相关专业可关注；原文未列明具体专业学历要求
+要点：Honeywell外企嵌入式工程师校招，地点中国；CS相关专业可关注；原文未明确截止时间，需查看来源链接。</description>
     </item>
     <item>
-      <title>[事业单位] 揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发 - 仅限应届！2026年揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发布事业单位招聘公告，针对高校毕业生招聘127人。报名时间是2026年12月14日9:00至18日17:00，笔试将于2027</title>
-      <link>https://www.gwy.com/sydw/416973.html</link>
-      <guid isPermaLink="false">job_4de5202a45a998eb</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发 - 仅限应届！2026年揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发布事业单位招聘公告，针对高校毕业生招聘127人。报名时间是2026年12月14日9:00至18日17:00，笔试将于2027
+      <title>[外企] JPMorgan Chase - Software Engineer I - Post Trade Technology</title>
+      <link>https://www.jpmorgan.com/</link>
+      <guid isPermaLink="false">job_981e93d3b4ccaa51</guid>
+      <pubDate>Tue, 29 Dec 2026 15:59:14 +0800</pubDate>
+      <description>[外企] JPMorgan Chase - Software Engineer I - Post Trade Technology
 批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；仅限应届！2026年揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发布事业单位招聘公告，针对高校毕业生招聘127人。报名时间是2026年12月14日9:</description>
+专业要求：软件工程师校招岗位，计算机相关专业可投；原文未列具体专业与学历限制
+要点：摩根大通新加坡Post Trade Technology软件工程师校招岗；CS相关专业可投；原文未给截止时间与投递入口，需查来源页确认。</description>
     </item>
     <item>
-      <title>[事业单位] 天津第二批事业单位 - 招361人！2027天津第二批事业单位统考公告发布，1.16笔试！</title>
-      <link>https://www.gwy.com/sydw/416987.html</link>
-      <guid isPermaLink="false">job_d7fa5fcb9870e92a</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 天津第二批事业单位 - 招361人！2027天津第二批事业单位统考公告发布，1.16笔试！
+      <title>[外企] Julius Baer - Software Engineer</title>
+      <link>https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_INTL.md</link>
+      <guid isPermaLink="false">job_60ec63a6c4ed7d74</guid>
+      <pubDate>Tue, 29 Dec 2026 15:59:14 +0800</pubDate>
+      <description>[外企] Julius Baer - Software Engineer
 批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招361人！2027天津第二批事业单位统考公告发布，1.16笔试！</description>
+专业要求：Software Engineer 岗位，未明确限定专业，计算机/软件工程等 CS 相关专业可投；原文未标注学历要求。
+要点：瑞士财富管理外资行 Julius Baer 招 Software Engineer，新加坡岗位，面向应届生；原文未给投递入口与截止时间，需自行前往官方渠道核实。</description>
     </item>
     <item>
-      <title>[事业单位] 张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布 - 招244人！2026年张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布人才引进公告，共计引进244人，引进对象为国内、国（境）外高校2024-2027届高校毕业生。报名时间是2026年12月1</title>
-      <link>https://www.gwy.com/sydw/417122.html</link>
-      <guid isPermaLink="false">job_831129ebeadd540f</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布 - 招244人！2026年张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布人才引进公告，共计引进244人，引进对象为国内、国（境）外高校2024-2027届高校毕业生。报名时间是2026年12月1
+      <title>[私企/民企] Coates Group - Front End Developer</title>
+      <link>https://www.coatesgroup.com</link>
+      <guid isPermaLink="false">job_d4cc1cbca18460f6</guid>
+      <pubDate>Tue, 29 Dec 2026 15:59:14 +0800</pubDate>
+      <description>[私企/民企] Coates Group - Front End Developer
 批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招244人！2026年张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布人才引进公告，共计引进244人，引进对象为国内、国（境）外高校2024-2027届</description>
+专业要求：编程岗位，通常接受计算机科学、软件工程等相关专业，具体要求未在原文中明确
+要点：Coates Group招聘前端开发，工作地点广州。面向CS相关专业应届生，具体投递方式和截止时间需查看原公告。</description>
     </item>
     <item>
-      <title>[事业单位] 荆州市“三支一扶”服务期满事业单位 - 招36人！2026荆州市“三支一扶”服务期满事业单位招聘公告 最近，湖北省荆州市发布2026年面向“三支一扶”服务期满人员专项公开招聘公告，一共招聘36人。报名时间是12月14日9:00至12月22日</title>
-      <link>https://www.gwy.com/sydw/417129.html</link>
-      <guid isPermaLink="false">job_7336bbbfad868625</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 荆州市“三支一扶”服务期满事业单位 - 招36人！2026荆州市“三支一扶”服务期满事业单位招聘公告 最近，湖北省荆州市发布2026年面向“三支一扶”服务期满人员专项公开招聘公告，一共招聘36人。报名时间是12月14日9:00至12月22日
+      <title>[外企] Jump Trading - Python Software Engineer - Core Development</title>
+      <link>https://www.jumptrading.com</link>
+      <guid isPermaLink="false">job_8d70f6d791367b49</guid>
+      <pubDate>Tue, 29 Dec 2026 15:59:14 +0800</pubDate>
+      <description>[外企] Jump Trading - Python Software Engineer - Core Development
 批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招36人！2026荆州市“三支一扶”服务期满事业单位招聘公告 最近，湖北省荆州市发布2026年面向“三支一扶”服务期满人员专项公开招聘公告，一共招聘36人。报名</description>
-    </item>
-    <item>
-      <title>[事业单位] 青岛事业单位 - 招300人！2027青岛事业单位招聘公告发布，1月下旬笔试！</title>
-      <link>https://www.gwy.com/sydw/417267.html</link>
-      <guid isPermaLink="false">job_60b794005a007c54</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 青岛事业单位 - 招300人！2027青岛事业单位招聘公告发布，1月下旬笔试！
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招300人！2027青岛事业单位招聘公告发布，1月下旬笔试！</description>
-    </item>
-    <item>
-      <title>[事业单位] 辽宁省应急管理厅直属事业单位 - 报名中！2026辽宁省应急管理厅直属事业单位招聘公告发布 辽宁省应急管理厅直属事业单位发布招聘工作人员公告，报名时间是2026年12月17日9:00至12月23日12:00，资格审查时间是2026年1</title>
-      <link>https://www.gwy.com/sydw/417288.html</link>
-      <guid isPermaLink="false">job_7d06ef64a8be23a5</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 辽宁省应急管理厅直属事业单位 - 报名中！2026辽宁省应急管理厅直属事业单位招聘公告发布 辽宁省应急管理厅直属事业单位发布招聘工作人员公告，报名时间是2026年12月17日9:00至12月23日12:00，资格审查时间是2026年1
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；报名中！2026辽宁省应急管理厅直属事业单位招聘公告发布 辽宁省应急管理厅直属事业单位发布招聘工作人员公告，报名时间是2026年12月17日9:00至12月23</description>
-    </item>
-    <item>
-      <title>[事业单位] 广东省气象部门公告招聘事业单位工作人员33人公告 - 24报名！2027广东省气象部门公告招聘事业单位工作人员33人公告</title>
-      <link>https://www.gwy.com/sydw/417414.html</link>
-      <guid isPermaLink="false">job_8cb4129a1cd3542e</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 广东省气象部门公告招聘事业单位工作人员33人公告 - 24报名！2027广东省气象部门公告招聘事业单位工作人员33人公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；24报名！2027广东省气象部门公告招聘事业单位工作人员33人公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 中央广播电视总台 - 招135人！2027中央广播电视总台公开招聘工作人员公告发布</title>
-      <link>https://www.gwy.com/sydw/417418.html</link>
-      <guid isPermaLink="false">job_27bd3900c69b1753</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 中央广播电视总台 - 招135人！2027中央广播电视总台公开招聘工作人员公告发布
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招135人！2027中央广播电视总台公开招聘工作人员公告发布</description>
-    </item>
-    <item>
-      <title>[事业单位] 江西省气象部门事业单位 - 明天报名！2027江西省气象部门事业单位招聘公告发布</title>
-      <link>https://www.gwy.com/sydw/417688.html</link>
-      <guid isPermaLink="false">job_e49c35c637825584</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 江西省气象部门事业单位 - 明天报名！2027江西省气象部门事业单位招聘公告发布
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；明天报名！2027江西省气象部门事业单位招聘公告发布</description>
-    </item>
-    <item>
-      <title>[事业单位] 黄河水利委员会所属事业单位 - 21笔试！2027黄河水利委员会所属事业单位招聘公告（214人）</title>
-      <link>https://www.gwy.com/sydw/417712.html</link>
-      <guid isPermaLink="false">job_df95195ff0f18f2c</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 黄河水利委员会所属事业单位 - 21笔试！2027黄河水利委员会所属事业单位招聘公告（214人）
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；21笔试！2027黄河水利委员会所属事业单位招聘公告（214人）</description>
-    </item>
-    <item>
-      <title>[事业单位] 长江水利委员会所属事业单位招聘45人公告 - 1月16日笔试！2027长江水利委员会所属事业单位招聘45人公告</title>
-      <link>https://www.gwy.com/sydw/417713.html</link>
-      <guid isPermaLink="false">job_280da91b5c6b6e58</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 长江水利委员会所属事业单位招聘45人公告 - 1月16日笔试！2027长江水利委员会所属事业单位招聘45人公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；1月16日笔试！2027长江水利委员会所属事业单位招聘45人公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 江苏省纪委监委派驻省属国有企业纪检监察组... - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...</title>
-      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115720.html</link>
-      <guid isPermaLink="false">job_f43a26ced54f8031</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 江苏省纪委监委派驻省属国有企业纪检监察组... - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属国有企业纪检监察组...</description>
-    </item>
-    <item>
-      <title>[事业单位] 江苏省纪委监委派驻省属高校纪检监察组公开... - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...</title>
-      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115721.html</link>
-      <guid isPermaLink="false">job_b5b8a1c502d6d2a8</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 江苏省纪委监委派驻省属高校纪检监察组公开... - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属高校纪检监察组公开...</description>
-    </item>
-    <item>
-      <title>[事业单位] 下半年苏州职业技术大学长期 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/443960.html</link>
-      <guid isPermaLink="false">job_1d87664e1199e3fc</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 下半年苏州职业技术大学长期 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：网络空间安全·高校/科研院所事业编收录；2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 高层次博士 - 新余学院 事业编制！2026年高层次博士招聘公告（第一批次）</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/424145.html</link>
-      <guid isPermaLink="false">job_5d5592eea54e1f97</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 高层次博士 - 新余学院 事业编制！2026年高层次博士招聘公告（第一批次）
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：计算机科学与技术·高校/科研院所事业编收录；新余学院 事业编制！2026年高层次博士招聘公告（第一批次）</description>
-    </item>
-    <item>
-      <title>[事业单位] 中国信息通信研究院面向社会 - 2026年度中国信息通信研究院面向社会公开招聘公告</title>
-      <link>https://www.gxbzhp.org.cn/article/content/2608241607006291360700033.html</link>
-      <guid isPermaLink="false">job_bfe867b7a4503931</guid>
-      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
-      <description>[事业单位] 中国信息通信研究院面向社会 - 2026年度中国信息通信研究院面向社会公开招聘公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：工信部所属单位公开招聘(部委直属事业编)收录；2026年度中国信息通信研究院面向社会公开招聘公告</description>
+专业要求：Python 软件开发岗，计算机、软件工程等 CS 相关专业可投；原文未列明具体学历与专业细则
+要点：Jump Trading 香港招 Python 软件工程师（核心开发）；量化外企，CS 专业可投；原文未给投递入口与截止时间，需自行关注官网。</description>
     </item>
     <item>
       <title>[事业单位] 国家工业信息安全发展研究中心社会 - 2026年度国家工业信息安全发展研究中心社会公开招聘公告</title>
@@ -197,264 +77,184 @@
 要点：工信部所属单位公开招聘(部委直属事业编)收录；2026年度国家工业信息安全发展研究中心社会公开招聘公告</description>
     </item>
     <item>
-      <title>[外企] NVIDIA - GPU Compiler LLVM Backend Intern - 2027</title>
-      <link>https://www.nvidia.com</link>
-      <guid isPermaLink="false">job_78c611b8d6ea4e11</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[外企] NVIDIA - GPU Compiler LLVM Backend Intern - 2027
-批次：2027/28实习 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/电子信息等相关专业可投
-要点：分类：FAANG+</description>
-    </item>
-    <item>
-      <title>[国企] 湖北省天风证券股份有限公司 - 湖北省天风证券股份有限公司2026年校园招聘信息</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/373354.html</link>
-      <guid isPermaLink="false">job_06b3cd85cea80ead</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[国企] 湖北省天风证券股份有限公司 - 湖北省天风证券股份有限公司2026年校园招聘信息
+      <title>[事业单位] 中国信息通信研究院面向社会 - 2026年度中国信息通信研究院面向社会公开招聘公告</title>
+      <link>https://www.gxbzhp.org.cn/article/content/2608241607006291360700033.html</link>
+      <guid isPermaLink="false">job_bfe867b7a4503931</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 中国信息通信研究院面向社会 - 2026年度中国信息通信研究院面向社会公开招聘公告
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：银行与金融机构科技校招监控(含15家重点银行)收录；湖北省天风证券股份有限公司2026年校园招聘信息</description>
+要点：工信部所属单位公开招聘(部委直属事业编)收录；2026年度中国信息通信研究院面向社会公开招聘公告</description>
     </item>
     <item>
-      <title>[国企] 西安银行总行科技部、数据管理部 - 西安银行总行科技部、数据管理部2026年招聘相关岗位人员公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/385546.html</link>
-      <guid isPermaLink="false">job_76c4b0abca4b0d5a</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[国企] 西安银行总行科技部、数据管理部 - 西安银行总行科技部、数据管理部2026年招聘相关岗位人员公告
+      <title>[事业单位] 高层次博士 - 新余学院 事业编制！2026年高层次博士招聘公告（第一批次）</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/424145.html</link>
+      <guid isPermaLink="false">job_5d5592eea54e1f97</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 高层次博士 - 新余学院 事业编制！2026年高层次博士招聘公告（第一批次）
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：银行与金融机构科技校招监控(含15家重点银行)收录；西安银行总行科技部、数据管理部2026年招聘相关岗位人员公告</description>
+要点：计算机科学与技术·高校/科研院所事业编收录；新余学院 事业编制！2026年高层次博士招聘公告（第一批次）</description>
     </item>
     <item>
-      <title>[国企] 山东省海尔消费金融有限公司 - 山东省海尔消费金融有限公司2027年校园招聘信息</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/399051.html</link>
-      <guid isPermaLink="false">job_4cc45c49ee2328cc</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[国企] 山东省海尔消费金融有限公司 - 山东省海尔消费金融有限公司2027年校园招聘信息
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：银行与金融机构科技校招监控(含15家重点银行)收录；山东省海尔消费金融有限公司2027年校园招聘信息</description>
-    </item>
-    <item>
-      <title>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...</title>
-      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115720.html</link>
-      <guid isPermaLink="false">job_96e31b02184307d4</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属国有企业纪检监察组...</description>
-    </item>
-    <item>
-      <title>[事业单位] ﻿ - ﻿2026年江苏省纪委监委直属事业单位公开选聘考试...</title>
-      <link>https://rs.jshrss.jiangsu.gov.cn/index/cjcx/2026jwjwSearchInfo.html</link>
-      <guid isPermaLink="false">job_46b3609998020dac</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] ﻿ - ﻿2026年江苏省纪委监委直属事业单位公开选聘考试...
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：江苏省人社厅·事业单位统考与省属招聘收录；﻿2026年江苏省纪委监委直属事业单位公开选聘考试...</description>
-    </item>
-    <item>
-      <title>[事业单位] 江苏省 - 江苏省2026年基层事业单位专项招聘“三支一扶”计...</title>
-      <link>http://jshrss.jiangsu.gov.cn/art/2026/12/10/art_78504_11872875.html</link>
-      <guid isPermaLink="false">job_edc3df5388e076a8</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 江苏省 - 江苏省2026年基层事业单位专项招聘“三支一扶”计...
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：江苏省人社厅·事业单位统考与省属招聘收录；江苏省2026年基层事业单位专项招聘“三支一扶”计...</description>
-    </item>
-    <item>
-      <title>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...</title>
-      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115721.html</link>
-      <guid isPermaLink="false">job_f9fcacd3b835d8a2</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属高校纪检监察组公开...</description>
-    </item>
-    <item>
-      <title>[事业单位] 华南农业大学 - 华南农业大学2026年公开招聘专业技术人员（第三批）公告</title>
-      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4982450.html</link>
-      <guid isPermaLink="false">job_fb4bffd3f14e6139</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 华南农业大学 - 华南农业大学2026年公开招聘专业技术人员（第三批）公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；华南农业大学2026年公开招聘专业技术人员（第三批）公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 广东食品药品职业学院 - 广东食品药品职业学院2026年公开招聘博士研究生公告</title>
-      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html</link>
-      <guid isPermaLink="false">job_9a6d61abdb5734b6</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 广东食品药品职业学院 - 广东食品药品职业学院2026年公开招聘博士研究生公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东食品药品职业学院2026年公开招聘博士研究生公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 广东交通职业技术学院 - 广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告</title>
-      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4993671.html</link>
-      <guid isPermaLink="false">job_a6853ce3a61cdffa</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 广东交通职业技术学院 - 广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 广东省退役军人事务厅直属事业单位 - 广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告</title>
-      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995086.html</link>
-      <guid isPermaLink="false">job_7186279a90da844d</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 广东省退役军人事务厅直属事业单位 - 广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 广东省气象部门 - 广东省气象部门2027年公开招聘事业单位工作人员公告</title>
-      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995523.html</link>
-      <guid isPermaLink="false">job_4bc087a7be02b95b</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 广东省气象部门 - 广东省气象部门2027年公开招聘事业单位工作人员公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东省气象部门2027年公开招聘事业单位工作人员公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 四川城市职业学院与电子科技大学 - 四川城市职业学院与电子科技大学2026年联合招收博士后研究人员公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/433102.html</link>
-      <guid isPermaLink="false">job_0c188b0c4040db94</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 四川城市职业学院与电子科技大学 - 四川城市职业学院与电子科技大学2026年联合招收博士后研究人员公告
-批次：2027校招 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：网络空间安全·高校/科研院所事业编收录；四川城市职业学院与电子科技大学2026年联合招收博士后研究人员公告</description>
-    </item>
-    <item>
-      <title>[事业单位] 网络空间安全·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</title>
+      <title>[事业单位] 下半年苏州职业技术大学长期 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</title>
       <link>https://www.gaoxiaojob.com/announcement/detail/443960.html</link>
-      <guid isPermaLink="false">job_b1f575f1a40c65cc</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 网络空间安全·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告
+      <guid isPermaLink="false">job_1d87664e1199e3fc</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 下半年苏州职业技术大学长期 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
 要点：网络空间安全·高校/科研院所事业编收录；2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</description>
     </item>
     <item>
-      <title>[事业单位] 广东外语外贸大学南国商学院 - 广东外语外贸大学南国商学院2026年博士招聘启事</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/396932.html</link>
-      <guid isPermaLink="false">job_0ac37ae70eeaee12</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 广东外语外贸大学南国商学院 - 广东外语外贸大学南国商学院2026年博士招聘启事
+      <title>[事业单位] 江苏省纪委监委派驻省属高校纪检监察组公开... - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...</title>
+      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115721.html</link>
+      <guid isPermaLink="false">job_b5b8a1c502d6d2a8</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 江苏省纪委监委派驻省属高校纪检监察组公开... - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；广东外语外贸大学南国商学院2026年博士招聘启事</description>
+要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属高校纪检监察组公开...</description>
     </item>
     <item>
-      <title>[事业单位] 浙江大学张强教授团队 - 浙江大学张强教授团队2026年招聘科研助理（Agent系统开发与架构工程师）</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/427632.html</link>
-      <guid isPermaLink="false">job_a1877e4228f709d8</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 浙江大学张强教授团队 - 浙江大学张强教授团队2026年招聘科研助理（Agent系统开发与架构工程师）
+      <title>[事业单位] 江苏省纪委监委派驻省属国有企业纪检监察组... - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...</title>
+      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115720.html</link>
+      <guid isPermaLink="false">job_f43a26ced54f8031</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 江苏省纪委监委派驻省属国有企业纪检监察组... - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；浙江大学张强教授团队2026年招聘科研助理（Agent系统开发与架构工程师）</description>
+要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属国有企业纪检监察组...</description>
     </item>
     <item>
-      <title>[事业单位] 商丘学院应用科技学院 - 商丘学院应用科技学院2026年教师招聘计划</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/174635.html</link>
-      <guid isPermaLink="false">job_dd1b2b9d181379ad</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 商丘学院应用科技学院 - 商丘学院应用科技学院2026年教师招聘计划
+      <title>[事业单位] 长江水利委员会所属事业单位招聘45人公告 - 1月16日笔试！2027长江水利委员会所属事业单位招聘45人公告</title>
+      <link>https://www.gwy.com/sydw/417713.html</link>
+      <guid isPermaLink="false">job_280da91b5c6b6e58</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 长江水利委员会所属事业单位招聘45人公告 - 1月16日笔试！2027长江水利委员会所属事业单位招聘45人公告
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；商丘学院应用科技学院2026年教师招聘计划</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；1月16日笔试！2027长江水利委员会所属事业单位招聘45人公告</description>
     </item>
     <item>
-      <title>[事业单位] 福州工商学院 - 福州工商学院（原福建农林大学东方学院）2026年二级学院副院长招聘公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/312821.html</link>
-      <guid isPermaLink="false">job_6a0233a0f8ce670c</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 福州工商学院 - 福州工商学院（原福建农林大学东方学院）2026年二级学院副院长招聘公告
+      <title>[事业单位] 黄河水利委员会所属事业单位 - 21笔试！2027黄河水利委员会所属事业单位招聘公告（214人）</title>
+      <link>https://www.gwy.com/sydw/417712.html</link>
+      <guid isPermaLink="false">job_df95195ff0f18f2c</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 黄河水利委员会所属事业单位 - 21笔试！2027黄河水利委员会所属事业单位招聘公告（214人）
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；福州工商学院（原福建农林大学东方学院）2026年二级学院副院长招聘公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；21笔试！2027黄河水利委员会所属事业单位招聘公告（214人）</description>
     </item>
     <item>
-      <title>[事业单位] 软件工程·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/443960.html</link>
-      <guid isPermaLink="false">job_4a5f561783588b15</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 软件工程·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告
+      <title>[事业单位] 江西省气象部门事业单位 - 明天报名！2027江西省气象部门事业单位招聘公告发布</title>
+      <link>https://www.gwy.com/sydw/417688.html</link>
+      <guid isPermaLink="false">job_e49c35c637825584</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 江西省气象部门事业单位 - 明天报名！2027江西省气象部门事业单位招聘公告发布
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；明天报名！2027江西省气象部门事业单位招聘公告发布</description>
     </item>
     <item>
-      <title>[事业单位] 厦门大学嘉庚学院 - 厦门大学嘉庚学院2026—2027学年人工智能与计算机学院、机电工程与自动化学院、电子科学与技术学院招聘公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/402728.html</link>
-      <guid isPermaLink="false">job_a895135b131f15db</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 厦门大学嘉庚学院 - 厦门大学嘉庚学院2026—2027学年人工智能与计算机学院、机电工程与自动化学院、电子科学与技术学院招聘公告
+      <title>[事业单位] 中央广播电视总台 - 招135人！2027中央广播电视总台公开招聘工作人员公告发布</title>
+      <link>https://www.gwy.com/sydw/417418.html</link>
+      <guid isPermaLink="false">job_27bd3900c69b1753</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 中央广播电视总台 - 招135人！2027中央广播电视总台公开招聘工作人员公告发布
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；厦门大学嘉庚学院2026—2027学年人工智能与计算机学院、机电工程与自动化学院、电子科学与技术学院招聘公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招135人！2027中央广播电视总台公开招聘工作人员公告发布</description>
     </item>
     <item>
-      <title>[事业单位] 电子科技大学成都学院 - 电子科技大学成都学院2026年高层次人才引进公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/1187.html</link>
-      <guid isPermaLink="false">job_fe766d2a2f1598f8</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 电子科技大学成都学院 - 电子科技大学成都学院2026年高层次人才引进公告
+      <title>[事业单位] 广东省气象部门公告招聘事业单位工作人员33人公告 - 24报名！2027广东省气象部门公告招聘事业单位工作人员33人公告</title>
+      <link>https://www.gwy.com/sydw/417414.html</link>
+      <guid isPermaLink="false">job_8cb4129a1cd3542e</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 广东省气象部门公告招聘事业单位工作人员33人公告 - 24报名！2027广东省气象部门公告招聘事业单位工作人员33人公告
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；电子科技大学成都学院2026年高层次人才引进公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；24报名！2027广东省气象部门公告招聘事业单位工作人员33人公告</description>
     </item>
     <item>
-      <title>[事业单位] 吉利人才发展集团有限公司 - 吉利人才发展集团有限公司2026年招聘公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/367163.html</link>
-      <guid isPermaLink="false">job_bc0005010556ed5d</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 吉利人才发展集团有限公司 - 吉利人才发展集团有限公司2026年招聘公告
+      <title>[事业单位] 辽宁省应急管理厅直属事业单位 - 报名中！2026辽宁省应急管理厅直属事业单位招聘公告发布 辽宁省应急管理厅直属事业单位发布招聘工作人员公告，报名时间是2026年12月17日9:00至12月23日12:00，资格审查时间是2026年1</title>
+      <link>https://www.gwy.com/sydw/417288.html</link>
+      <guid isPermaLink="false">job_7d06ef64a8be23a5</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 辽宁省应急管理厅直属事业单位 - 报名中！2026辽宁省应急管理厅直属事业单位招聘公告发布 辽宁省应急管理厅直属事业单位发布招聘工作人员公告，报名时间是2026年12月17日9:00至12月23日12:00，资格审查时间是2026年1
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：软件工程·高校/科研院所事业编收录；吉利人才发展集团有限公司2026年招聘公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；报名中！2026辽宁省应急管理厅直属事业单位招聘公告发布 辽宁省应急管理厅直属事业单位发布招聘工作人员公告，报名时间是2026年12月17日9:00至12月23</description>
     </item>
     <item>
-      <title>[事业单位] 深圳湾实验室 - 深圳湾实验室2027年春季招聘公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/456332.html</link>
-      <guid isPermaLink="false">job_9f116a2098fc3dd7</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 深圳湾实验室 - 深圳湾实验室2027年春季招聘公告
+      <title>[事业单位] 青岛事业单位 - 招300人！2027青岛事业单位招聘公告发布，1月下旬笔试！</title>
+      <link>https://www.gwy.com/sydw/417267.html</link>
+      <guid isPermaLink="false">job_60b794005a007c54</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 青岛事业单位 - 招300人！2027青岛事业单位招聘公告发布，1月下旬笔试！
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：计算机科学与技术·高校/科研院所事业编收录；深圳湾实验室2027年春季招聘公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招300人！2027青岛事业单位招聘公告发布，1月下旬笔试！</description>
     </item>
     <item>
-      <title>[事业单位] 重庆电讯职业学院 - 重庆电讯职业学院2027年专任教师招聘公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/455374.html</link>
-      <guid isPermaLink="false">job_b8500e23fd91ac0c</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 重庆电讯职业学院 - 重庆电讯职业学院2027年专任教师招聘公告
+      <title>[事业单位] 荆州市“三支一扶”服务期满事业单位 - 招36人！2026荆州市“三支一扶”服务期满事业单位招聘公告 最近，湖北省荆州市发布2026年面向“三支一扶”服务期满人员专项公开招聘公告，一共招聘36人。报名时间是12月14日9:00至12月22日</title>
+      <link>https://www.gwy.com/sydw/417129.html</link>
+      <guid isPermaLink="false">job_7336bbbfad868625</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 荆州市“三支一扶”服务期满事业单位 - 招36人！2026荆州市“三支一扶”服务期满事业单位招聘公告 最近，湖北省荆州市发布2026年面向“三支一扶”服务期满人员专项公开招聘公告，一共招聘36人。报名时间是12月14日9:00至12月22日
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：网络空间安全·高校/科研院所事业编收录；重庆电讯职业学院2027年专任教师招聘公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招36人！2026荆州市“三支一扶”服务期满事业单位招聘公告 最近，湖北省荆州市发布2026年面向“三支一扶”服务期满人员专项公开招聘公告，一共招聘36人。报名</description>
     </item>
     <item>
-      <title>[事业单位] 淮北理工学院 - 淮北理工学院2027年专任教师等招聘公告</title>
-      <link>https://www.gaoxiaojob.com/announcement/detail/441981.html</link>
-      <guid isPermaLink="false">job_598116a38e8ea889</guid>
-      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
-      <description>[事业单位] 淮北理工学院 - 淮北理工学院2027年专任教师等招聘公告
+      <title>[事业单位] 张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布 - 招244人！2026年张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布人才引进公告，共计引进244人，引进对象为国内、国（境）外高校2024-2027届高校毕业生。报名时间是2026年12月1</title>
+      <link>https://www.gwy.com/sydw/417122.html</link>
+      <guid isPermaLink="false">job_831129ebeadd540f</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布 - 招244人！2026年张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布人才引进公告，共计引进244人，引进对象为国内、国（境）外高校2024-2027届高校毕业生。报名时间是2026年12月1
 批次：2027校招 | 状态：open | 截止：招满即止
 专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
-要点：人工智能·高校/科研院所事业编收录；淮北理工学院2027年专任教师等招聘公告</description>
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招244人！2026年张家界市公开引进急需紧缺人才公告发布 湖南省张家界市发布人才引进公告，共计引进244人，引进对象为国内、国（境）外高校2024-2027届</description>
+    </item>
+    <item>
+      <title>[事业单位] 天津第二批事业单位 - 招361人！2027天津第二批事业单位统考公告发布，1.16笔试！</title>
+      <link>https://www.gwy.com/sydw/416987.html</link>
+      <guid isPermaLink="false">job_d7fa5fcb9870e92a</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 天津第二批事业单位 - 招361人！2027天津第二批事业单位统考公告发布，1.16笔试！
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招361人！2027天津第二批事业单位统考公告发布，1.16笔试！</description>
+    </item>
+    <item>
+      <title>[事业单位] 揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发 - 仅限应届！2026年揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发布事业单位招聘公告，针对高校毕业生招聘127人。报名时间是2026年12月14日9:00至18日17:00，笔试将于2027</title>
+      <link>https://www.gwy.com/sydw/416973.html</link>
+      <guid isPermaLink="false">job_4de5202a45a998eb</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发 - 仅限应届！2026年揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发布事业单位招聘公告，针对高校毕业生招聘127人。报名时间是2026年12月14日9:00至18日17:00，笔试将于2027
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；仅限应届！2026年揭阳市事业单位招聘高校毕业生127人公告 广东省揭阳市发布事业单位招聘公告，针对高校毕业生招聘127人。报名时间是2026年12月14日9:</description>
+    </item>
+    <item>
+      <title>[事业单位] 竹山县事业单位 - 招85人！2026年竹山县事业单位招聘公告发布 湖北省十堰市竹山县发布事业单位招聘公告，计划招聘85名事业单位工作人员。报名时间是2026年12月14日8：30至12月18日17:30，准考证时间是2</title>
+      <link>https://www.gwy.com/sydw/416970.html</link>
+      <guid isPermaLink="false">job_49ee8c9077dfeab7</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 竹山县事业单位 - 招85人！2026年竹山县事业单位招聘公告发布 湖北省十堰市竹山县发布事业单位招聘公告，计划招聘85名事业单位工作人员。报名时间是2026年12月14日8：30至12月18日17:30，准考证时间是2
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；招85人！2026年竹山县事业单位招聘公告发布 湖北省十堰市竹山县发布事业单位招聘公告，计划招聘85名事业单位工作人员。报名时间是2026年12月14日8：30</description>
+    </item>
+    <item>
+      <title>[事业单位] 福建省武夷山市事业单位 - 开始报名！2027年福建省武夷山市事业单位考试公告发布</title>
+      <link>https://www.gwy.com/sydw/416916.html</link>
+      <guid isPermaLink="false">job_db2315c213d140c1</guid>
+      <pubDate>Tue, 29 Dec 2026 15:44:18 +0800</pubDate>
+      <description>[事业单位] 福建省武夷山市事业单位 - 开始报名！2027年福建省武夷山市事业单位考试公告发布
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：全国事业单位联考(C类/江苏/广东/辽宁/部委直属)收录；开始报名！2027年福建省武夷山市事业单位考试公告发布</description>
     </item>
     <item>
       <title>[事业单位] 计算机科学与技术·高校/科研院所事业编 - 新余学院 事业编制！2026年高层次博士招聘公告（第一批次）</title>
@@ -467,44 +267,244 @@
 要点：计算机科学与技术·高校/科研院所事业编收录；新余学院 事业编制！2026年高层次博士招聘公告（第一批次）</description>
     </item>
     <item>
-      <title>[外企] NVIDIA - Software Engineering Intern - DGX Cloud Test Development - 2027</title>
-      <link>https://www.nvidia.com</link>
-      <guid isPermaLink="false">job_2bbb673ce5f2c928</guid>
-      <pubDate>Mon, 28 Dec 2026 19:45:48 +0800</pubDate>
-      <description>[外企] NVIDIA - Software Engineering Intern - DGX Cloud Test Development - 2027
-批次：2027/28实习 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/电子信息等相关专业可投
-要点：分类：FAANG+</description>
+      <title>[事业单位] 淮北理工学院 - 淮北理工学院2027年专任教师等招聘公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/441981.html</link>
+      <guid isPermaLink="false">job_598116a38e8ea889</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 淮北理工学院 - 淮北理工学院2027年专任教师等招聘公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：人工智能·高校/科研院所事业编收录；淮北理工学院2027年专任教师等招聘公告</description>
     </item>
     <item>
-      <title>[外企] NVIDIA - Test Development Software Engineering Intern - 2027</title>
-      <link>https://www.nvidia.com</link>
-      <guid isPermaLink="false">job_998a39cf5fe0f6d9</guid>
-      <pubDate>Mon, 28 Dec 2026 19:45:48 +0800</pubDate>
-      <description>[外企] NVIDIA - Test Development Software Engineering Intern - 2027
-批次：2027/28实习 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/电子信息等相关专业可投
-要点：分类：FAANG+</description>
+      <title>[事业单位] 重庆电讯职业学院 - 重庆电讯职业学院2027年专任教师招聘公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/455374.html</link>
+      <guid isPermaLink="false">job_b8500e23fd91ac0c</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 重庆电讯职业学院 - 重庆电讯职业学院2027年专任教师招聘公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：网络空间安全·高校/科研院所事业编收录；重庆电讯职业学院2027年专任教师招聘公告</description>
     </item>
     <item>
-      <title>[外企] NVIDIA - Software Engineering Intern - AI CI/CD Infrastructure - 2027</title>
-      <link>https://www.nvidia.com</link>
-      <guid isPermaLink="false">job_8ebea13bfd16cad6</guid>
-      <pubDate>Mon, 28 Dec 2026 19:45:48 +0800</pubDate>
-      <description>[外企] NVIDIA - Software Engineering Intern - AI CI/CD Infrastructure - 2027
-批次：2027/28实习 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/电子信息等相关专业可投
-要点：分类：FAANG+</description>
+      <title>[事业单位] 深圳湾实验室 - 深圳湾实验室2027年春季招聘公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/456332.html</link>
+      <guid isPermaLink="false">job_9f116a2098fc3dd7</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 深圳湾实验室 - 深圳湾实验室2027年春季招聘公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：计算机科学与技术·高校/科研院所事业编收录；深圳湾实验室2027年春季招聘公告</description>
     </item>
     <item>
-      <title>[外企] NVIDIA - Software Engineering Intern - Multi-Agent Systems - 2027</title>
-      <link>https://www.nvidia.com</link>
-      <guid isPermaLink="false">job_83ddb7b315118d96</guid>
-      <pubDate>Mon, 28 Dec 2026 19:45:48 +0800</pubDate>
-      <description>[外企] NVIDIA - Software Engineering Intern - Multi-Agent Systems - 2027
-批次：2027/28实习 | 状态：open | 截止：招满即止
-专业要求：计算机/软件/网安/电子信息等相关专业可投
-要点：分类：FAANG+</description>
+      <title>[事业单位] 吉利人才发展集团有限公司 - 吉利人才发展集团有限公司2026年招聘公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/367163.html</link>
+      <guid isPermaLink="false">job_bc0005010556ed5d</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 吉利人才发展集团有限公司 - 吉利人才发展集团有限公司2026年招聘公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；吉利人才发展集团有限公司2026年招聘公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 电子科技大学成都学院 - 电子科技大学成都学院2026年高层次人才引进公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/1187.html</link>
+      <guid isPermaLink="false">job_fe766d2a2f1598f8</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 电子科技大学成都学院 - 电子科技大学成都学院2026年高层次人才引进公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；电子科技大学成都学院2026年高层次人才引进公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 厦门大学嘉庚学院 - 厦门大学嘉庚学院2026—2027学年人工智能与计算机学院、机电工程与自动化学院、电子科学与技术学院招聘公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/402728.html</link>
+      <guid isPermaLink="false">job_a895135b131f15db</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 厦门大学嘉庚学院 - 厦门大学嘉庚学院2026—2027学年人工智能与计算机学院、机电工程与自动化学院、电子科学与技术学院招聘公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；厦门大学嘉庚学院2026—2027学年人工智能与计算机学院、机电工程与自动化学院、电子科学与技术学院招聘公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 软件工程·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/443960.html</link>
+      <guid isPermaLink="false">job_4a5f561783588b15</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 软件工程·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 福州工商学院 - 福州工商学院（原福建农林大学东方学院）2026年二级学院副院长招聘公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/312821.html</link>
+      <guid isPermaLink="false">job_6a0233a0f8ce670c</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 福州工商学院 - 福州工商学院（原福建农林大学东方学院）2026年二级学院副院长招聘公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；福州工商学院（原福建农林大学东方学院）2026年二级学院副院长招聘公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 商丘学院应用科技学院 - 商丘学院应用科技学院2026年教师招聘计划</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/174635.html</link>
+      <guid isPermaLink="false">job_dd1b2b9d181379ad</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 商丘学院应用科技学院 - 商丘学院应用科技学院2026年教师招聘计划
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；商丘学院应用科技学院2026年教师招聘计划</description>
+    </item>
+    <item>
+      <title>[事业单位] 浙江大学张强教授团队 - 浙江大学张强教授团队2026年招聘科研助理（Agent系统开发与架构工程师）</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/427632.html</link>
+      <guid isPermaLink="false">job_a1877e4228f709d8</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 浙江大学张强教授团队 - 浙江大学张强教授团队2026年招聘科研助理（Agent系统开发与架构工程师）
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；浙江大学张强教授团队2026年招聘科研助理（Agent系统开发与架构工程师）</description>
+    </item>
+    <item>
+      <title>[事业单位] 广东外语外贸大学南国商学院 - 广东外语外贸大学南国商学院2026年博士招聘启事</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/396932.html</link>
+      <guid isPermaLink="false">job_0ac37ae70eeaee12</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 广东外语外贸大学南国商学院 - 广东外语外贸大学南国商学院2026年博士招聘启事
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：软件工程·高校/科研院所事业编收录；广东外语外贸大学南国商学院2026年博士招聘启事</description>
+    </item>
+    <item>
+      <title>[事业单位] 网络空间安全·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/443960.html</link>
+      <guid isPermaLink="false">job_b1f575f1a40c65cc</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 网络空间安全·高校/科研院所事业编 - 2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：网络空间安全·高校/科研院所事业编收录；2026年下半年苏州职业技术大学长期公开招聘高层次及紧缺人才公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 四川城市职业学院与电子科技大学 - 四川城市职业学院与电子科技大学2026年联合招收博士后研究人员公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/433102.html</link>
+      <guid isPermaLink="false">job_0c188b0c4040db94</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 四川城市职业学院与电子科技大学 - 四川城市职业学院与电子科技大学2026年联合招收博士后研究人员公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：网络空间安全·高校/科研院所事业编收录；四川城市职业学院与电子科技大学2026年联合招收博士后研究人员公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 广东省气象部门 - 广东省气象部门2027年公开招聘事业单位工作人员公告</title>
+      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995523.html</link>
+      <guid isPermaLink="false">job_4bc087a7be02b95b</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 广东省气象部门 - 广东省气象部门2027年公开招聘事业单位工作人员公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东省气象部门2027年公开招聘事业单位工作人员公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 广东省退役军人事务厅直属事业单位 - 广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告</title>
+      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4995086.html</link>
+      <guid isPermaLink="false">job_7186279a90da844d</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 广东省退役军人事务厅直属事业单位 - 广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 广东交通职业技术学院 - 广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告</title>
+      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4993671.html</link>
+      <guid isPermaLink="false">job_a6853ce3a61cdffa</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 广东交通职业技术学院 - 广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东交通职业技术学院2026年第三批公开招聘事业单位工作人员公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 广东食品药品职业学院 - 广东食品药品职业学院2026年公开招聘博士研究生公告</title>
+      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html</link>
+      <guid isPermaLink="false">job_9a6d61abdb5734b6</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 广东食品药品职业学院 - 广东食品药品职业学院2026年公开招聘博士研究生公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；广东食品药品职业学院2026年公开招聘博士研究生公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 华南农业大学 - 华南农业大学2026年公开招聘专业技术人员（第三批）公告</title>
+      <link>https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4982450.html</link>
+      <guid isPermaLink="false">job_fb4bffd3f14e6139</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 华南农业大学 - 华南农业大学2026年公开招聘专业技术人员（第三批）公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：广东省人社厅·事业单位公开招聘(含广东集中招聘)收录；华南农业大学2026年公开招聘专业技术人员（第三批）公告</description>
+    </item>
+    <item>
+      <title>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...</title>
+      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115721.html</link>
+      <guid isPermaLink="false">job_f9fcacd3b835d8a2</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属高校纪检监察组公开...
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属高校纪检监察组公开...</description>
+    </item>
+    <item>
+      <title>[事业单位] 江苏省 - 江苏省2026年基层事业单位专项招聘“三支一扶”计...</title>
+      <link>http://jshrss.jiangsu.gov.cn/art/2026/12/10/art_78504_11872875.html</link>
+      <guid isPermaLink="false">job_edc3df5388e076a8</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 江苏省 - 江苏省2026年基层事业单位专项招聘“三支一扶”计...
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：江苏省人社厅·事业单位统考与省属招聘收录；江苏省2026年基层事业单位专项招聘“三支一扶”计...</description>
+    </item>
+    <item>
+      <title>[事业单位] ﻿ - ﻿2026年江苏省纪委监委直属事业单位公开选聘考试...</title>
+      <link>https://rs.jshrss.jiangsu.gov.cn/index/cjcx/2026jwjwSearchInfo.html</link>
+      <guid isPermaLink="false">job_46b3609998020dac</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] ﻿ - ﻿2026年江苏省纪委监委直属事业单位公开选聘考试...
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：江苏省人社厅·事业单位统考与省属招聘收录；﻿2026年江苏省纪委监委直属事业单位公开选聘考试...</description>
+    </item>
+    <item>
+      <title>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...</title>
+      <link>https://www.jssjw.gov.cn/art/2026/12/23/art_232_115720.html</link>
+      <guid isPermaLink="false">job_96e31b02184307d4</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[事业单位] 江苏省人社厅·事业单位统考与省属招聘 - 2026年江苏省纪委监委派驻省属国有企业纪检监察组...
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：江苏省人社厅·事业单位统考与省属招聘收录；2026年江苏省纪委监委派驻省属国有企业纪检监察组...</description>
+    </item>
+    <item>
+      <title>[国企] 山东省海尔消费金融有限公司 - 山东省海尔消费金融有限公司2027年校园招聘信息</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/399051.html</link>
+      <guid isPermaLink="false">job_4cc45c49ee2328cc</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[国企] 山东省海尔消费金融有限公司 - 山东省海尔消费金融有限公司2027年校园招聘信息
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：银行与金融机构科技校招监控(含15家重点银行)收录；山东省海尔消费金融有限公司2027年校园招聘信息</description>
+    </item>
+    <item>
+      <title>[国企] 西安银行总行科技部、数据管理部 - 西安银行总行科技部、数据管理部2026年招聘相关岗位人员公告</title>
+      <link>https://www.gaoxiaojob.com/announcement/detail/385546.html</link>
+      <guid isPermaLink="false">job_76c4b0abca4b0d5a</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:06 +0800</pubDate>
+      <description>[国企] 西安银行总行科技部、数据管理部 - 西安银行总行科技部、数据管理部2026年招聘相关岗位人员公告
+批次：2027校招 | 状态：open | 截止：招满即止
+专业要求：计算机/软件/网安/人工智能/电子信息等相关专业可投（具体以公告岗位表为准）
+要点：银行与金融机构科技校招监控(含15家重点银行)收录；西安银行总行科技部、数据管理部2026年招聘相关岗位人员公告</description>
     </item>
   </channel>
 </rss>
