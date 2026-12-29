@@ -119,6 +119,8 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
     for title, href in parser.links:
         title = title.replace("\xa0", " ").strip()
         title = re.sub(r"^\d+\.\s*", "", title).strip()
+        # 清理资讯站点拼接在标题后的导语片段（如 " 刚刚，..." / " 今天，..."）
+        title = re.split(r"\s+(?:刚刚|今天|日前|近日|最新)[，,]", title)[0].strip()
         if len(title) < 8:
             continue
         if href.startswith(("javascript:", "mailto:", "#")):
@@ -142,9 +144,11 @@ def fetch_html_list(source_cfg: dict) -> List[JobRecord]:
             except Exception:
                 pass
 
+        clean_head = re.sub(r"^[^！!]{1,14}[！!]\s*", "", title)
+        clean_head = re.sub(r"^202\d(?:年度|年)?\s*", "", clean_head)
         company = default_company or re.split(
-            r"202\d|公开招聘|校园招聘|招聘公告|招聘启事|招聘简章|人才招聘|人才引进|诚聘|春招|秋招|（",
-            title,
+            r"202\d|公开招聘|校园招聘|招聘公告|招聘启事|招聘简章|考试公告|统考公告|人才招聘|人才引进|诚聘|春招|秋招|（",
+            clean_head,
         )[0].strip("【】[]()（）-—:：丨| ")
         locations = _infer_city_from_title(title, default_locations)
         batch = infer_batch(title=title, raw_text=raw_text, fallback_batch=default_batch)

@@ -49,6 +49,66 @@
       "tags": ["央企", "国有六大行", "金融科技"]
     },
     {
+      "canonical": "中国邮政储蓄银行",
+      "aliases": ["邮储银行", "邮储总行", "邮政储蓄银行"],
+      "employer_type": "central_soe",
+      "tags": ["央企", "国有六大行", "金融科技"]
+    },
+    {
+      "canonical": "招商银行",
+      "aliases": ["招行", "招银网络科技", "招商银行总行"],
+      "employer_type": "central_soe",
+      "tags": ["央企", "股份制银行", "金融科技"]
+    },
+    {
+      "canonical": "中信银行",
+      "aliases": ["中信银行总行", "中信百信银行"],
+      "employer_type": "central_soe",
+      "tags": ["央企", "股份制银行", "金融科技"]
+    },
+    {
+      "canonical": "华夏银行",
+      "aliases": ["华夏银行总行"],
+      "employer_type": "local_soe",
+      "tags": ["国企", "股份制银行", "金融科技"]
+    },
+    {
+      "canonical": "兴业银行",
+      "aliases": ["兴业数金", "兴业银行总行"],
+      "employer_type": "local_soe",
+      "tags": ["国企", "股份制银行", "金融科技"]
+    },
+    {
+      "canonical": "浙商银行",
+      "aliases": ["浙商银行总行"],
+      "employer_type": "local_soe",
+      "tags": ["国企", "股份制银行", "金融科技"]
+    },
+    {
+      "canonical": "恒丰银行",
+      "aliases": ["恒丰银行总行"],
+      "employer_type": "local_soe",
+      "tags": ["国企", "股份制银行", "金融科技"]
+    },
+    {
+      "canonical": "上海银行",
+      "aliases": ["上海银行总行"],
+      "employer_type": "local_soe",
+      "tags": ["国企", "城商行", "金融科技"]
+    },
+    {
+      "canonical": "杭州联合银行",
+      "aliases": ["杭州联合农村商业银行"],
+      "employer_type": "local_soe",
+      "tags": ["国企", "农商行", "金融科技"]
+    },
+    {
+      "canonical": "平安银行",
+      "aliases": ["平安科技", "中国平安"],
+      "employer_type": "private",
+      "tags": ["私企/民企", "股份制银行", "金融科技"]
+    },
+    {
       "canonical": "中国电子科技集团",
       "aliases": ["中国电科", "中电科", "CETC"],
       "employer_type": "central_soe",
