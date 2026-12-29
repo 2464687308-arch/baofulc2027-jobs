@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>2027 重点日程表 | 央国企·事业编·银行春招个人追踪</title>
+  <link rel="stylesheet" href="./styles.css?v=20261229a" />
+  <link rel="stylesheet" href="./plan.css?v=20261229a" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-logo plan-logo" aria-hidden="true">日程</div>
+        <div>
+          <h1 id="plan-title">2027 重点校招与考试日程表</h1>
+          <p class="brand-sub" id="plan-subtitle">独立于自动聚合看板 · 央国企 / 央企院所 / 事业编 / 银行春招时间线</p>
+        </div>
+      </div>
+
+      <nav class="topbar-actions" aria-label="页面切换">
+        <a class="nav-btn" href="./index.html">自动聚合看板</a>
+        <a class="nav-btn active" href="./plan.html">重点日程表</a>
+        <button id="export-csv-btn" class="nav-link" type="button">导出 CSV</button>
+        <button id="theme-toggle" class="icon-btn" type="button" title="切换浅色/深色模式" aria-label="切换浅色/深色模式">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 顶部统计卡片 -->
+    <section class="stats-grid" aria-label="日程统计">
+      <article class="stat-card stat-soon">
+        <span class="stat-label">今年已发公告</span>
+        <strong id="pstat-live" class="stat-value">-</strong>
+        <span class="stat-hint" id="pstat-urgent-hint">请优先关注近期截止</span>
+      </article>
+      <article class="stat-card stat-public">
+        <span class="stat-label">带*往年节奏预测</span>
+        <strong id="pstat-forecast" class="stat-value">-</strong>
+        <span class="stat-hint">按 2026 公告节点参考</span>
+      </article>
+      <article class="stat-card stat-open">
+        <span class="stat-label">待投 / 已投 / 流程中</span>
+        <strong id="pstat-active" class="stat-value">-</strong>
+        <span class="stat-hint">随“我的处理”实时统计</span>
+      </article>
+      <article class="stat-card stat-private">
+        <span class="stat-label">已 offer / 已放弃</span>
+        <strong id="pstat-done" class="stat-value">-</strong>
+        <span class="stat-hint">保存在当前浏览器本地</span>
+      </article>
+    </section>
+
+    <!-- 筛选与视图切换 -->
+    <section class="filter-panel">
+      <div class="filter-row-primary">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="plan-search"
+            type="search"
+            placeholder="搜索名称、地点、岗位/规模、考试内容、备注（如：上海、成方金信、事业编、秋招终面）..."
+            autocomplete="off"
+          />
+        </div>
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button type="button" class="view-btn active" data-view="table">表格视图</button>
+          <button type="button" class="view-btn" data-view="cards">卡片视图</button>
+        </div>
+      </div>
+
+      <div id="plan-cat-tabs" class="employer-tabs" role="group" aria-label="类别筛选"></div>
+
+      <div class="plan-filter-row">
+        <div class="select-group">
+          <label for="plan-stage-filter">公告状态</label>
+          <select id="plan-stage-filter">
+            <option value="all">全部（今年 + 预测）</option>
+            <option value="live">仅看今年已发公告</option>
+            <option value="forecast">仅看带*往年预测</option>
+          </select>
+        </div>
+        <div class="select-group">
+          <label for="plan-action-filter">我的处理</label>
+          <select id="plan-action-filter">
+            <option value="all">全部处理状态</option>
+            <option value="__empty__">未设置</option>
+            <option value="待投">待投</option>
+            <option value="已投">已投</option>
+            <option value="笔试/测评">笔试/测评</option>
+            <option value="面试中">面试中</option>
+            <option value="已offer">已offer</option>
+            <option value="放弃">放弃</option>
+          </select>
+        </div>
+        <button id="plan-reset-btn" class="btn-ghost" type="button">重置筛选</button>
+        <div class="plan-sync-actions">
+          <button id="backup-btn" class="btn-ghost" type="button" title="复制或导入“我的处理”进度，方便跨设备同步">同步/备份进度</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="list-meta">
+      <span id="plan-summary">正在加载日程表...</span>
+      <span id="plan-updated" class="muted"></span>
+    </div>
+
+    <!-- 主内容区：表格或卡片 -->
+    <section id="plan-content" aria-live="polite"></section>
+
+    <!-- 底部整理说明卡片 -->
+    <section class="notes-card" aria-label="整理说明与秋招进度">
+      <h2 class="notes-title">整理说明与备注</h2>
+      <ul id="plan-notes" class="notes-list"></ul>
+    </section>
+  </main>
+
+  <!-- 跨设备备份/恢复“我的处理”弹窗 -->
+  <div id="backup-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="backup-title">
+    <div class="modal-backdrop" data-close-backup="true"></div>
+    <div class="modal-dialog rss-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="backup-title">同步 / 备份「我的处理」进度</h3>
+          <p class="muted">你的标记与备注仅保存在当前浏览器本地，不会上传服务器。需要换设备（如电脑 ↔ 手机）时可复制下面文本粘贴导入。</p>
+        </div>
+        <button class="icon-btn" type="button" data-close-backup="true" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <textarea id="backup-textarea" class="backup-textarea" rows="7" placeholder="这里会显示你的进度 JSON..."></textarea>
+        <div class="backup-btn-row">
+          <button id="backup-copy-btn" class="btn-primary" type="button">复制当前进度</button>
+          <button id="backup-import-btn" class="btn-secondary" type="button">导入文本框中的进度</button>
+          <button id="backup-clear-btn" class="btn-ghost" type="button">清空本地标记</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>独立日程表页面 · 数据文件 <code>data/plan.json</code> 不受每日自动爬虫覆盖</span>
+      <span><a href="./index.html" class="footer-back-link">返回自动聚合看板 →</a></span>
+    </div>
+  </footer>
+
+  <script src="./plan.js?v=20261229a"></script>
+</body>
+</html>

@@ -6,8 +6,19 @@
 /app.js
   Cache-Control: public, max-age=60, must-revalidate
 
+/plan.html
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=60, must-revalidate
+
+/plan.js
+  Cache-Control: public, max-age=60, must-revalidate
+
 /data/jobs.json
   Cache-Control: public, max-age=120, must-revalidate
+
+/data/plan.json
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=60, must-revalidate
 
 /rss.xml
   Cache-Control: public, max-age=300, must-revalidate
