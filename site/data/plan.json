@@ -554,12 +554,12 @@
       "name": "中国互联网金融协会",
       "category": "央国企",
       "location": "北京",
-      "roles_scale": "5类岗位共10人，详见附件岗位表；应届需无社保记录",
+      "roles_scale": "5类岗位共10人，计算机岗详见附件岗位表；2027届应届硕士可报",
       "link": "https://www.pbc.gov.cn/renshisi/144501/144513/5836227/5836240/2026122113564869755/index.html",
-      "apply_window": "即日起至2027-01-08 17:00 网上报名",
-      "exam_time": "笔试面试时间另行通知",
-      "exam_content": "线上笔试综合素质；初试、复试两轮现场面试",
-      "status_note": "自动检索·央行所属·2027届可报",
+      "apply_window": "即日起至2027-01-08 17:00，网上报名",
+      "exam_time": "另行通知（笔试线上）",
+      "exam_content": "笔试线上考综合素质；面试为初试+复试",
+      "status_note": "自动检索·央行所属单位·招10人",
       "default_action": "",
       "apply_email": "npoall2027zhaopin@163.com"
     },
@@ -574,14 +574,33 @@
       "name": "中国印钞造币集团",
       "category": "央国企",
       "location": "详见岗位表",
-      "roles_scale": "12岗13人，计算机相关岗详见附件岗位表，2027届硕士可报",
+      "roles_scale": "12岗13人，计算机岗详见附件岗位表，2027届毕业生",
       "link": "https://www.pbc.gov.cn/renshisi/144501/144513/5836227/5836240/2026122111333621976/index.html",
-      "apply_window": "公告发布至2027年1月11日17:00，网上限报1岗",
+      "apply_window": "网上报名至1月11日17:00，每人限报1岗",
       "exam_time": "另行通知",
-      "exam_content": "线下笔试行测+申论，面试线下含心理测评",
-      "status_note": "自动检索·央行所属企业·秋招",
+      "exam_content": "笔试线下：行测+申论各50%，面试线下",
+      "status_note": "自动检索·央行所属企业·校招",
       "default_action": "",
       "apply_email": "cbpmchr@126.com"
+    },
+    {
+      "id": "auto_79f5473f1d",
+      "time_node": "2027-01-15截止",
+      "deadline_at": "2027-01-15T23:59:59+08:00",
+      "is_forecast": false,
+      "auto_discovered": true,
+      "discovered_at": "2027-01-01",
+      "source_portal": "央行所属单位招聘平台",
+      "name": "中国支付清算协会",
+      "category": "央国企",
+      "location": "北京",
+      "roles_scale": "共招4人，计算机相关岗详见附件岗位表，硕士应届",
+      "link": "https://www.pbc.gov.cn/renshisi/144501/144513/5836227/5836240/2026123118505699286/index.html",
+      "apply_window": "网上报名，至2027-01-15 24:00",
+      "exam_time": "测评+面试以通知为准",
+      "exam_content": "笔试职测+申论；两轮面试",
+      "status_note": "自动检索·今年·央行主管协会",
+      "default_action": ""
     },
     {
       "id": "auto_ec6fd3c2f3",
@@ -613,12 +632,12 @@
       "name": "上海大学",
       "category": "事业编",
       "location": "上海",
-      "roles_scale": "教学科研189+实验技术13，计算机岗详见附件岗位表",
+      "roles_scale": "教学科研189人+实验技术13人，计算机岗详见附件表",
       "link": "https://rsj.sh.gov.cn/tzpgg_17408/20261225/t0035_1445400.html",
       "apply_window": "即日起至2027-12-31招满即止，网上报名",
-      "exam_time": "无固定时间，学院组织面试",
+      "exam_time": "未明确，另行通知",
       "exam_content": "面试、试讲，考察学术与教学能力",
-      "status_note": "自动检索·事业编·招满即止",
+      "status_note": "自动检索·高校事业编，教师岗或限博",
       "default_action": ""
     },
     {
@@ -793,10 +812,10 @@
       "default_action": ""
     }
   ],
-  "auto_updated_at": "2027-01-01T04:11:27+08:00",
+  "auto_updated_at": "2027-01-01T15:35:50+08:00",
   "auto_stats": {
     "curated_count": 32,
-    "auto_count": 14,
+    "auto_count": 15,
     "forecast_alerts": 0
   }
 }
